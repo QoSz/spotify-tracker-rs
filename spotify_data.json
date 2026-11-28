@@ -1,6 +1,429 @@
 {
-    "total_plays": 7926,
+    "total_plays": 7976,
     "tracks": [
+        {
+            "song_name": "Angel",
+            "artists": [
+                "Kid Cudi"
+            ],
+            "album": "Entergalactic",
+            "played_at": "28/11/2026 - 20:02:38"
+        },
+        {
+            "song_name": "BUNKER/PREROLL",
+            "artists": [
+                "mynameisntjmack",
+                "Tommy Richman"
+            ],
+            "album": "BUNKER/PREROLL",
+            "played_at": "28/11/2026 - 20:00:18"
+        },
+        {
+            "song_name": "Sugar (feat. Amaarae)",
+            "artists": [
+                "Kojey Radical",
+                "Amaarae"
+            ],
+            "album": "Cashmere Tears",
+            "played_at": "28/11/2026 - 19:58:25"
+        },
+        {
+            "song_name": "PiLOT (feat. Snoop Dogg, Busta Rhymes, Anderson .Paak)",
+            "artists": [
+                "DOMi & JD BECK",
+                "Anderson .Paak",
+                "Busta Rhymes",
+                "Snoop Dogg"
+            ],
+            "album": "NOT TiGHT",
+            "played_at": "28/11/2026 - 19:55:46"
+        },
+        {
+            "song_name": "Tricky",
+            "artists": [
+                "Jelani Blackman"
+            ],
+            "album": "Tricky",
+            "played_at": "28/11/2026 - 19:52:31"
+        },
+        {
+            "song_name": "Londis",
+            "artists": [
+                "Blanco"
+            ],
+            "album": "Londis",
+            "played_at": "28/11/2026 - 19:49:03"
+        },
+        {
+            "song_name": "4EVA (feat. Pharrell Williams)",
+            "artists": [
+                "KAYTRAMINÉ",
+                "Aminé",
+                "KAYTRANADA",
+                "Pharrell Williams"
+            ],
+            "album": "4EVA (feat. Pharrell Williams)",
+            "played_at": "28/11/2026 - 19:47:12"
+        },
+        {
+            "song_name": "Embraza",
+            "artists": [
+                "VHOOR"
+            ],
+            "album": "Baile & Vibes",
+            "played_at": "28/11/2026 - 19:44:08"
+        },
+        {
+            "song_name": "Whoop Tang Flow",
+            "artists": [
+                "Theophilus London",
+                "Raekwon"
+            ],
+            "album": "Bebey",
+            "played_at": "28/11/2026 - 19:40:50"
+        },
+        {
+            "song_name": "Text Me (feat. Leven Kali)",
+            "artists": [
+                "Diggy",
+                "Leven Kali"
+            ],
+            "album": "Lighten Up",
+            "played_at": "28/11/2026 - 19:36:56"
+        },
+        {
+            "song_name": "Charmander",
+            "artists": [
+                "Aminé"
+            ],
+            "album": "TWOPOINTFIVE",
+            "played_at": "28/11/2026 - 19:33:20"
+        },
+        {
+            "song_name": "Dark Red",
+            "artists": [
+                "Steve Lacy"
+            ],
+            "album": "Dark Red",
+            "played_at": "28/11/2026 - 19:31:15"
+        },
+        {
+            "song_name": "Americano",
+            "artists": [
+                "¿Téo?"
+            ],
+            "album": "Sol",
+            "played_at": "28/11/2026 - 19:28:29"
+        },
+        {
+            "song_name": "Jump Up Quickly",
+            "artists": [
+                "Mungo's Hi Fi",
+                "Soom T"
+            ],
+            "album": "Listening Bug EP",
+            "played_at": "28/11/2026 - 19:25:31"
+        },
+        {
+            "song_name": "Jump Up Quickly",
+            "artists": [
+                "Mungo's Hi Fi",
+                "Soom T"
+            ],
+            "album": "Listening Bug EP",
+            "played_at": "28/11/2026 - 18:50:38"
+        },
+        {
+            "song_name": "Two Tens (feat. Anderson .Paak)",
+            "artists": [
+                "Cordae",
+                "Anderson .Paak"
+            ],
+            "album": "Two Tens (feat. Anderson .Paak)",
+            "played_at": "28/11/2026 - 18:39:45"
+        },
+        {
+            "song_name": "Lost Angeles",
+            "artists": [
+                "Skiifall"
+            ],
+            "album": "WOIIYOIE TAPES Vol.1",
+            "played_at": "28/11/2026 - 18:37:19"
+        },
+        {
+            "song_name": "Enjoy Your Life",
+            "artists": [
+                "Oby Onyioha"
+            ],
+            "album": "Doing It in Lagos: Boogie, Pop & Disco in 1980's Nigeria",
+            "played_at": "28/11/2026 - 18:34:19"
+        },
+        {
+            "song_name": "On My Mama",
+            "artists": [
+                "Victoria Monét"
+            ],
+            "album": "JAGUAR II",
+            "played_at": "28/11/2026 - 18:28:09"
+        },
+        {
+            "song_name": "Disco Dancer",
+            "artists": [
+                "Kiki Gyan"
+            ],
+            "album": "24 Hours in a Disco 1978-82",
+            "played_at": "28/11/2026 - 18:25:12"
+        },
+        {
+            "song_name": "Capri-Sun",
+            "artists": [
+                "AE"
+            ],
+            "album": "Capri-Sun",
+            "played_at": "28/11/2026 - 18:08:05"
+        },
+        {
+            "song_name": "Colors",
+            "artists": [
+                "Anaïs Cardot"
+            ],
+            "album": "Colors",
+            "played_at": "28/11/2026 - 18:05:41"
+        },
+        {
+            "song_name": "Black Betty",
+            "artists": [
+                "Ram Jam"
+            ],
+            "album": "70s 100 Hits",
+            "played_at": "28/11/2026 - 18:01:40"
+        },
+        {
+            "song_name": "Lapdance from Asia",
+            "artists": [
+                "Cosha",
+                "Shygirl"
+            ],
+            "album": "Mt. Pleasant",
+            "played_at": "28/11/2026 - 17:57:49"
+        },
+        {
+            "song_name": "Vibe (feat. Popcaan)",
+            "artists": [
+                "Skip Marley",
+                "Popcaan"
+            ],
+            "album": "Vibe",
+            "played_at": "28/11/2026 - 17:54:28"
+        },
+        {
+            "song_name": "Intense City",
+            "artists": [
+                "Skiifall"
+            ],
+            "album": "WOIIYOIE VOL. 2 - INTENSE CITY",
+            "played_at": "28/11/2026 - 17:51:19"
+        },
+        {
+            "song_name": "Summoning 101",
+            "artists": [
+                "AKWAEKE"
+            ],
+            "album": "Stop Dying, You Were Very Expensive!",
+            "played_at": "28/11/2026 - 17:48:46"
+        },
+        {
+            "song_name": "WHAT DA OPP SAID",
+            "artists": [
+                "Eem Triplin"
+            ],
+            "album": "STILL PRETTY",
+            "played_at": "28/11/2026 - 17:46:12"
+        },
+        {
+            "song_name": "Grandma's Kitchen",
+            "artists": [
+                "KwolleM",
+                "AJ Tracey"
+            ],
+            "album": "Melo",
+            "played_at": "28/11/2026 - 17:43:21"
+        },
+        {
+            "song_name": "DO WHAT I LIKE",
+            "artists": [
+                "Kasien"
+            ],
+            "album": "DON'T LET THE DEVIL IN",
+            "played_at": "28/11/2026 - 17:41:00"
+        },
+        {
+            "song_name": "sunsets in sao paolo",
+            "artists": [
+                "Juls"
+            ],
+            "album": "High Life Sessions",
+            "played_at": "28/11/2026 - 17:38:51"
+        },
+        {
+            "song_name": "Flower Moon (feat. Steve Lacy)",
+            "artists": [
+                "Vampire Weekend",
+                "Steve Lacy"
+            ],
+            "album": "Father of the Bride",
+            "played_at": "28/11/2026 - 17:36:39"
+        },
+        {
+            "song_name": "Sex On The Beach",
+            "artists": [
+                "AntsLive"
+            ],
+            "album": "Sex On The Beach",
+            "played_at": "28/11/2026 - 17:32:48"
+        },
+        {
+            "song_name": "Good Luck Chale (feat. Tiggs Da Author)",
+            "artists": [
+                "J Hus",
+                "Tiggs Da Author"
+            ],
+            "album": "Common Sense",
+            "played_at": "28/11/2026 - 17:30:01"
+        },
+        {
+            "song_name": "ice (feat. BAMBII)",
+            "artists": [
+                "Ragz Originale",
+                "BAMBII"
+            ],
+            "album": "BARE SUGAR: SWEET NOTHINGS",
+            "played_at": "28/11/2026 - 17:26:55"
+        },
+        {
+            "song_name": "Tomorrow",
+            "artists": [
+                "Tyler, The Creator"
+            ],
+            "album": "CHROMAKOPIA",
+            "played_at": "28/11/2026 - 17:25:08"
+        },
+        {
+            "song_name": "Hugo Rodallega",
+            "artists": [
+                "Con Cook"
+            ],
+            "album": "Hugo Rodallega",
+            "played_at": "28/11/2026 - 17:22:13"
+        },
+        {
+            "song_name": "Dude",
+            "artists": [
+                "Beenie Man",
+                "Ms. Thing"
+            ],
+            "album": "Back To Basics",
+            "played_at": "28/11/2026 - 17:19:46"
+        },
+        {
+            "song_name": "Headshots (4r da Locals)",
+            "artists": [
+                "Isaiah Rashad"
+            ],
+            "album": "The House Is Burning",
+            "played_at": "28/11/2026 - 17:15:38"
+        },
+        {
+            "song_name": "Feels So Good",
+            "artists": [
+                "Aminé"
+            ],
+            "album": "13 Months of Sunshine",
+            "played_at": "28/11/2026 - 17:12:32"
+        },
+        {
+            "song_name": "Back On 74",
+            "artists": [
+                "Jungle"
+            ],
+            "album": "Volcano",
+            "played_at": "28/11/2026 - 17:10:28"
+        },
+        {
+            "song_name": "BILLIE HOLIDAY.",
+            "artists": [
+                "AntsLive"
+            ],
+            "album": "We Live.",
+            "played_at": "28/11/2026 - 17:07:05"
+        },
+        {
+            "song_name": "Nobody",
+            "artists": [
+                "Obongjayar",
+                "Sarz"
+            ],
+            "album": "Sweetness",
+            "played_at": "28/11/2026 - 17:05:09"
+        },
+        {
+            "song_name": "Rush",
+            "artists": [
+                "Odeal"
+            ],
+            "album": "For A Good Time...",
+            "played_at": "28/11/2026 - 17:02:07"
+        },
+        {
+            "song_name": "Tahitian Treat",
+            "artists": [
+                "Slime Dot"
+            ],
+            "album": "The Happening",
+            "played_at": "28/11/2026 - 16:59:10"
+        },
+        {
+            "song_name": "Sombrero",
+            "artists": [
+                "Blanco"
+            ],
+            "album": "Gilberto's Son",
+            "played_at": "28/11/2026 - 16:57:05"
+        },
+        {
+            "song_name": "COCONUT (feat. Eem Triplin)",
+            "artists": [
+                "SAILORR",
+                "Eem Triplin"
+            ],
+            "album": "FROM FLORIDA'S FINEST DELU/XXX [for my delusional ex]",
+            "played_at": "28/11/2026 - 16:54:35"
+        },
+        {
+            "song_name": "Tulips",
+            "artists": [
+                "Lollie"
+            ],
+            "album": "Tulips",
+            "played_at": "28/11/2026 - 16:52:05"
+        },
+        {
+            "song_name": "More Than Enough",
+            "artists": [
+                "Adekunle Gold"
+            ],
+            "album": "Catch Me If You Can",
+            "played_at": "28/11/2026 - 16:48:55"
+        },
+        {
+            "song_name": "PALO $ANTO (with Stormzy)",
+            "artists": [
+                "Jessie Reyez",
+                "Stormzy"
+            ],
+            "album": "$TILL PAID",
+            "played_at": "28/11/2026 - 16:45:54"
+        },
         {
             "song_name": "Open Your Eyes",
             "artists": [
@@ -1251,428 +1674,6 @@
             ],
             "album": "LONG.LIVE.A$AP (Deluxe Version)",
             "played_at": "22/11/2026 - 11:17:06"
-        },
-        {
-            "song_name": "California Gurls",
-            "artists": [
-                "Katy Perry",
-                "Snoop Dogg"
-            ],
-            "album": "Teenage Dream: The Complete Confection",
-            "played_at": "22/11/2026 - 11:13:20"
-        },
-        {
-            "song_name": "Fake Love",
-            "artists": [
-                "Drake"
-            ],
-            "album": "More Life",
-            "played_at": "22/11/2026 - 11:09:32"
-        },
-        {
-            "song_name": "Fake Love",
-            "artists": [
-                "Drake"
-            ],
-            "album": "More Life",
-            "played_at": "22/11/2026 - 01:31:47"
-        },
-        {
-            "song_name": "It Ain't Me (with Selena Gomez)",
-            "artists": [
-                "Kygo",
-                "Selena Gomez"
-            ],
-            "album": "It Ain't Me (with Selena Gomez)",
-            "played_at": "22/11/2026 - 01:20:28"
-        },
-        {
-            "song_name": "I Don't Care (with Justin Bieber)",
-            "artists": [
-                "Ed Sheeran & Justin Bieber",
-                "Justin Bieber"
-            ],
-            "album": "I Don't Care (with Justin Bieber)",
-            "played_at": "22/11/2026 - 01:16:55"
-        },
-        {
-            "song_name": "Started From the Bottom",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Nothing Was The Same",
-            "played_at": "22/11/2026 - 01:13:22"
-        },
-        {
-            "song_name": "Believer",
-            "artists": [
-                "Imagine Dragons"
-            ],
-            "album": "Evolve",
-            "played_at": "22/11/2026 - 01:10:35"
-        },
-        {
-            "song_name": "This Is What You Came For",
-            "artists": [
-                "Calvin Harris",
-                "Rihanna"
-            ],
-            "album": "This Is What You Came For",
-            "played_at": "22/11/2026 - 01:05:33"
-        },
-        {
-            "song_name": "This Is What You Came For",
-            "artists": [
-                "Calvin Harris",
-                "Rihanna"
-            ],
-            "album": "This Is What You Came For",
-            "played_at": "21/11/2026 - 20:35:54"
-        },
-        {
-            "song_name": "Scars To Your Beautiful",
-            "artists": [
-                "Alessia Cara"
-            ],
-            "album": "Know-It-All",
-            "played_at": "21/11/2026 - 20:15:59"
-        },
-        {
-            "song_name": "Right Above It",
-            "artists": [
-                "Lil Wayne",
-                "Drake"
-            ],
-            "album": "I Am Not A Human Being",
-            "played_at": "21/11/2026 - 20:10:43"
-        },
-        {
-            "song_name": "Wagon Wheel",
-            "artists": [
-                "Darius Rucker"
-            ],
-            "album": "True Believers",
-            "played_at": "21/11/2026 - 14:29:33"
-        },
-        {
-            "song_name": "What Do You Mean?",
-            "artists": [
-                "Justin Bieber"
-            ],
-            "album": "Purpose (Deluxe)",
-            "played_at": "21/11/2026 - 14:06:31"
-        },
-        {
-            "song_name": "Rude Boy",
-            "artists": [
-                "Rihanna"
-            ],
-            "album": "Rated R",
-            "played_at": "21/11/2026 - 14:03:12"
-        },
-        {
-            "song_name": "Sexy Bitch (feat. Akon)",
-            "artists": [
-                "David Guetta",
-                "Akon"
-            ],
-            "album": "One More Love",
-            "played_at": "21/11/2026 - 13:59:36"
-        },
-        {
-            "song_name": "Cold Water (feat. Justin Bieber & MØ)",
-            "artists": [
-                "Major Lazer",
-                "Justin Bieber",
-                "MØ"
-            ],
-            "album": "Cold Water (feat. Justin Bieber & MØ)",
-            "played_at": "21/11/2026 - 13:56:27"
-        },
-        {
-            "song_name": "Let Her Go",
-            "artists": [
-                "Passenger"
-            ],
-            "album": "All the Little Lights (Deluxe Version)",
-            "played_at": "21/11/2026 - 11:58:01"
-        },
-        {
-            "song_name": "Don't Wake Me Up",
-            "artists": [
-                "Chris Brown"
-            ],
-            "album": "Fortune (Expanded Edition)",
-            "played_at": "21/11/2026 - 11:41:45"
-        },
-        {
-            "song_name": "Some Nights",
-            "artists": [
-                "fun."
-            ],
-            "album": "Some Nights",
-            "played_at": "21/11/2026 - 11:38:10"
-        },
-        {
-            "song_name": "Some Nights",
-            "artists": [
-                "fun."
-            ],
-            "album": "Some Nights",
-            "played_at": "21/11/2026 - 00:40:10"
-        },
-        {
-            "song_name": "Old Town Road (feat. Billy Ray Cyrus) - Remix",
-            "artists": [
-                "Lil Nas X",
-                "Billy Ray Cyrus"
-            ],
-            "album": "7",
-            "played_at": "21/11/2026 - 00:27:10"
-        },
-        {
-            "song_name": "Black and Yellow",
-            "artists": [
-                "Wiz Khalifa"
-            ],
-            "album": "Rolling Papers",
-            "played_at": "21/11/2026 - 00:24:40"
-        },
-        {
-            "song_name": "Dark Horse",
-            "artists": [
-                "Katy Perry",
-                "Juicy J"
-            ],
-            "album": "PRISM (Deluxe)",
-            "played_at": "21/11/2026 - 00:21:09"
-        },
-        {
-            "song_name": "I Wanna Go",
-            "artists": [
-                "Britney Spears"
-            ],
-            "album": "Femme Fatale (Deluxe Version)",
-            "played_at": "21/11/2026 - 00:17:40"
-        },
-        {
-            "song_name": "Congratulations",
-            "artists": [
-                "Post Malone",
-                "Quavo"
-            ],
-            "album": "Stoney (Deluxe)",
-            "played_at": "21/11/2026 - 00:14:17"
-        },
-        {
-            "song_name": "Imma Be",
-            "artists": [
-                "Black Eyed Peas"
-            ],
-            "album": "THE E.N.D. (THE ENERGY NEVER DIES)",
-            "played_at": "21/11/2026 - 00:10:44"
-        },
-        {
-            "song_name": "Imma Be",
-            "artists": [
-                "Black Eyed Peas"
-            ],
-            "album": "THE E.N.D. (THE ENERGY NEVER DIES)",
-            "played_at": "20/11/2026 - 20:37:51"
-        },
-        {
-            "song_name": "Loyal (feat. Lil Wayne & Tyga)",
-            "artists": [
-                "Chris Brown",
-                "Lil Wayne",
-                "Tyga"
-            ],
-            "album": "X (Expanded Edition)",
-            "played_at": "20/11/2026 - 19:50:21"
-        },
-        {
-            "song_name": "Finesse - Remix; feat. Cardi B",
-            "artists": [
-                "Bruno Mars",
-                "Cardi B"
-            ],
-            "album": "Finesse (Remix) [feat. Cardi B]",
-            "played_at": "20/11/2026 - 19:46:03"
-        },
-        {
-            "song_name": "Coming Home",
-            "artists": [
-                "Diddy - Dirty Money",
-                "Skylar Grey"
-            ],
-            "album": "Last Train To Paris",
-            "played_at": "20/11/2026 - 19:42:33"
-        },
-        {
-            "song_name": "HUMBLE.",
-            "artists": [
-                "Kendrick Lamar"
-            ],
-            "album": "DAMN.",
-            "played_at": "20/11/2026 - 19:38:41"
-        },
-        {
-            "song_name": "HUMBLE.",
-            "artists": [
-                "Kendrick Lamar"
-            ],
-            "album": "DAMN.",
-            "played_at": "20/11/2026 - 19:32:09"
-        },
-        {
-            "song_name": "Sucker",
-            "artists": [
-                "Jonas Brothers"
-            ],
-            "album": "Happiness Begins",
-            "played_at": "20/11/2026 - 19:11:33"
-        },
-        {
-            "song_name": "Needed Me",
-            "artists": [
-                "Rihanna"
-            ],
-            "album": "ANTI (Deluxe)",
-            "played_at": "20/11/2026 - 19:08:39"
-        },
-        {
-            "song_name": "Summer",
-            "artists": [
-                "Calvin Harris"
-            ],
-            "album": "Motion",
-            "played_at": "20/11/2026 - 19:05:35"
-        },
-        {
-            "song_name": "GET A GRIP",
-            "artists": [
-                "Ruby Waters"
-            ],
-            "album": "GET A GRIP",
-            "played_at": "19/11/2026 - 17:13:44"
-        },
-        {
-            "song_name": "sunlight",
-            "artists": [
-                "Kublaii"
-            ],
-            "album": "sunlight",
-            "played_at": "19/11/2026 - 16:50:46"
-        },
-        {
-            "song_name": "dead end",
-            "artists": [
-                "mike."
-            ],
-            "album": "dead end",
-            "played_at": "19/11/2026 - 16:42:50"
-        },
-        {
-            "song_name": "The Long Way Home",
-            "artists": [
-                "Shoffy"
-            ],
-            "album": "The Long Way Home",
-            "played_at": "19/11/2026 - 16:35:31"
-        },
-        {
-            "song_name": "7 days a week",
-            "artists": [
-                "Mia Miles"
-            ],
-            "album": "7 days a week",
-            "played_at": "19/11/2026 - 16:32:25"
-        },
-        {
-            "song_name": "TOO SOON (feat. Babyface)",
-            "artists": [
-                "Jack Harlow",
-                "Babyface"
-            ],
-            "album": "TOO SOON (feat. Babyface)",
-            "played_at": "19/11/2026 - 16:29:58"
-        },
-        {
-            "song_name": "Open Your Eyes",
-            "artists": [
-                "GOBAITH"
-            ],
-            "album": "Open Your Eyes",
-            "played_at": "19/11/2026 - 16:27:43"
-        },
-        {
-            "song_name": "one life",
-            "artists": [
-                "charlieonnafriday"
-            ],
-            "album": "one life",
-            "played_at": "19/11/2026 - 16:24:46"
-        },
-        {
-            "song_name": "8:55 - Jend Remix",
-            "artists": [
-                "Jend",
-                "Byron Bennett"
-            ],
-            "album": "8:55 (Jend Remix)",
-            "played_at": "19/11/2026 - 16:21:51"
-        },
-        {
-            "song_name": "TOO LATE FOR YOU",
-            "artists": [
-                "alan vuong"
-            ],
-            "album": "HEAVEN SENT ME",
-            "played_at": "19/11/2026 - 16:18:43"
-        },
-        {
-            "song_name": "Eyes Open",
-            "artists": [
-                "MIND"
-            ],
-            "album": "Eyes Open",
-            "played_at": "19/11/2026 - 16:15:28"
-        },
-        {
-            "song_name": "Around You",
-            "artists": [
-                "WizTheMc"
-            ],
-            "album": "Around You",
-            "played_at": "19/11/2026 - 16:11:14"
-        },
-        {
-            "song_name": "Globetrotters",
-            "artists": [
-                "Statik Selektah",
-                "Lord Sko",
-                "Logic"
-            ],
-            "album": "Expensive Taste",
-            "played_at": "19/11/2026 - 16:09:17"
-        },
-        {
-            "song_name": "One Last Time",
-            "artists": [
-                "NM"
-            ],
-            "album": "One Last Time",
-            "played_at": "19/11/2026 - 16:06:45"
-        },
-        {
-            "song_name": "Cold Shoulder (feat. Don Toliver & Yebba)",
-            "artists": [
-                "Drake",
-                "Don Toliver",
-                "Yebba"
-            ],
-            "album": "HABIBTI (FOMO)",
-            "played_at": "19/11/2026 - 16:04:58"
         }
     ]
 }

@@ -1,6 +1,48 @@
 {
-    "total_plays": 7976,
+    "total_plays": 7981,
     "tracks": [
+        {
+            "song_name": "My Gully",
+            "artists": [
+                "Skiifall"
+            ],
+            "album": "WOIIYOIE TAPES Vol.1",
+            "played_at": "28/11/2026 - 20:16:16"
+        },
+        {
+            "song_name": "Skin Tight (feat. Steve Lacy)",
+            "artists": [
+                "Ravyn Lenae",
+                "Steve Lacy"
+            ],
+            "album": "HYPNOS",
+            "played_at": "28/11/2026 - 20:13:45"
+        },
+        {
+            "song_name": "Hotline",
+            "artists": [
+                "bLAck pARty"
+            ],
+            "album": "Hummingbird",
+            "played_at": "28/11/2026 - 20:10:05"
+        },
+        {
+            "song_name": "telly",
+            "artists": [
+                "Amindi"
+            ],
+            "album": "nice",
+            "played_at": "28/11/2026 - 20:07:44"
+        },
+        {
+            "song_name": "Mamacita",
+            "artists": [
+                "Smooky MarGielaa",
+                "A$AP Rocky"
+            ],
+            "album": "Mamacita",
+            "played_at": "28/11/2026 - 20:05:36"
+        },
         {
             "song_name": "Angel",
             "artists": [
@@ -1630,50 +1672,6 @@
             ],
             "album": "All Your Fault: Pt. 2",
             "played_at": "22/11/2026 - 11:46:39"
-        },
-        {
-            "song_name": "Look Back at It",
-            "artists": [
-                "A Boogie Wit da Hoodie"
-            ],
-            "album": "Hoodie SZN",
-            "played_at": "22/11/2026 - 11:31:46"
-        },
-        {
-            "song_name": "Breakeven",
-            "artists": [
-                "The Script"
-            ],
-            "album": "The Script",
-            "played_at": "22/11/2026 - 11:28:54"
-        },
-        {
-            "song_name": "jar of hearts",
-            "artists": [
-                "Christina Perri"
-            ],
-            "album": "lovestrong.",
-            "played_at": "22/11/2026 - 11:24:39"
-        },
-        {
-            "song_name": "Congratulations",
-            "artists": [
-                "Post Malone",
-                "Quavo"
-            ],
-            "album": "Stoney (Deluxe)",
-            "played_at": "22/11/2026 - 11:20:40"
-        },
-        {
-            "song_name": "F**kin' Problems (feat. Drake, 2 Chainz & Kendrick Lamar)",
-            "artists": [
-                "A$AP Rocky",
-                "Drake",
-                "2 Chainz",
-                "Kendrick Lamar"
-            ],
-            "album": "LONG.LIVE.A$AP (Deluxe Version)",
-            "played_at": "22/11/2026 - 11:17:06"
         }
     ]
 }

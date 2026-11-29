@@ -1,6 +1,70 @@
 {
-    "total_plays": 7981,
+    "total_plays": 7989,
     "tracks": [
+        {
+            "song_name": "why they care",
+            "artists": [
+                "Mosaé"
+            ],
+            "album": "why they care",
+            "played_at": "29/11/2026 - 13:29:26"
+        },
+        {
+            "song_name": "side by side",
+            "artists": [
+                "drill clinton"
+            ],
+            "album": "u get me.",
+            "played_at": "29/11/2026 - 13:26:40"
+        },
+        {
+            "song_name": "wildfire",
+            "artists": [
+                "origins"
+            ],
+            "album": "wildfire",
+            "played_at": "29/11/2026 - 13:23:01"
+        },
+        {
+            "song_name": "Lonely",
+            "artists": [
+                "George Truly"
+            ],
+            "album": "Lonely",
+            "played_at": "29/11/2026 - 13:19:47"
+        },
+        {
+            "song_name": "TELL 'EM YOU'RE MINE",
+            "artists": [
+                "alan vuong"
+            ],
+            "album": "HEAVEN SENT ME",
+            "played_at": "29/11/2026 - 13:17:07"
+        },
+        {
+            "song_name": "Headlights",
+            "artists": [
+                "In Color"
+            ],
+            "album": "Headlights",
+            "played_at": "29/11/2026 - 13:14:36"
+        },
+        {
+            "song_name": "COME HOME",
+            "artists": [
+                "Newport"
+            ],
+            "album": "COME HOME",
+            "played_at": "29/11/2026 - 13:11:53"
+        },
+        {
+            "song_name": "COME HOME",
+            "artists": [
+                "Newport"
+            ],
+            "album": "COME HOME",
+            "played_at": "28/11/2026 - 20:34:54"
+        },
         {
             "song_name": "My Gully",
             "artists": [
@@ -1603,75 +1667,6 @@
             ],
             "album": "York",
             "played_at": "25/11/2026 - 08:51:53"
-        },
-        {
-            "song_name": "Havana (feat. Young Thug)",
-            "artists": [
-                "Camila Cabello",
-                "Young Thug"
-            ],
-            "album": "Camila",
-            "played_at": "22/11/2026 - 13:58:27"
-        },
-        {
-            "song_name": "This Is How We Roll",
-            "artists": [
-                "Florida Georgia Line",
-                "Luke Bryan"
-            ],
-            "album": "Here's To The Good Times...This Is How We Roll",
-            "played_at": "22/11/2026 - 13:43:52"
-        },
-        {
-            "song_name": "Take Care",
-            "artists": [
-                "Drake",
-                "Rihanna"
-            ],
-            "album": "Take Care (Deluxe)",
-            "played_at": "22/11/2026 - 13:40:18"
-        },
-        {
-            "song_name": "Summer",
-            "artists": [
-                "Calvin Harris"
-            ],
-            "album": "Motion",
-            "played_at": "22/11/2026 - 13:35:48"
-        },
-        {
-            "song_name": "Story of My Life",
-            "artists": [
-                "One Direction"
-            ],
-            "album": "Midnight Memories (Deluxe)",
-            "played_at": "22/11/2026 - 13:32:12"
-        },
-        {
-            "song_name": "Die A Happy Man",
-            "artists": [
-                "Thomas Rhett"
-            ],
-            "album": "Tangled Up",
-            "played_at": "22/11/2026 - 13:28:14"
-        },
-        {
-            "song_name": "Meant to Be (feat. Florida Georgia Line)",
-            "artists": [
-                "Bebe Rexha",
-                "Florida Georgia Line"
-            ],
-            "album": "All Your Fault: Pt. 2",
-            "played_at": "22/11/2026 - 13:24:33"
-        },
-        {
-            "song_name": "Meant to Be (feat. Florida Georgia Line)",
-            "artists": [
-                "Bebe Rexha",
-                "Florida Georgia Line"
-            ],
-            "album": "All Your Fault: Pt. 2",
-            "played_at": "22/11/2026 - 11:46:39"
         }
     ]
 }

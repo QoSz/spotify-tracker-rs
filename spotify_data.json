@@ -1,6 +1,38 @@
 {
-    "total_plays": 7990,
+    "total_plays": 7994,
     "tracks": [
+        {
+            "song_name": "Floating",
+            "artists": [
+                "Moment in Time"
+            ],
+            "album": "Floating",
+            "played_at": "29/11/2026 - 17:36:14"
+        },
+        {
+            "song_name": "charlie!",
+            "artists": [
+                "Chesle"
+            ],
+            "album": "charlie!",
+            "played_at": "29/11/2026 - 17:33:41"
+        },
+        {
+            "song_name": "drive - remastered",
+            "artists": [
+                "Current Blue"
+            ],
+            "album": "baby blue (deluxe edition)",
+            "played_at": "29/11/2026 - 17:31:11"
+        },
+        {
+            "song_name": "Being There",
+            "artists": [
+                "Bennett Coast"
+            ],
+            "album": "Being There",
+            "played_at": "29/11/2026 - 17:29:37"
+        },
         {
             "song_name": "Being There",
             "artists": [
@@ -1633,39 +1665,6 @@
             ],
             "album": "Call Me",
             "played_at": "25/11/2026 - 09:05:47"
-        },
-        {
-            "song_name": "Summer In Manila (Oakland Pt.3)",
-            "artists": [
-                "Karri"
-            ],
-            "album": "Summer In Manila (Oakland Pt.3)",
-            "played_at": "25/11/2026 - 09:03:22"
-        },
-        {
-            "song_name": "Eachother",
-            "artists": [
-                "PLVTO"
-            ],
-            "album": "Eachother",
-            "played_at": "25/11/2026 - 09:00:37"
-        },
-        {
-            "song_name": "Mystery Lady",
-            "artists": [
-                "Masego",
-                "Don Toliver"
-            ],
-            "album": "Studying Abroad: Extended Stay",
-            "played_at": "25/11/2026 - 08:58:02"
-        },
-        {
-            "song_name": "Go Around",
-            "artists": [
-                "Small Town Kid"
-            ],
-            "album": "Running",
-            "played_at": "25/11/2026 - 08:54:20"
         }
     ]
 }

@@ -1,6 +1,42 @@
 {
-    "total_plays": 7994,
+    "total_plays": 7998,
     "tracks": [
+        {
+            "song_name": "Call Me Back",
+            "artists": [
+                "Gavin Moss",
+                "RUSSI",
+                "ZILO"
+            ],
+            "album": "Call Me Back",
+            "played_at": "29/11/2026 - 17:47:13"
+        },
+        {
+            "song_name": "Brave",
+            "artists": [
+                "Texture"
+            ],
+            "album": "Brave",
+            "played_at": "29/11/2026 - 17:44:39"
+        },
+        {
+            "song_name": "No Love",
+            "artists": [
+                "Sainté",
+                "Miraa May"
+            ],
+            "album": "Out the Blue",
+            "played_at": "29/11/2026 - 17:42:13"
+        },
+        {
+            "song_name": "Recognize",
+            "artists": [
+                "Russ",
+                "Jessy Blakemore"
+            ],
+            "album": "Recognize",
+            "played_at": "29/11/2026 - 17:39:09"
+        },
         {
             "song_name": "Floating",
             "artists": [
@@ -1631,40 +1667,6 @@
             ],
             "album": "Brave",
             "played_at": "25/11/2026 - 09:17:26"
-        },
-        {
-            "song_name": "I Choose You (Day)",
-            "artists": [
-                "Small Town Kid"
-            ],
-            "album": "I Choose You",
-            "played_at": "25/11/2026 - 09:14:59"
-        },
-        {
-            "song_name": "think about",
-            "artists": [
-                "zone"
-            ],
-            "album": "think about",
-            "played_at": "25/11/2026 - 09:11:39"
-        },
-        {
-            "song_name": "How I Feel",
-            "artists": [
-                "ItsArius",
-                "Lynnic",
-                "Lighthouse"
-            ],
-            "album": "How I Feel",
-            "played_at": "25/11/2026 - 09:08:54"
-        },
-        {
-            "song_name": "Call Me",
-            "artists": [
-                "Onlyfriends"
-            ],
-            "album": "Call Me",
-            "played_at": "25/11/2026 - 09:05:47"
         }
     ]
 }

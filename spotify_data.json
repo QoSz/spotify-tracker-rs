@@ -1,6 +1,58 @@
 {
-    "total_plays": 8007,
+    "total_plays": 8013,
     "tracks": [
+        {
+            "song_name": "Spinnin (feat. Nemzzz) - Segway Remix",
+            "artists": [
+                "ONEFOUR",
+                "Nemzzz",
+                "Segway"
+            ],
+            "album": "Look At Me Now",
+            "played_at": "01/12/2026 - 11:58:31"
+        },
+        {
+            "song_name": "4AM",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "01/12/2026 - 11:55:44"
+        },
+        {
+            "song_name": "GEEKIN (feat. Lil Yachty)",
+            "artists": [
+                "Nemzzz",
+                "Lil Yachty"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "01/12/2026 - 11:53:15"
+        },
+        {
+            "song_name": "COLD",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "RENT'S DUE (DELUXE)",
+            "played_at": "01/12/2026 - 11:49:36"
+        },
+        {
+            "song_name": "GASS (feat. Travis Scott)",
+            "artists": [
+                "Nemzzz",
+                "Travis Scott"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "01/12/2026 - 11:41:48"
+        },
+        {
+            "song_name": "Fly High Brother",
+            "artists": [
+                "Lewis Knaggs"
+            ],
+            "album": "Fly High Brother",
+            "played_at": "01/12/2026 - 06:48:01"
+        },
         {
             "song_name": "Broken Hearts (feat. Central Cee & Jorja Smith)",
             "artists": [
@@ -1611,61 +1663,6 @@
             ],
             "album": "Say My Name",
             "played_at": "25/11/2026 - 10:29:11"
-        },
-        {
-            "song_name": "The Hardest Part (feat. Leon Bridges)",
-            "artists": [
-                "Olivia Dean",
-                "Leon Bridges"
-            ],
-            "album": "The Hardest Part (feat. Leon Bridges)",
-            "played_at": "25/11/2026 - 10:27:13"
-        },
-        {
-            "song_name": "Cold Shoulder (feat. Don Toliver & Yebba)",
-            "artists": [
-                "Drake",
-                "Don Toliver",
-                "Yebba"
-            ],
-            "album": "HABIBTI (FOMO)",
-            "played_at": "25/11/2026 - 10:24:24"
-        },
-        {
-            "song_name": "Morocco",
-            "artists": [
-                "zolaaa",
-                "KMST"
-            ],
-            "album": "Morocco",
-            "played_at": "25/11/2026 - 10:20:36"
-        },
-        {
-            "song_name": "Recognize",
-            "artists": [
-                "Russ",
-                "Jessy Blakemore"
-            ],
-            "album": "Recognize",
-            "played_at": "25/11/2026 - 10:18:29"
-        },
-        {
-            "song_name": "TOO SOON (feat. Babyface)",
-            "artists": [
-                "Jack Harlow",
-                "Babyface"
-            ],
-            "album": "TOO SOON (feat. Babyface)",
-            "played_at": "25/11/2026 - 09:51:40"
-        },
-        {
-            "song_name": "luther (with sza)",
-            "artists": [
-                "Kendrick Lamar",
-                "SZA"
-            ],
-            "album": "GNX",
-            "played_at": "25/11/2026 - 09:49:25"
         }
     ]
 }

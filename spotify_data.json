@@ -1,5 +1,5 @@
 {
-    "total_plays": 7999,
+    "total_plays": 8007,
     "tracks": [
         {
             "song_name": "Broken Hearts (feat. Central Cee & Jorja Smith)",
@@ -80,6 +80,14 @@
             "played_at": "29/11/2026 - 17:29:37"
         },
         {
+            "song_name": "Habits II",
+            "artists": [
+                "49th & Main"
+            ],
+            "album": "B.O.A.T.S. (Mixtape)",
+            "played_at": "29/11/2026 - 13:55:16"
+        },
+        {
             "song_name": "Being There",
             "artists": [
                 "Bennett Coast"
@@ -88,12 +96,68 @@
             "played_at": "29/11/2026 - 13:54:26"
         },
         {
+            "song_name": "Bikini Behavior",
+            "artists": [
+                "Rico Burgos"
+            ],
+            "album": "Bikini Behavior",
+            "played_at": "29/11/2026 - 13:44:58"
+        },
+        {
+            "song_name": "Blue Skies, Big Nights",
+            "artists": [
+                "Will Hearn"
+            ],
+            "album": "Blue Skies, Big Nights",
+            "played_at": "29/11/2026 - 13:43:33"
+        },
+        {
+            "song_name": "Is There Anyone?",
+            "artists": [
+                "In Color"
+            ],
+            "album": "Is There Anyone?",
+            "played_at": "29/11/2026 - 13:40:48"
+        },
+        {
+            "song_name": "Feels Like Deja Vu",
+            "artists": [
+                "The Sways"
+            ],
+            "album": "The Sways",
+            "played_at": "29/11/2026 - 13:37:47"
+        },
+        {
+            "song_name": "king of loathing",
+            "artists": [
+                "Jonah Zed"
+            ],
+            "album": "LOVEGONEBY",
+            "played_at": "29/11/2026 - 13:33:31"
+        },
+        {
+            "song_name": "Daydreams",
+            "artists": [
+                "almost a.m."
+            ],
+            "album": "Doing Nothing, Going Nowhere",
+            "played_at": "29/11/2026 - 13:30:53"
+        },
+        {
             "song_name": "why they care",
             "artists": [
                 "Mosaé"
             ],
             "album": "why they care",
             "played_at": "29/11/2026 - 13:29:26"
+        },
+        {
+            "song_name": "coastlines",
+            "artists": [
+                "Solo Kei"
+            ],
+            "album": "coastlines",
+            "played_at": "29/11/2026 - 13:28:05"
         },
         {
             "song_name": "side by side",
@@ -1602,73 +1666,6 @@
             ],
             "album": "GNX",
             "played_at": "25/11/2026 - 09:49:25"
-        },
-        {
-            "song_name": "Rein Me In (with Olivia Dean)",
-            "artists": [
-                "Sam Fender",
-                "Olivia Dean"
-            ],
-            "album": "People Watching (Deluxe Edition)",
-            "played_at": "25/11/2026 - 09:46:35"
-        },
-        {
-            "song_name": "Bis Der Himmel Leiser Wird",
-            "artists": [
-                "NOVEMBER KID",
-                "Anna Grey"
-            ],
-            "album": "Bis Der Himmel Leiser Wird",
-            "played_at": "25/11/2026 - 09:41:02"
-        },
-        {
-            "song_name": "Jump",
-            "artists": [
-                "MIND"
-            ],
-            "album": "Jump",
-            "played_at": "25/11/2026 - 09:38:50"
-        },
-        {
-            "song_name": "Pretty Little Fears (feat. J. Cole)",
-            "artists": [
-                "6LACK",
-                "J. Cole"
-            ],
-            "album": "East Atlanta Love Letter",
-            "played_at": "25/11/2026 - 09:34:12"
-        },
-        {
-            "song_name": "Music All Over Her Body",
-            "artists": [
-                "Finn Askew"
-            ],
-            "album": "Music All Over Her Body",
-            "played_at": "25/11/2026 - 09:30:18"
-        },
-        {
-            "song_name": "Over My Dead Body",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Take Care (Deluxe)",
-            "played_at": "25/11/2026 - 09:27:52"
-        },
-        {
-            "song_name": "YUKON",
-            "artists": [
-                "Justin Bieber"
-            ],
-            "album": "SWAG LIVE FROM COACHELLA (Weekend I)",
-            "played_at": "25/11/2026 - 09:23:27"
-        },
-        {
-            "song_name": "Sandman",
-            "artists": [
-                "A$AP Rocky"
-            ],
-            "album": "LIVE.LOVE.A$AP",
-            "played_at": "25/11/2026 - 09:20:39"
         }
     ]
 }

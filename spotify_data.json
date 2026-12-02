@@ -1,6 +1,134 @@
 {
-    "total_plays": 8020,
+    "total_plays": 8035,
     "tracks": [
+        {
+            "song_name": "Nail Tech",
+            "artists": [
+                "Jack Harlow"
+            ],
+            "album": "Nail Tech",
+            "played_at": "02/12/2026 - 16:35:42"
+        },
+        {
+            "song_name": "Magic In The Hamptons (feat. Lil Yachty)",
+            "artists": [
+                "Social House",
+                "Lil Yachty"
+            ],
+            "album": "Magic In The Hamptons (feat. Lil Yachty)",
+            "played_at": "02/12/2026 - 16:32:23"
+        },
+        {
+            "song_name": "Raindance (feat. Tems)",
+            "artists": [
+                "Dave",
+                "Tems"
+            ],
+            "album": "The Boy Who Played the Harp",
+            "played_at": "02/12/2026 - 16:29:45"
+        },
+        {
+            "song_name": "Los Pollos Hermanos",
+            "artists": [
+                "Knucks"
+            ],
+            "album": "ALPHA PLACE",
+            "played_at": "02/12/2026 - 16:26:12"
+        },
+        {
+            "song_name": "God's Plan",
+            "artists": [
+                "Drake"
+            ],
+            "album": "Scorpion",
+            "played_at": "02/12/2026 - 16:24:44"
+        },
+        {
+            "song_name": "STAY HERE 4 LIFE (feat. Brent Faiyaz)",
+            "artists": [
+                "A$AP Rocky",
+                "Brent Faiyaz"
+            ],
+            "album": "Don't Be Dumb",
+            "played_at": "02/12/2026 - 16:18:06"
+        },
+        {
+            "song_name": "STAY HERE 4 LIFE (feat. Brent Faiyaz)",
+            "artists": [
+                "A$AP Rocky",
+                "Brent Faiyaz"
+            ],
+            "album": "Don't Be Dumb",
+            "played_at": "02/12/2026 - 13:32:59"
+        },
+        {
+            "song_name": "Push It",
+            "artists": [
+                "MIND"
+            ],
+            "album": "First Contact",
+            "played_at": "02/12/2026 - 13:21:06"
+        },
+        {
+            "song_name": "Anybody",
+            "artists": [
+                "Lil Mosey"
+            ],
+            "album": "Anybody",
+            "played_at": "02/12/2026 - 13:18:39"
+        },
+        {
+            "song_name": "Starcrusin",
+            "artists": [
+                "Dubbygotbars",
+                "Charles Infamous"
+            ],
+            "album": "Starcrusin",
+            "played_at": "02/12/2026 - 13:16:36"
+        },
+        {
+            "song_name": "2 Mazza (feat. Drake)",
+            "artists": [
+                "Smiley",
+                "Drake"
+            ],
+            "album": "Don't Box Me In",
+            "played_at": "02/12/2026 - 13:14:28"
+        },
+        {
+            "song_name": "Did It Again",
+            "artists": [
+                "Lil Tecca"
+            ],
+            "album": "We Love You Tecca",
+            "played_at": "02/12/2026 - 13:11:23"
+        },
+        {
+            "song_name": "On God (feat. Gucci Mane & Cootie)",
+            "artists": [
+                "BiC Fizzle",
+                "Gucci Mane",
+                "Cootie"
+            ],
+            "album": "On God (feat. Gucci Mane & Cootie)",
+            "played_at": "02/12/2026 - 13:09:33"
+        },
+        {
+            "song_name": "Wildflower",
+            "artists": [
+                "MDMA"
+            ],
+            "album": "Peak Of Molly",
+            "played_at": "02/12/2026 - 13:06:55"
+        },
+        {
+            "song_name": "Shut up My Moms Calling",
+            "artists": [
+                "Hotel Ugly"
+            ],
+            "album": "Shut up My Moms Calling",
+            "played_at": "02/12/2026 - 13:03:35"
+        },
         {
             "song_name": "I'm Good (Blue)",
             "artists": [
@@ -1541,129 +1669,6 @@
             ],
             "album": "Around You",
             "played_at": "25/11/2026 - 14:06:51"
-        },
-        {
-            "song_name": "Backends Fasho",
-            "artists": [
-                "Offset"
-            ],
-            "album": "KIARI",
-            "played_at": "25/11/2026 - 14:04:54"
-        },
-        {
-            "song_name": "Love Eyes",
-            "artists": [
-                "Dear Sunday"
-            ],
-            "album": "Draw 4",
-            "played_at": "25/11/2026 - 14:02:31"
-        },
-        {
-            "song_name": "My Honey",
-            "artists": [
-                "George Truly"
-            ],
-            "album": "My Honey",
-            "played_at": "25/11/2026 - 13:58:59"
-        },
-        {
-            "song_name": "Overthink (feat. Elmiene)",
-            "artists": [
-                "Wale",
-                "Elmiene"
-            ],
-            "album": "Overthink (feat. Elmiene)",
-            "played_at": "25/11/2026 - 13:56:57"
-        },
-        {
-            "song_name": "Maze",
-            "artists": [
-                "h41dn"
-            ],
-            "album": "Maze",
-            "played_at": "25/11/2026 - 13:53:37"
-        },
-        {
-            "song_name": "Eyes Open",
-            "artists": [
-                "MIND"
-            ],
-            "album": "Eyes Open",
-            "played_at": "25/11/2026 - 13:49:20"
-        },
-        {
-            "song_name": "Fickle",
-            "artists": [
-                "Newport"
-            ],
-            "album": "Fickle",
-            "played_at": "25/11/2026 - 13:45:07"
-        },
-        {
-            "song_name": "ME AGAIN!",
-            "artists": [
-                "Never Ending Fall"
-            ],
-            "album": "MOMENTUM!",
-            "played_at": "25/11/2026 - 13:41:58"
-        },
-        {
-            "song_name": "one life",
-            "artists": [
-                "charlieonnafriday"
-            ],
-            "album": "one life",
-            "played_at": "25/11/2026 - 13:38:15"
-        },
-        {
-            "song_name": "everything was fickle (feat. Arden Jones)",
-            "artists": [
-                "Newport",
-                "Arden Jones"
-            ],
-            "album": "everything was fickle (feat. Arden Jones)",
-            "played_at": "25/11/2026 - 13:35:20"
-        },
-        {
-            "song_name": "8:55 - Jend Remix",
-            "artists": [
-                "Jend",
-                "Byron Bennett"
-            ],
-            "album": "8:55 (Jend Remix)",
-            "played_at": "25/11/2026 - 13:32:11"
-        },
-        {
-            "song_name": "Trance Dance",
-            "artists": [
-                "ODIE"
-            ],
-            "album": "Trance Dance",
-            "played_at": "25/11/2026 - 13:29:04"
-        },
-        {
-            "song_name": "sunlight",
-            "artists": [
-                "Kublaii"
-            ],
-            "album": "sunlight",
-            "played_at": "25/11/2026 - 13:25:25"
-        },
-        {
-            "song_name": "Juice",
-            "artists": [
-                "Schur"
-            ],
-            "album": "Juice",
-            "played_at": "25/11/2026 - 13:22:32"
-        },
-        {
-            "song_name": "A COLD PLAY",
-            "artists": [
-                "The Kid LAROI"
-            ],
-            "album": "BEFORE I FORGET",
-            "played_at": "25/11/2026 - 13:19:10"
         }
     ]
 }

@@ -1,6 +1,47 @@
 {
-    "total_plays": 8013,
+    "total_plays": 8018,
     "tracks": [
+        {
+            "song_name": "Goodbye Pork Pie Hat",
+            "artists": [
+                "Charles Mingus"
+            ],
+            "album": "Mingus Ah Um",
+            "played_at": "01/12/2026 - 21:06:24"
+        },
+        {
+            "song_name": "The Man I Love",
+            "artists": [
+                "Simon Schott"
+            ],
+            "album": "Bar Piano:Plays Your Favorite Evergreens, Vol.1",
+            "played_at": "01/12/2026 - 20:55:36"
+        },
+        {
+            "song_name": "It Never Entered My Mind",
+            "artists": [
+                "Gerard Kleijn",
+                "Guillermo Celano"
+            ],
+            "album": "It Never Entered My Mind",
+            "played_at": "01/12/2026 - 20:53:55"
+        },
+        {
+            "song_name": "November Rain",
+            "artists": [
+                "James Butler"
+            ],
+            "album": "November Rain",
+            "played_at": "01/12/2026 - 20:48:39"
+        },
+        {
+            "song_name": "I've Grown Accustomed To Your Face",
+            "artists": [
+                "Chet Baker"
+            ],
+            "album": "The Legendary Riverside Albums",
+            "played_at": "01/12/2026 - 20:45:30"
+        },
         {
             "song_name": "Spinnin (feat. Nemzzz) - Segway Remix",
             "artists": [
@@ -1622,47 +1663,6 @@
             ],
             "album": "Chinatowns Favorite",
             "played_at": "25/11/2026 - 11:24:19"
-        },
-        {
-            "song_name": "Rewind",
-            "artists": [
-                "YLA Howe"
-            ],
-            "album": "Rewind",
-            "played_at": "25/11/2026 - 11:04:13"
-        },
-        {
-            "song_name": "Moon & Stars (feat. Maggie Lindemann)",
-            "artists": [
-                "$NOT",
-                "Maggie Lindemann"
-            ],
-            "album": "- TRAGEDY +",
-            "played_at": "25/11/2026 - 11:02:08"
-        },
-        {
-            "song_name": "Ripple - soft version",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Blue Sky Mentality (Complete Edition)",
-            "played_at": "25/11/2026 - 10:35:28"
-        },
-        {
-            "song_name": "Bloom",
-            "artists": [
-                "oskar med k"
-            ],
-            "album": "Bloom",
-            "played_at": "25/11/2026 - 10:32:44"
-        },
-        {
-            "song_name": "Say My Name",
-            "artists": [
-                "Eyewitness"
-            ],
-            "album": "Say My Name",
-            "played_at": "25/11/2026 - 10:29:11"
         }
     ]
 }

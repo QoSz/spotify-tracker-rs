@@ -1,6 +1,14 @@
 {
-    "total_plays": 8035,
+    "total_plays": 8036,
     "tracks": [
+        {
+            "song_name": "thailand",
+            "artists": [
+                "Roddy Ricch"
+            ],
+            "album": "LIVE LIFE FAST",
+            "played_at": "02/12/2026 - 16:48:02"
+        },
         {
             "song_name": "Nail Tech",
             "artists": [
@@ -1661,14 +1669,6 @@
             ],
             "album": "Sweet Action II",
             "played_at": "25/11/2026 - 14:09:04"
-        },
-        {
-            "song_name": "Around You",
-            "artists": [
-                "WizTheMc"
-            ],
-            "album": "Around You",
-            "played_at": "25/11/2026 - 14:06:51"
         }
     ]
 }

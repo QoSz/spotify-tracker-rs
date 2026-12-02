@@ -1,6 +1,14 @@
 {
-    "total_plays": 8018,
+    "total_plays": 8019,
     "tracks": [
+        {
+            "song_name": "Georgia On My Mind",
+            "artists": [
+                "Oscar Peterson Trio"
+            ],
+            "album": "Night Train (Expanded Edition)",
+            "played_at": "01/12/2026 - 22:30:37"
+        },
         {
             "song_name": "Goodbye Pork Pie Hat",
             "artists": [
@@ -1655,14 +1663,6 @@
             ],
             "album": "BEFORE I FORGET",
             "played_at": "25/11/2026 - 11:36:56"
-        },
-        {
-            "song_name": "Landed in Brooklyn",
-            "artists": [
-                "Khantrast"
-            ],
-            "album": "Chinatowns Favorite",
-            "played_at": "25/11/2026 - 11:24:19"
         }
     ]
 }

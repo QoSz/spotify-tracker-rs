@@ -1,6 +1,46 @@
 {
-    "total_plays": 8048,
+    "total_plays": 8053,
     "tracks": [
+        {
+            "song_name": "Daisy Chains",
+            "artists": [
+                "Sam Wray"
+            ],
+            "album": "Dutch Water",
+            "played_at": "07/12/2026 - 09:29:31"
+        },
+        {
+            "song_name": "girl next door",
+            "artists": [
+                "Solo Kei"
+            ],
+            "album": "girl next door",
+            "played_at": "07/12/2026 - 09:26:37"
+        },
+        {
+            "song_name": "Allison",
+            "artists": [
+                "Bennett Coast"
+            ],
+            "album": "Fashion For The Mourning",
+            "played_at": "07/12/2026 - 09:24:00"
+        },
+        {
+            "song_name": "I Don't Think You'd Understand",
+            "artists": [
+                "Rec Hall"
+            ],
+            "album": "You Know Where To Find Me",
+            "played_at": "07/12/2026 - 09:20:16"
+        },
+        {
+            "song_name": "Change Your Mind",
+            "artists": [
+                "SAINT KID"
+            ],
+            "album": "Love Letters",
+            "played_at": "07/12/2026 - 09:17:42"
+        },
         {
             "song_name": "Love Me Wrong",
             "artists": [
@@ -1626,47 +1666,6 @@
             ],
             "album": "Portal",
             "played_at": "26/11/2026 - 11:11:48"
-        },
-        {
-            "song_name": "I Guess It’s Fuck Me",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Her Loss",
-            "played_at": "26/11/2026 - 11:04:00"
-        },
-        {
-            "song_name": "Thoughts from a Balcony",
-            "artists": [
-                "Mac Miller"
-            ],
-            "album": "Macadelic",
-            "played_at": "25/11/2026 - 22:00:52"
-        },
-        {
-            "song_name": "All I Had",
-            "artists": [
-                "DRMS"
-            ],
-            "album": "Change My Mind",
-            "played_at": "25/11/2026 - 20:54:47"
-        },
-        {
-            "song_name": "LIFE IS A GAMBLE",
-            "artists": [
-                "Tame Tiger"
-            ],
-            "album": "LIFE IS A GAMBLE",
-            "played_at": "25/11/2026 - 20:52:07"
-        },
-        {
-            "song_name": "Only You (with Burna Boy)",
-            "artists": [
-                "J. Cole",
-                "Burna Boy"
-            ],
-            "album": "The Fall-Off",
-            "played_at": "25/11/2026 - 20:49:24"
         }
     ]
 }

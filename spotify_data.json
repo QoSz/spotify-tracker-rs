@@ -1,6 +1,15 @@
 {
-    "total_plays": 8053,
+    "total_plays": 8054,
     "tracks": [
+        {
+            "song_name": "dirt",
+            "artists": [
+                "Dominic Dailey",
+                "char!"
+            ],
+            "album": "dirt",
+            "played_at": "07/12/2026 - 09:47:38"
+        },
         {
             "song_name": "Daisy Chains",
             "artists": [
@@ -1658,14 +1667,6 @@
             ],
             "album": "Portal",
             "played_at": "26/11/2026 - 12:38:49"
-        },
-        {
-            "song_name": "So Cold",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "26/11/2026 - 11:11:48"
         }
     ]
 }

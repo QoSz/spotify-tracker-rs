@@ -1,6 +1,56 @@
 {
-    "total_plays": 8054,
+    "total_plays": 8083,
     "tracks": [
+        {
+            "song_name": "4AM",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "08/12/2026 - 11:48:55"
+        },
+        {
+            "song_name": "GASS (feat. Travis Scott)",
+            "artists": [
+                "Nemzzz",
+                "Travis Scott"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "08/12/2026 - 11:40:32"
+        },
+        {
+            "song_name": "Mr. Rager",
+            "artists": [
+                "Kid Cudi"
+            ],
+            "album": "Man On The Moon II: The Legend Of Mr. Rager",
+            "played_at": "07/12/2026 - 13:37:51"
+        },
+        {
+            "song_name": "Word is Bond",
+            "artists": [
+                "Khantrast"
+            ],
+            "album": "Chinatowns Favorite",
+            "played_at": "07/12/2026 - 13:22:05"
+        },
+        {
+            "song_name": "Word is Bond",
+            "artists": [
+                "Khantrast"
+            ],
+            "album": "Chinatowns Favorite",
+            "played_at": "07/12/2026 - 10:15:58"
+        },
+        {
+            "song_name": "Heart In Pieces",
+            "artists": [
+                "Future",
+                "Lil Uzi Vert"
+            ],
+            "album": "Pluto x Baby Pluto (Deluxe)",
+            "played_at": "07/12/2026 - 10:01:47"
+        },
         {
             "song_name": "dirt",
             "artists": [
@@ -99,6 +149,15 @@
             "played_at": "07/12/2026 - 08:50:24"
         },
         {
+            "song_name": "Let It All Work Out",
+            "artists": [
+                "Lil Wayne",
+                "Sampha"
+            ],
+            "album": "Tha Carter V",
+            "played_at": "07/12/2026 - 08:49:49"
+        },
+        {
             "song_name": "Changes",
             "artists": [
                 "DRKTMS",
@@ -146,6 +205,187 @@
             ],
             "album": "Sway",
             "played_at": "07/12/2026 - 08:32:18"
+        },
+        {
+            "song_name": "So Cold",
+            "artists": [
+                "Balu Brigada"
+            ],
+            "album": "Portal",
+            "played_at": "07/12/2026 - 08:30:08"
+        },
+        {
+            "song_name": "Shards",
+            "artists": [
+                "Small Town Kid"
+            ],
+            "album": "Your Eyes",
+            "played_at": "07/12/2026 - 08:21:56"
+        },
+        {
+            "song_name": "We Run",
+            "artists": [
+                "Small Town Kid"
+            ],
+            "album": "We Run",
+            "played_at": "07/12/2026 - 08:11:38"
+        },
+        {
+            "song_name": "What You Saying",
+            "artists": [
+                "Lil Uzi Vert"
+            ],
+            "album": "What You Saying",
+            "played_at": "07/12/2026 - 08:09:03"
+        },
+        {
+            "song_name": "Running",
+            "artists": [
+                "Calu",
+                "Asphodelle"
+            ],
+            "album": "Running",
+            "played_at": "07/12/2026 - 08:03:08"
+        },
+        {
+            "song_name": "In This Land",
+            "artists": [
+                "Habe",
+                "Will Hearn"
+            ],
+            "album": "In This Land",
+            "played_at": "06/12/2026 - 11:10:33"
+        },
+        {
+            "song_name": "Be This Way",
+            "artists": [
+                "thebandfriday"
+            ],
+            "album": "Be This Way",
+            "played_at": "06/12/2026 - 10:57:51"
+        },
+        {
+            "song_name": "Harmless",
+            "artists": [
+                "Will Swinton"
+            ],
+            "album": "Harmless",
+            "played_at": "06/12/2026 - 10:49:53"
+        },
+        {
+            "song_name": "Ripple",
+            "artists": [
+                "Good Neighbours"
+            ],
+            "album": "Blue Sky Mentality (Complete Edition)",
+            "played_at": "06/12/2026 - 10:47:35"
+        },
+        {
+            "song_name": "Smithereens",
+            "artists": [
+                "Brent de la Cruz"
+            ],
+            "album": "RENDEZVOUS, 1998.",
+            "played_at": "06/12/2026 - 10:45:01"
+        },
+        {
+            "song_name": "Smithereens",
+            "artists": [
+                "Brent de la Cruz"
+            ],
+            "album": "RENDEZVOUS, 1998.",
+            "played_at": "06/12/2026 - 10:17:12"
+        },
+        {
+            "song_name": "HONEST",
+            "artists": [
+                "Newport"
+            ],
+            "album": "HONEST",
+            "played_at": "06/12/2026 - 10:02:24"
+        },
+        {
+            "song_name": "girl next door",
+            "artists": [
+                "Solo Kei"
+            ],
+            "album": "girl next door",
+            "played_at": "06/12/2026 - 09:59:04"
+        },
+        {
+            "song_name": "Energy",
+            "artists": [
+                "Montazona"
+            ],
+            "album": "Futures Undone",
+            "played_at": "06/12/2026 - 09:56:27"
+        },
+        {
+            "song_name": "Energy",
+            "artists": [
+                "Montazona"
+            ],
+            "album": "Futures Undone",
+            "played_at": "06/12/2026 - 09:36:57"
+        },
+        {
+            "song_name": "Succubus",
+            "artists": [
+                "Evening Elephants"
+            ],
+            "album": "Succubus",
+            "played_at": "06/12/2026 - 09:26:03"
+        },
+        {
+            "song_name": "High",
+            "artists": [
+                "In Color"
+            ],
+            "album": "High",
+            "played_at": "06/12/2026 - 09:23:44"
+        },
+        {
+            "song_name": "Trap [Feat. Lil Baby]",
+            "artists": [
+                "SAINt JHN",
+                "Lil Baby"
+            ],
+            "album": "Ghetto Lenny's Love Songs",
+            "played_at": "04/12/2026 - 08:54:18"
+        },
+        {
+            "song_name": "Retro Feelings",
+            "artists": [
+                "Bby Yoshando"
+            ],
+            "album": "Retro Feelings",
+            "played_at": "04/12/2026 - 08:39:39"
+        },
+        {
+            "song_name": "Own It (feat. Ed Sheeran & Burna Boy)",
+            "artists": [
+                "Stormzy",
+                "Burna Boy",
+                "Ed Sheeran"
+            ],
+            "album": "Heavy Is The Head",
+            "played_at": "04/12/2026 - 08:37:13"
+        },
+        {
+            "song_name": "Love Me",
+            "artists": [
+                "Lil Tecca"
+            ],
+            "album": "We Love You Tecca",
+            "played_at": "04/12/2026 - 08:29:54"
+        },
+        {
+            "song_name": "thailand",
+            "artists": [
+                "Roddy Ricch"
+            ],
+            "album": "LIVE LIFE FAST",
+            "played_at": "04/12/2026 - 08:16:08"
         },
         {
             "song_name": "thailand",
@@ -1424,249 +1664,6 @@
             ],
             "album": "This Dance",
             "played_at": "28/11/2026 - 00:35:43"
-        },
-        {
-            "song_name": "Backseat",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "28/11/2026 - 00:33:17"
-        },
-        {
-            "song_name": "Sex & Drugs",
-            "artists": [
-                "Temper City"
-            ],
-            "album": "Sex & Drugs",
-            "played_at": "28/11/2026 - 00:27:00"
-        },
-        {
-            "song_name": "No Love",
-            "artists": [
-                "Sainté",
-                "Miraa May"
-            ],
-            "album": "Out the Blue",
-            "played_at": "28/11/2026 - 00:23:52"
-        },
-        {
-            "song_name": "Just Slide (ft Jaden)",
-            "artists": [
-                "Harry Hudson",
-                "Jaden"
-            ],
-            "album": "Hey, I'm Here For You",
-            "played_at": "28/11/2026 - 00:20:48"
-        },
-        {
-            "song_name": "music when i'm high - stripped",
-            "artists": [
-                "Stevie Daniels"
-            ],
-            "album": "music when i'm high - stripped",
-            "played_at": "28/11/2026 - 00:18:16"
-        },
-        {
-            "song_name": "Superstar",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Superstar",
-            "played_at": "28/11/2026 - 00:15:15"
-        },
-        {
-            "song_name": "Out My Mind",
-            "artists": [
-                "canyon."
-            ],
-            "album": "ADHD",
-            "played_at": "28/11/2026 - 00:12:42"
-        },
-        {
-            "song_name": "Redemption (feat. Nemzzz)",
-            "artists": [
-                "Kidwild",
-                "Nemzzz"
-            ],
-            "album": "Redemption (feat. Nemzzz)",
-            "played_at": "27/11/2026 - 13:19:57"
-        },
-        {
-            "song_name": "Escape",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "Escape",
-            "played_at": "27/11/2026 - 13:08:51"
-        },
-        {
-            "song_name": "Spinnin (feat. Nemzzz) - Segway Remix",
-            "artists": [
-                "ONEFOUR",
-                "Nemzzz",
-                "Segway"
-            ],
-            "album": "Look At Me Now",
-            "played_at": "27/11/2026 - 13:05:07"
-        },
-        {
-            "song_name": "4AM",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "LOCKED IN",
-            "played_at": "27/11/2026 - 13:02:32"
-        },
-        {
-            "song_name": "GEEKIN (feat. Lil Yachty)",
-            "artists": [
-                "Nemzzz",
-                "Lil Yachty"
-            ],
-            "album": "LOCKED IN",
-            "played_at": "27/11/2026 - 13:00:03"
-        },
-        {
-            "song_name": "GEEKIN (feat. Lil Yachty)",
-            "artists": [
-                "Nemzzz",
-                "Lil Yachty"
-            ],
-            "album": "LOCKED IN",
-            "played_at": "27/11/2026 - 11:28:47"
-        },
-        {
-            "song_name": "COLD",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "RENT'S DUE (DELUXE)",
-            "played_at": "27/11/2026 - 11:28:02"
-        },
-        {
-            "song_name": "GASS (feat. Travis Scott)",
-            "artists": [
-                "Nemzzz",
-                "Travis Scott"
-            ],
-            "album": "LOCKED IN",
-            "played_at": "27/11/2026 - 11:25:45"
-        },
-        {
-            "song_name": "Never Someone Like You",
-            "artists": [
-                "Why U So",
-                "Enginse"
-            ],
-            "album": "Never Someone Like You",
-            "played_at": "26/11/2026 - 20:21:15"
-        },
-        {
-            "song_name": "INTERSTATE",
-            "artists": [
-                "Newport"
-            ],
-            "album": "INTERSTATE",
-            "played_at": "26/11/2026 - 20:19:18"
-        },
-        {
-            "song_name": "STARCHASER",
-            "artists": [
-                "Kiremi"
-            ],
-            "album": "STARCHASER",
-            "played_at": "26/11/2026 - 20:16:42"
-        },
-        {
-            "song_name": "Grin",
-            "artists": [
-                "BAYNK"
-            ],
-            "album": "SENESCENCE",
-            "played_at": "26/11/2026 - 20:13:32"
-        },
-        {
-            "song_name": "What Can I Do",
-            "artists": [
-                "H:dn"
-            ],
-            "album": "What Can I Do",
-            "played_at": "26/11/2026 - 20:10:49"
-        },
-        {
-            "song_name": "Never Leave You Alone",
-            "artists": [
-                "Alexander Nate"
-            ],
-            "album": "Never Leave You Alone",
-            "played_at": "26/11/2026 - 20:08:27"
-        },
-        {
-            "song_name": "Call Me Back",
-            "artists": [
-                "Gavin Moss",
-                "RUSSI",
-                "ZILO"
-            ],
-            "album": "Call Me Back",
-            "played_at": "26/11/2026 - 20:04:17"
-        },
-        {
-            "song_name": "1970",
-            "artists": [
-                "Schur"
-            ],
-            "album": "Cactus",
-            "played_at": "26/11/2026 - 20:01:43"
-        },
-        {
-            "song_name": "Float Through The Ceiling",
-            "artists": [
-                "DWLLRS"
-            ],
-            "album": "Float Through The Ceiling",
-            "played_at": "26/11/2026 - 19:58:28"
-        },
-        {
-            "song_name": "Violent Crimes",
-            "artists": [
-                "Kanye West"
-            ],
-            "album": "ye",
-            "played_at": "26/11/2026 - 12:57:48"
-        },
-        {
-            "song_name": "Enough",
-            "artists": [
-                "Lil Mosey"
-            ],
-            "album": "Enough",
-            "played_at": "26/11/2026 - 12:44:44"
-        },
-        {
-            "song_name": "Energy",
-            "artists": [
-                "Drake"
-            ],
-            "album": "If You're Reading This It's Too Late",
-            "played_at": "26/11/2026 - 12:42:11"
-        },
-        {
-            "song_name": "So Cold",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "26/11/2026 - 12:39:17"
-        },
-        {
-            "song_name": "So Cold",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "26/11/2026 - 12:38:49"
         }
     ]
 }

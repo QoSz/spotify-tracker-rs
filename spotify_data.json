@@ -1,6 +1,41 @@
 {
-    "total_plays": 8083,
+    "total_plays": 8087,
     "tracks": [
+        {
+            "song_name": "Escape",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "Escape",
+            "played_at": "08/12/2026 - 12:44:04"
+        },
+        {
+            "song_name": "LOCKED IN (feat. Nono La Grinta)",
+            "artists": [
+                "Nemzzz",
+                "Nono La Grinta"
+            ],
+            "album": "LOCKED IN (EUROLUXE)",
+            "played_at": "08/12/2026 - 12:42:02"
+        },
+        {
+            "song_name": "Spinnin (feat. Nemzzz) - Segway Remix",
+            "artists": [
+                "ONEFOUR",
+                "Nemzzz",
+                "Segway"
+            ],
+            "album": "Look At Me Now",
+            "played_at": "08/12/2026 - 12:39:50"
+        },
+        {
+            "song_name": "4AM",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "08/12/2026 - 12:37:15"
+        },
         {
             "song_name": "4AM",
             "artists": [
@@ -1632,38 +1667,6 @@
             ],
             "album": "HABIBTI (FOMO)",
             "played_at": "28/11/2026 - 00:49:40"
-        },
-        {
-            "song_name": "The World Slows Down",
-            "artists": [
-                "NOVEMBER KID"
-            ],
-            "album": "The World Slows Down",
-            "played_at": "28/11/2026 - 00:45:52"
-        },
-        {
-            "song_name": "Eyes Open",
-            "artists": [
-                "MIND"
-            ],
-            "album": "Eyes Open",
-            "played_at": "28/11/2026 - 00:43:31"
-        },
-        {
-            "song_name": "OBSESSED",
-            "artists": [
-                "Newport"
-            ],
-            "album": "OBSESSED",
-            "played_at": "28/11/2026 - 00:39:17"
-        },
-        {
-            "song_name": "This Dance",
-            "artists": [
-                "Mizmo"
-            ],
-            "album": "This Dance",
-            "played_at": "28/11/2026 - 00:35:43"
         }
     ]
 }

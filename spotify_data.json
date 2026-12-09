@@ -1,6 +1,86 @@
 {
-    "total_plays": 8093,
+    "total_plays": 8103,
     "tracks": [
+        {
+            "song_name": "Therapy",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "Therapy",
+            "played_at": "09/12/2026 - 11:59:07"
+        },
+        {
+            "song_name": "8PM",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "8PM",
+            "played_at": "09/12/2026 - 11:57:06"
+        },
+        {
+            "song_name": "LOCKED IN FREESTYLE",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN FREESTYLE",
+            "played_at": "09/12/2026 - 11:54:22"
+        },
+        {
+            "song_name": "Grand Prix",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "From Me 2 U",
+            "played_at": "09/12/2026 - 11:52:48"
+        },
+        {
+            "song_name": "8AM IN MANNY",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "8AM IN MANNY",
+            "played_at": "09/12/2026 - 11:51:30"
+        },
+        {
+            "song_name": "EXPANSION",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "09/12/2026 - 11:49:21"
+        },
+        {
+            "song_name": "MONEY AND VIBES",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "DO NOT DISTURB (DELUXE)",
+            "played_at": "09/12/2026 - 11:43:14"
+        },
+        {
+            "song_name": "Evicted",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "Evicted",
+            "played_at": "09/12/2026 - 11:41:09"
+        },
+        {
+            "song_name": "PRINCE OF THE SCENE",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "LOCKED IN",
+            "played_at": "09/12/2026 - 11:38:35"
+        },
+        {
+            "song_name": "L's",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "DO NOT DISTURB (DELUXE)",
+            "played_at": "09/12/2026 - 11:35:16"
+        },
         {
             "song_name": "2MS",
             "artists": [
@@ -1585,88 +1665,6 @@
             ],
             "album": "Her Loss",
             "played_at": "28/11/2026 - 11:44:59"
-        },
-        {
-            "song_name": "Hours In Silence",
-            "artists": [
-                "Drake",
-                "21 Savage"
-            ],
-            "album": "Her Loss",
-            "played_at": "28/11/2026 - 01:46:04"
-        },
-        {
-            "song_name": "Erase Your Social",
-            "artists": [
-                "Lil Uzi Vert"
-            ],
-            "album": "The Perfect LUV Tape",
-            "played_at": "28/11/2026 - 01:28:45"
-        },
-        {
-            "song_name": "Around You",
-            "artists": [
-                "WizTheMc"
-            ],
-            "album": "Around You",
-            "played_at": "28/11/2026 - 01:25:32"
-        },
-        {
-            "song_name": "Side To Side",
-            "artists": [
-                "George Truly"
-            ],
-            "album": "Side To Side",
-            "played_at": "28/11/2026 - 01:23:34"
-        },
-        {
-            "song_name": "Something I Need",
-            "artists": [
-                "Offset"
-            ],
-            "album": "GMFU",
-            "played_at": "28/11/2026 - 01:20:46"
-        },
-        {
-            "song_name": "Do What You Like",
-            "artists": [
-                "Bex"
-            ],
-            "album": "Do What You Like",
-            "played_at": "28/11/2026 - 01:18:28"
-        },
-        {
-            "song_name": "White Lines",
-            "artists": [
-                "Schur"
-            ],
-            "album": "White Lines",
-            "played_at": "28/11/2026 - 01:15:30"
-        },
-        {
-            "song_name": "Echoes",
-            "artists": [
-                "Mizmo"
-            ],
-            "album": "Echoes",
-            "played_at": "28/11/2026 - 01:12:19"
-        },
-        {
-            "song_name": "Inside Out",
-            "artists": [
-                "Astrality",
-                "Tailor"
-            ],
-            "album": "Inside Out",
-            "played_at": "28/11/2026 - 01:09:32"
-        },
-        {
-            "song_name": "Sad People",
-            "artists": [
-                "Kid Cudi"
-            ],
-            "album": "Man On The Moon III: The Chosen",
-            "played_at": "28/11/2026 - 01:05:39"
         }
     ]
 }

@@ -1,6 +1,23 @@
 {
-    "total_plays": 8088,
+    "total_plays": 8090,
     "tracks": [
+        {
+            "song_name": "PTSD",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "DO NOT DISTURB (DELUXE)",
+            "played_at": "09/12/2026 - 09:20:09"
+        },
+        {
+            "song_name": "LAMINE YAMAL (feat. La Pantera)",
+            "artists": [
+                "Nemzzz",
+                "La Pantera"
+            ],
+            "album": "LOCKED IN (EUROLUXE)",
+            "played_at": "09/12/2026 - 09:15:31"
+        },
         {
             "song_name": "Redemption (feat. Nemzzz)",
             "artists": [
@@ -1650,22 +1667,6 @@
             ],
             "album": "KIARI",
             "played_at": "28/11/2026 - 00:57:50"
-        },
-        {
-            "song_name": "What Can I Do",
-            "artists": [
-                "H:dn"
-            ],
-            "album": "What Can I Do",
-            "played_at": "28/11/2026 - 00:55:28"
-        },
-        {
-            "song_name": "Now I Know You",
-            "artists": [
-                "Bennett Coast"
-            ],
-            "album": "Where Are You Going?",
-            "played_at": "28/11/2026 - 00:53:06"
         }
     ]
 }

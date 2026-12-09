@@ -1,6 +1,22 @@
 {
-    "total_plays": 8104,
+    "total_plays": 8106,
     "tracks": [
+        {
+            "song_name": "Ripple",
+            "artists": [
+                "Good Neighbours"
+            ],
+            "album": "Blue Sky Mentality (Complete Edition)",
+            "played_at": "09/12/2026 - 17:39:55"
+        },
+        {
+            "song_name": "Wait",
+            "artists": [
+                "Royel Otis"
+            ],
+            "album": "Campus",
+            "played_at": "09/12/2026 - 17:37:21"
+        },
         {
             "song_name": "dirt",
             "artists": [
@@ -1648,23 +1664,6 @@
             ],
             "album": "East Atlanta Love Letter",
             "played_at": "28/11/2026 - 11:54:01"
-        },
-        {
-            "song_name": "It’s Okay",
-            "artists": [
-                "Ian Martir"
-            ],
-            "album": "It's Okay",
-            "played_at": "28/11/2026 - 11:50:41"
-        },
-        {
-            "song_name": "Central Park",
-            "artists": [
-                "Vwillz",
-                "mike."
-            ],
-            "album": "York",
-            "played_at": "28/11/2026 - 11:47:41"
         }
     ]
 }

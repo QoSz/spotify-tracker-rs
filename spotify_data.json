@@ -1,6 +1,15 @@
 {
-    "total_plays": 8087,
+    "total_plays": 8088,
     "tracks": [
+        {
+            "song_name": "Redemption (feat. Nemzzz)",
+            "artists": [
+                "Kidwild",
+                "Nemzzz"
+            ],
+            "album": "Redemption (feat. Nemzzz)",
+            "played_at": "08/12/2026 - 12:54:22"
+        },
         {
             "song_name": "Escape",
             "artists": [
@@ -1657,16 +1666,6 @@
             ],
             "album": "Where Are You Going?",
             "played_at": "28/11/2026 - 00:53:06"
-        },
-        {
-            "song_name": "Cold Shoulder (feat. Don Toliver & Yebba)",
-            "artists": [
-                "Drake",
-                "Don Toliver",
-                "Yebba"
-            ],
-            "album": "HABIBTI (FOMO)",
-            "played_at": "28/11/2026 - 00:49:40"
         }
     ]
 }

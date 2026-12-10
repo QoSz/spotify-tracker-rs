@@ -1,6 +1,115 @@
 {
-    "total_plays": 8134,
+    "total_plays": 8146,
     "tracks": [
+        {
+            "song_name": "NUMBER ONE",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "NUMBER ONE",
+            "played_at": "10/12/2026 - 20:42:54"
+        },
+        {
+            "song_name": "Doubling That",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "Doubling That",
+            "played_at": "10/12/2026 - 20:40:18"
+        },
+        {
+            "song_name": "No Sleep",
+            "artists": [
+                "Tkandz",
+                "T'jugga",
+                "Shiloh Dynasty"
+            ],
+            "album": "No Sleep",
+            "played_at": "10/12/2026 - 20:38:28"
+        },
+        {
+            "song_name": "Birkin Bag",
+            "artists": [
+                "Tkandz",
+                "Azu"
+            ],
+            "album": "Birkin Bag",
+            "played_at": "10/12/2026 - 20:35:46"
+        },
+        {
+            "song_name": "Blood, Sweat & Tears",
+            "artists": [
+                "Tkandz",
+                "PROD YSHI"
+            ],
+            "album": "Blood, Sweat & Tears",
+            "played_at": "10/12/2026 - 20:34:04"
+        },
+        {
+            "song_name": "Y U SWITCHED UP?",
+            "artists": [
+                "WhoJiggi",
+                "Tkandz",
+                "Sheff G",
+                "Chow Lee"
+            ],
+            "album": "YEAR OF THE ?",
+            "played_at": "10/12/2026 - 20:31:38"
+        },
+        {
+            "song_name": "Rainy Days",
+            "artists": [
+                "Kes",
+                "Tkandz",
+                "T'jugga"
+            ],
+            "album": "Rainy Days",
+            "played_at": "10/12/2026 - 20:28:15"
+        },
+        {
+            "song_name": "DON'T WAKE ME UP",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 20:25:48"
+        },
+        {
+            "song_name": "Lifestyle Lately",
+            "artists": [
+                "Rkenzo",
+                "Tkandz"
+            ],
+            "album": "Lifestyle Lately",
+            "played_at": "10/12/2026 - 20:23:55"
+        },
+        {
+            "song_name": "NOW OR NEVER - Ultra Slowed",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "NOW OR NEVER",
+            "played_at": "10/12/2026 - 20:21:09"
+        },
+        {
+            "song_name": "Thinking Of Me (Scandalous)",
+            "artists": [
+                "Tkandz",
+                "CORBAL",
+                "Shiloh Dynasty"
+            ],
+            "album": "Thinking Of Me (Scandalous)",
+            "played_at": "10/12/2026 - 20:17:40"
+        },
+        {
+            "song_name": "90th Minute",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "90th Minute",
+            "played_at": "10/12/2026 - 20:14:04"
+        },
         {
             "song_name": "ONE HIT WONDER",
             "artists": [
@@ -1574,106 +1683,6 @@
             ],
             "album": "DON'T LET THE DEVIL IN",
             "played_at": "28/11/2026 - 17:41:00"
-        },
-        {
-            "song_name": "sunsets in sao paolo",
-            "artists": [
-                "Juls"
-            ],
-            "album": "High Life Sessions",
-            "played_at": "28/11/2026 - 17:38:51"
-        },
-        {
-            "song_name": "Flower Moon (feat. Steve Lacy)",
-            "artists": [
-                "Vampire Weekend",
-                "Steve Lacy"
-            ],
-            "album": "Father of the Bride",
-            "played_at": "28/11/2026 - 17:36:39"
-        },
-        {
-            "song_name": "Sex On The Beach",
-            "artists": [
-                "AntsLive"
-            ],
-            "album": "Sex On The Beach",
-            "played_at": "28/11/2026 - 17:32:48"
-        },
-        {
-            "song_name": "Good Luck Chale (feat. Tiggs Da Author)",
-            "artists": [
-                "J Hus",
-                "Tiggs Da Author"
-            ],
-            "album": "Common Sense",
-            "played_at": "28/11/2026 - 17:30:01"
-        },
-        {
-            "song_name": "ice (feat. BAMBII)",
-            "artists": [
-                "Ragz Originale",
-                "BAMBII"
-            ],
-            "album": "BARE SUGAR: SWEET NOTHINGS",
-            "played_at": "28/11/2026 - 17:26:55"
-        },
-        {
-            "song_name": "Tomorrow",
-            "artists": [
-                "Tyler, The Creator"
-            ],
-            "album": "CHROMAKOPIA",
-            "played_at": "28/11/2026 - 17:25:08"
-        },
-        {
-            "song_name": "Hugo Rodallega",
-            "artists": [
-                "Con Cook"
-            ],
-            "album": "Hugo Rodallega",
-            "played_at": "28/11/2026 - 17:22:13"
-        },
-        {
-            "song_name": "Dude",
-            "artists": [
-                "Beenie Man",
-                "Ms. Thing"
-            ],
-            "album": "Back To Basics",
-            "played_at": "28/11/2026 - 17:19:46"
-        },
-        {
-            "song_name": "Headshots (4r da Locals)",
-            "artists": [
-                "Isaiah Rashad"
-            ],
-            "album": "The House Is Burning",
-            "played_at": "28/11/2026 - 17:15:38"
-        },
-        {
-            "song_name": "Feels So Good",
-            "artists": [
-                "Aminé"
-            ],
-            "album": "13 Months of Sunshine",
-            "played_at": "28/11/2026 - 17:12:32"
-        },
-        {
-            "song_name": "Back On 74",
-            "artists": [
-                "Jungle"
-            ],
-            "album": "Volcano",
-            "played_at": "28/11/2026 - 17:10:28"
-        },
-        {
-            "song_name": "BILLIE HOLIDAY.",
-            "artists": [
-                "AntsLive"
-            ],
-            "album": "We Live.",
-            "played_at": "28/11/2026 - 17:07:05"
         }
     ]
 }

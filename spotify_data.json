@@ -1,6 +1,49 @@
 {
-    "total_plays": 8129,
+    "total_plays": 8134,
     "tracks": [
+        {
+            "song_name": "ONE HIT WONDER",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "ONE HIT WONDER",
+            "played_at": "10/12/2026 - 20:12:10"
+        },
+        {
+            "song_name": "Take Me Back",
+            "artists": [
+                "Tkandz",
+                "CORBAL",
+                "Shiloh Dynasty"
+            ],
+            "album": "Take Me Back",
+            "played_at": "10/12/2026 - 20:10:27"
+        },
+        {
+            "song_name": "BITING BULLETS",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "BITING BULLETS",
+            "played_at": "10/12/2026 - 20:07:49"
+        },
+        {
+            "song_name": "HAD A DREAM",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 20:05:53"
+        },
+        {
+            "song_name": "CA$H",
+            "artists": [
+                "Josi",
+                "Tkandz"
+            ],
+            "album": "CA$H",
+            "played_at": "10/12/2026 - 19:44:07"
+        },
         {
             "song_name": "PHOTOGENIC",
             "artists": [
@@ -1631,48 +1674,6 @@
             ],
             "album": "We Live.",
             "played_at": "28/11/2026 - 17:07:05"
-        },
-        {
-            "song_name": "Nobody",
-            "artists": [
-                "Obongjayar",
-                "Sarz"
-            ],
-            "album": "Sweetness",
-            "played_at": "28/11/2026 - 17:05:09"
-        },
-        {
-            "song_name": "Rush",
-            "artists": [
-                "Odeal"
-            ],
-            "album": "For A Good Time...",
-            "played_at": "28/11/2026 - 17:02:07"
-        },
-        {
-            "song_name": "Tahitian Treat",
-            "artists": [
-                "Slime Dot"
-            ],
-            "album": "The Happening",
-            "played_at": "28/11/2026 - 16:59:10"
-        },
-        {
-            "song_name": "Sombrero",
-            "artists": [
-                "Blanco"
-            ],
-            "album": "Gilberto's Son",
-            "played_at": "28/11/2026 - 16:57:05"
-        },
-        {
-            "song_name": "COCONUT (feat. Eem Triplin)",
-            "artists": [
-                "SAILORR",
-                "Eem Triplin"
-            ],
-            "album": "FROM FLORIDA'S FINEST DELU/XXX [for my delusional ex]",
-            "played_at": "28/11/2026 - 16:54:35"
         }
     ]
 }

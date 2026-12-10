@@ -1,6 +1,14 @@
 {
-    "total_plays": 8109,
+    "total_plays": 8110,
     "tracks": [
+        {
+            "song_name": "back to friends",
+            "artists": [
+                "sombr"
+            ],
+            "album": "I Barely Know Her",
+            "played_at": "09/12/2026 - 22:31:31"
+        },
         {
             "song_name": "I Guess It’s Fuck Me",
             "artists": [
@@ -1657,14 +1665,6 @@
             ],
             "album": "sunlight",
             "played_at": "28/11/2026 - 12:05:32"
-        },
-        {
-            "song_name": "Limerence",
-            "artists": [
-                "Masego"
-            ],
-            "album": "Fix Your Face",
-            "played_at": "28/11/2026 - 12:02:39"
         }
     ]
 }

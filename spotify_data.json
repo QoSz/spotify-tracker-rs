@@ -1,6 +1,56 @@
 {
-    "total_plays": 8113,
+    "total_plays": 8119,
     "tracks": [
+        {
+            "song_name": "Rich And Blind",
+            "artists": [
+                "Juice WRLD"
+            ],
+            "album": "Rich And Blind",
+            "played_at": "10/12/2026 - 18:41:59"
+        },
+        {
+            "song_name": "Lake Missoula",
+            "artists": [
+                "Richy Mitch & The Coal Miners"
+            ],
+            "album": "RMCM",
+            "played_at": "10/12/2026 - 18:38:17"
+        },
+        {
+            "song_name": "Get It Together",
+            "artists": [
+                "Drake",
+                "Black Coffee",
+                "Jorja Smith"
+            ],
+            "album": "More Life",
+            "played_at": "10/12/2026 - 18:36:38"
+        },
+        {
+            "song_name": "Riptide",
+            "artists": [
+                "TWOPILOTS"
+            ],
+            "album": "Riptide",
+            "played_at": "10/12/2026 - 18:32:35"
+        },
+        {
+            "song_name": "Man of the Year",
+            "artists": [
+                "Khantrast"
+            ],
+            "album": "Man of the Year",
+            "played_at": "10/12/2026 - 18:30:07"
+        },
+        {
+            "song_name": "SideLine Watching (Hold Up)",
+            "artists": [
+                "Lil Uzi Vert"
+            ],
+            "album": "The Perfect LUV Tape",
+            "played_at": "10/12/2026 - 18:26:48"
+        },
         {
             "song_name": "Lake Missoula",
             "artists": [
@@ -1618,57 +1668,6 @@
             ],
             "album": "Eyes Open",
             "played_at": "28/11/2026 - 12:30:17"
-        },
-        {
-            "song_name": "I Choose You (Night)",
-            "artists": [
-                "Small Town Kid"
-            ],
-            "album": "I Choose You",
-            "played_at": "28/11/2026 - 12:26:04"
-        },
-        {
-            "song_name": "Love Somebody",
-            "artists": [
-                "GOBAITH"
-            ],
-            "album": "Love Somebody",
-            "played_at": "28/11/2026 - 12:24:06"
-        },
-        {
-            "song_name": "LAST TIME",
-            "artists": [
-                "Amir Obe"
-            ],
-            "album": "LOOKING FOR THE NEAREST EXIT",
-            "played_at": "28/11/2026 - 12:21:20"
-        },
-        {
-            "song_name": "The Unknown",
-            "artists": [
-                "GOBAITH"
-            ],
-            "album": "The Unknown",
-            "played_at": "28/11/2026 - 12:18:53"
-        },
-        {
-            "song_name": "ihatefireworks",
-            "artists": [
-                "BangerOfTheDay",
-                "Jonah Zed",
-                "Newport"
-            ],
-            "album": "ihatefireworks",
-            "played_at": "28/11/2026 - 12:15:49"
-        },
-        {
-            "song_name": "Promises",
-            "artists": [
-                "DRKTMS",
-                "luca!"
-            ],
-            "album": "Bupropion",
-            "played_at": "28/11/2026 - 12:13:15"
         }
     ]
 }

@@ -1,6 +1,30 @@
 {
-    "total_plays": 8146,
+    "total_plays": 8149,
     "tracks": [
+        {
+            "song_name": "CLA",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 20:49:51"
+        },
+        {
+            "song_name": "DEJA VU",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 20:47:36"
+        },
+        {
+            "song_name": "PRODIGY",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 20:45:14"
+        },
         {
             "song_name": "NUMBER ONE",
             "artists": [
@@ -1658,31 +1682,6 @@
             ],
             "album": "Stop Dying, You Were Very Expensive!",
             "played_at": "28/11/2026 - 17:48:46"
-        },
-        {
-            "song_name": "WHAT DA OPP SAID",
-            "artists": [
-                "Eem Triplin"
-            ],
-            "album": "STILL PRETTY",
-            "played_at": "28/11/2026 - 17:46:12"
-        },
-        {
-            "song_name": "Grandma's Kitchen",
-            "artists": [
-                "KwolleM",
-                "AJ Tracey"
-            ],
-            "album": "Melo",
-            "played_at": "28/11/2026 - 17:43:21"
-        },
-        {
-            "song_name": "DO WHAT I LIKE",
-            "artists": [
-                "Kasien"
-            ],
-            "album": "DON'T LET THE DEVIL IN",
-            "played_at": "28/11/2026 - 17:41:00"
         }
     ]
 }

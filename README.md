@@ -41,16 +41,16 @@ journalctl --user -u spotify-tracker -f
 <!-- STATS:START -->
 ## Lifetime Stats
 
-**8,106** songs listened to
+**8,109** songs listened to
 
-- **1833** unique artists
-- **2057** unique albums
-- **2507** unique songs
-- **12.5** songs per day (average)
+- **1835** unique artists
+- **2059** unique albums
+- **2509** unique songs
+- **12.6** songs per day (average)
 
 ## Top Artists (All Time)
 
-1. Drake (373 plays)
+1. Drake (374 plays)
 2. MIND (285 plays)
 3. Small Town Kid (217 plays)
 4. Nu Aspect (214 plays)
@@ -67,7 +67,7 @@ journalctl --user -u spotify-tracker -f
 
 ## Listening Time
 
-- **71.9** hours listened (1,405 plays with known duration)
+- **72.1** hours listened (1,408 plays with known duration)
 - 6,701 older plays (imported from the legacy tracker) have no duration and are excluded
 
 ## This Year by Month
@@ -83,7 +83,7 @@ journalctl --user -u spotify-tracker -f
 | July | 508 | 0.0 |
 | October | 530 | 26.1 |
 | November | 776 | 40.9 |
-| December | 99 | 4.9 |
+| December | 102 | 5.0 |
 
 ---
 *Automatically updated by spotify-tracker (Rust)*

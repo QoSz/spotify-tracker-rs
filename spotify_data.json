@@ -1,6 +1,23 @@
 {
-    "total_plays": 8106,
+    "total_plays": 8109,
     "tracks": [
+        {
+            "song_name": "I Guess It’s Fuck Me",
+            "artists": [
+                "Drake"
+            ],
+            "album": "Her Loss",
+            "played_at": "09/12/2026 - 21:56:17"
+        },
+        {
+            "song_name": "Lucky",
+            "artists": [
+                "Tyzo Bloom",
+                "Freak Slug"
+            ],
+            "album": "Lucky",
+            "played_at": "09/12/2026 - 18:00:42"
+        },
         {
             "song_name": "Ripple",
             "artists": [
@@ -25,6 +42,14 @@
             ],
             "album": "dirt",
             "played_at": "09/12/2026 - 17:33:46"
+        },
+        {
+            "song_name": "Elevate",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "Elevate",
+            "played_at": "09/12/2026 - 12:12:50"
         },
         {
             "song_name": "Therapy",
@@ -1640,30 +1665,6 @@
             ],
             "album": "Fix Your Face",
             "played_at": "28/11/2026 - 12:02:39"
-        },
-        {
-            "song_name": "Move With Me",
-            "artists": [
-                "Locals Only Sound"
-            ],
-            "album": "Move With Me",
-            "played_at": "28/11/2026 - 11:59:58"
-        },
-        {
-            "song_name": "first week.",
-            "artists": [
-                "Daniel Jenkins"
-            ],
-            "album": "Over Love",
-            "played_at": "28/11/2026 - 11:56:59"
-        },
-        {
-            "song_name": "Switch",
-            "artists": [
-                "6LACK"
-            ],
-            "album": "East Atlanta Love Letter",
-            "played_at": "28/11/2026 - 11:54:01"
         }
     ]
 }

@@ -1,6 +1,92 @@
 {
-    "total_plays": 8119,
+    "total_plays": 8129,
     "tracks": [
+        {
+            "song_name": "PHOTOGENIC",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "PHOTOGENIC",
+            "played_at": "10/12/2026 - 19:42:22"
+        },
+        {
+            "song_name": "No Sleep, Pt. 2",
+            "artists": [
+                "Tkandz",
+                "Azu"
+            ],
+            "album": "No Sleep, Pt. 2",
+            "played_at": "10/12/2026 - 19:39:50"
+        },
+        {
+            "song_name": "NOW OR NEVER - Slowed",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "NOW OR NEVER",
+            "played_at": "10/12/2026 - 19:36:33"
+        },
+        {
+            "song_name": "LETTER TO MYSELF",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 19:34:20"
+        },
+        {
+            "song_name": "London2Paris",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "London2Paris",
+            "played_at": "10/12/2026 - 19:30:53"
+        },
+        {
+            "song_name": "NOW OR NEVER",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "PRODIGY",
+            "played_at": "10/12/2026 - 19:28:00"
+        },
+        {
+            "song_name": "Streets A Lie",
+            "artists": [
+                "Tion Wayne"
+            ],
+            "album": "Streets A Lie",
+            "played_at": "10/12/2026 - 19:25:52"
+        },
+        {
+            "song_name": "what is life without you",
+            "artists": [
+                "Daniel Javan",
+                "ARCHIVED"
+            ],
+            "album": "what is life without you",
+            "played_at": "10/12/2026 - 19:23:01"
+        },
+        {
+            "song_name": "B's On The Table (feat. 21 Savage)",
+            "artists": [
+                "Drake",
+                "21 Savage"
+            ],
+            "album": "ICEMAN",
+            "played_at": "10/12/2026 - 19:20:49"
+        },
+        {
+            "song_name": "BITING BULLETS",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "BITING BULLETS",
+            "played_at": "10/12/2026 - 19:18:36"
+        },
         {
             "song_name": "Rich And Blind",
             "artists": [
@@ -1587,87 +1673,6 @@
             ],
             "album": "FROM FLORIDA'S FINEST DELU/XXX [for my delusional ex]",
             "played_at": "28/11/2026 - 16:54:35"
-        },
-        {
-            "song_name": "Tulips",
-            "artists": [
-                "Lollie"
-            ],
-            "album": "Tulips",
-            "played_at": "28/11/2026 - 16:52:05"
-        },
-        {
-            "song_name": "More Than Enough",
-            "artists": [
-                "Adekunle Gold"
-            ],
-            "album": "Catch Me If You Can",
-            "played_at": "28/11/2026 - 16:48:55"
-        },
-        {
-            "song_name": "PALO $ANTO (with Stormzy)",
-            "artists": [
-                "Jessie Reyez",
-                "Stormzy"
-            ],
-            "album": "$TILL PAID",
-            "played_at": "28/11/2026 - 16:45:54"
-        },
-        {
-            "song_name": "Open Your Eyes",
-            "artists": [
-                "GOBAITH"
-            ],
-            "album": "Open Your Eyes",
-            "played_at": "28/11/2026 - 13:09:11"
-        },
-        {
-            "song_name": "Enough For Me",
-            "artists": [
-                "GRAHAM"
-            ],
-            "album": "MOODSWINGS",
-            "played_at": "28/11/2026 - 13:06:14"
-        },
-        {
-            "song_name": "Holdin’ On",
-            "artists": [
-                "Harry Hudson"
-            ],
-            "album": "Hey, I'm Here For You",
-            "played_at": "28/11/2026 - 13:04:02"
-        },
-        {
-            "song_name": "Can't Let Go",
-            "artists": [
-                "Will Swinton"
-            ],
-            "album": "Can't Let Go",
-            "played_at": "28/11/2026 - 13:00:58"
-        },
-        {
-            "song_name": "Can't Let Go",
-            "artists": [
-                "Will Swinton"
-            ],
-            "album": "Can't Let Go",
-            "played_at": "28/11/2026 - 12:52:17"
-        },
-        {
-            "song_name": "Superstar",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Superstar",
-            "played_at": "28/11/2026 - 12:32:51"
-        },
-        {
-            "song_name": "Eyes Open",
-            "artists": [
-                "MIND"
-            ],
-            "album": "Eyes Open",
-            "played_at": "28/11/2026 - 12:30:17"
         }
     ]
 }

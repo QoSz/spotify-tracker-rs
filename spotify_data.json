@@ -1,6 +1,34 @@
 {
-    "total_plays": 8110,
+    "total_plays": 8113,
     "tracks": [
+        {
+            "song_name": "Lake Missoula",
+            "artists": [
+                "Richy Mitch & The Coal Miners"
+            ],
+            "album": "RMCM",
+            "played_at": "10/12/2026 - 10:28:13"
+        },
+        {
+            "song_name": "Get It Together",
+            "artists": [
+                "Drake",
+                "Black Coffee",
+                "Jorja Smith"
+            ],
+            "album": "More Life",
+            "played_at": "10/12/2026 - 10:26:34"
+        },
+        {
+            "song_name": "Get It Together",
+            "artists": [
+                "Drake",
+                "Black Coffee",
+                "Jorja Smith"
+            ],
+            "album": "More Life",
+            "played_at": "10/12/2026 - 08:50:02"
+        },
         {
             "song_name": "back to friends",
             "artists": [
@@ -1641,30 +1669,6 @@
             ],
             "album": "Bupropion",
             "played_at": "28/11/2026 - 12:13:15"
-        },
-        {
-            "song_name": "Gory Love",
-            "artists": [
-                "Calabasas"
-            ],
-            "album": "Gory Love",
-            "played_at": "28/11/2026 - 12:09:55"
-        },
-        {
-            "song_name": "Left Will Go Right",
-            "artists": [
-                "WizTheMc"
-            ],
-            "album": "YEBO",
-            "played_at": "28/11/2026 - 12:07:45"
-        },
-        {
-            "song_name": "sunlight",
-            "artists": [
-                "Kublaii"
-            ],
-            "album": "sunlight",
-            "played_at": "28/11/2026 - 12:05:32"
         }
     ]
 }

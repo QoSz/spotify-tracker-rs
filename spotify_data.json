@@ -1,6 +1,22 @@
 {
-    "total_plays": 8180,
+    "total_plays": 8182,
     "tracks": [
+        {
+            "song_name": "Lights - Single Version",
+            "artists": [
+                "Ellie Goulding"
+            ],
+            "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+            "played_at": "11/12/2026 - 23:04:32"
+        },
+        {
+            "song_name": "Lights - Single Version",
+            "artists": [
+                "Ellie Goulding"
+            ],
+            "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+            "played_at": "11/12/2026 - 23:02:32"
+        },
         {
             "song_name": "It Ain't Me (with Selena Gomez)",
             "artists": [
@@ -1672,22 +1688,6 @@
             ],
             "album": "COME HOME",
             "played_at": "29/11/2026 - 13:11:53"
-        },
-        {
-            "song_name": "COME HOME",
-            "artists": [
-                "Newport"
-            ],
-            "album": "COME HOME",
-            "played_at": "28/11/2026 - 20:34:54"
-        },
-        {
-            "song_name": "My Gully",
-            "artists": [
-                "Skiifall"
-            ],
-            "album": "WOIIYOIE TAPES Vol.1",
-            "played_at": "28/11/2026 - 20:16:16"
         }
     ]
 }

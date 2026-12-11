@@ -1,6 +1,24 @@
 {
-    "total_plays": 8182,
+    "total_plays": 8184,
     "tracks": [
+        {
+            "song_name": "Loyal (feat. Lil Wayne & Tyga)",
+            "artists": [
+                "Chris Brown",
+                "Lil Wayne",
+                "Tyga"
+            ],
+            "album": "X (Expanded Edition)",
+            "played_at": "11/12/2026 - 23:12:46"
+        },
+        {
+            "song_name": "Set Fire to the Rain",
+            "artists": [
+                "Adele"
+            ],
+            "album": "21",
+            "played_at": "11/12/2026 - 23:08:28"
+        },
         {
             "song_name": "Lights - Single Version",
             "artists": [
@@ -1672,22 +1690,6 @@
             ],
             "album": "HEAVEN SENT ME",
             "played_at": "29/11/2026 - 13:17:07"
-        },
-        {
-            "song_name": "Headlights",
-            "artists": [
-                "In Color"
-            ],
-            "album": "Headlights",
-            "played_at": "29/11/2026 - 13:14:36"
-        },
-        {
-            "song_name": "COME HOME",
-            "artists": [
-                "Newport"
-            ],
-            "album": "COME HOME",
-            "played_at": "29/11/2026 - 13:11:53"
         }
     ]
 }

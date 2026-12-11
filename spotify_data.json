@@ -1,5 +1,5 @@
 {
-    "total_plays": 8149,
+    "total_plays": 8150,
     "tracks": [
         {
             "song_name": "CLA",
@@ -262,6 +262,16 @@
             ],
             "album": "BITING BULLETS",
             "played_at": "10/12/2026 - 19:18:36"
+        },
+        {
+            "song_name": "Scrape It Off (feat. Lil Uzi Vert & Don Toliver)",
+            "artists": [
+                "Pusha T",
+                "Lil Uzi Vert",
+                "Don Toliver"
+            ],
+            "album": "It's Almost Dry",
+            "played_at": "10/12/2026 - 18:52:58"
         },
         {
             "song_name": "Rich And Blind",
@@ -1674,14 +1684,6 @@
             ],
             "album": "WOIIYOIE VOL. 2 - INTENSE CITY",
             "played_at": "28/11/2026 - 17:51:19"
-        },
-        {
-            "song_name": "Summoning 101",
-            "artists": [
-                "AKWAEKE"
-            ],
-            "album": "Stop Dying, You Were Very Expensive!",
-            "played_at": "28/11/2026 - 17:48:46"
         }
     ]
 }

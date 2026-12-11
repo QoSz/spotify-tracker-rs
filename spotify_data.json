@@ -1,6 +1,56 @@
 {
-    "total_plays": 8168,
+    "total_plays": 8174,
     "tracks": [
+        {
+            "song_name": "Fountains (with Tems)",
+            "artists": [
+                "Drake",
+                "Tems"
+            ],
+            "album": "Certified Lover Boy",
+            "played_at": "11/12/2026 - 20:55:48"
+        },
+        {
+            "song_name": "In Fact (feat. Gabzy)",
+            "artists": [
+                "melvitto",
+                "Gabzy"
+            ],
+            "album": "THENIGHTISYOUNG.",
+            "played_at": "11/12/2026 - 20:52:36"
+        },
+        {
+            "song_name": "Grey",
+            "artists": [
+                "Yung Filly"
+            ],
+            "album": "Grey",
+            "played_at": "11/12/2026 - 20:46:42"
+        },
+        {
+            "song_name": "2MS",
+            "artists": [
+                "Nemzzz"
+            ],
+            "album": "2MS",
+            "played_at": "11/12/2026 - 20:43:45"
+        },
+        {
+            "song_name": "Make Me Feel",
+            "artists": [
+                "oskar med k"
+            ],
+            "album": "feel",
+            "played_at": "11/12/2026 - 20:40:50"
+        },
+        {
+            "song_name": "Bando",
+            "artists": [
+                "Junior RCE"
+            ],
+            "album": "Bando",
+            "played_at": "11/12/2026 - 20:37:44"
+        },
         {
             "song_name": "on one tonight",
             "artists": [
@@ -1638,61 +1688,6 @@
             ],
             "album": "BUNKER/PREROLL",
             "played_at": "28/11/2026 - 20:00:18"
-        },
-        {
-            "song_name": "Sugar (feat. Amaarae)",
-            "artists": [
-                "Kojey Radical",
-                "Amaarae"
-            ],
-            "album": "Cashmere Tears",
-            "played_at": "28/11/2026 - 19:58:25"
-        },
-        {
-            "song_name": "PiLOT (feat. Snoop Dogg, Busta Rhymes, Anderson .Paak)",
-            "artists": [
-                "DOMi & JD BECK",
-                "Anderson .Paak",
-                "Busta Rhymes",
-                "Snoop Dogg"
-            ],
-            "album": "NOT TiGHT",
-            "played_at": "28/11/2026 - 19:55:46"
-        },
-        {
-            "song_name": "Tricky",
-            "artists": [
-                "Jelani Blackman"
-            ],
-            "album": "Tricky",
-            "played_at": "28/11/2026 - 19:52:31"
-        },
-        {
-            "song_name": "Londis",
-            "artists": [
-                "Blanco"
-            ],
-            "album": "Londis",
-            "played_at": "28/11/2026 - 19:49:03"
-        },
-        {
-            "song_name": "4EVA (feat. Pharrell Williams)",
-            "artists": [
-                "KAYTRAMINÉ",
-                "Aminé",
-                "KAYTRANADA",
-                "Pharrell Williams"
-            ],
-            "album": "4EVA (feat. Pharrell Williams)",
-            "played_at": "28/11/2026 - 19:47:12"
-        },
-        {
-            "song_name": "Embraza",
-            "artists": [
-                "VHOOR"
-            ],
-            "album": "Baile & Vibes",
-            "played_at": "28/11/2026 - 19:44:08"
         }
     ]
 }

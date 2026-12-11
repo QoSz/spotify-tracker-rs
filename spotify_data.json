@@ -1,6 +1,15 @@
 {
-    "total_plays": 8155,
+    "total_plays": 8157,
     "tracks": [
+        {
+            "song_name": "NOW OR NEVER II",
+            "artists": [
+                "Tkandz",
+                "Lil Baby"
+            ],
+            "album": "NOW OR NEVER II",
+            "played_at": "11/12/2026 - 20:06:33"
+        },
         {
             "song_name": "Black and Yellow",
             "artists": [
@@ -46,6 +55,16 @@
             ],
             "album": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
             "played_at": "11/12/2026 - 19:13:48"
+        },
+        {
+            "song_name": "CAN'T GO BACK",
+            "artists": [
+                "Prod. 94",
+                "Tkandz",
+                "motybeats"
+            ],
+            "album": "PROJECT PERSONA",
+            "played_at": "11/12/2026 - 06:55:31"
         },
         {
             "song_name": "CLA",
@@ -1672,22 +1691,6 @@
             ],
             "album": "JAGUAR II",
             "played_at": "28/11/2026 - 18:28:09"
-        },
-        {
-            "song_name": "Disco Dancer",
-            "artists": [
-                "Kiki Gyan"
-            ],
-            "album": "24 Hours in a Disco 1978-82",
-            "played_at": "28/11/2026 - 18:25:12"
-        },
-        {
-            "song_name": "Capri-Sun",
-            "artists": [
-                "AE"
-            ],
-            "album": "Capri-Sun",
-            "played_at": "28/11/2026 - 18:08:05"
         }
     ]
 }

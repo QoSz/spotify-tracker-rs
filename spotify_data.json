@@ -1,6 +1,15 @@
 {
-    "total_plays": 8174,
+    "total_plays": 8176,
     "tracks": [
+        {
+            "song_name": "Law Of Attraction (feat. Snoh Aalegra)",
+            "artists": [
+                "Dave",
+                "Snoh Aalegra"
+            ],
+            "album": "We're All Alone In This Together",
+            "played_at": "11/12/2026 - 21:35:49"
+        },
         {
             "song_name": "Fountains (with Tems)",
             "artists": [
@@ -154,6 +163,14 @@
             ],
             "album": "NOW OR NEVER II",
             "played_at": "11/12/2026 - 20:06:33"
+        },
+        {
+            "song_name": "Sucker",
+            "artists": [
+                "Jonas Brothers"
+            ],
+            "album": "Happiness Begins",
+            "played_at": "11/12/2026 - 19:54:54"
         },
         {
             "song_name": "Black and Yellow",
@@ -1671,23 +1688,6 @@
             ],
             "album": "Mamacita",
             "played_at": "28/11/2026 - 20:05:36"
-        },
-        {
-            "song_name": "Angel",
-            "artists": [
-                "Kid Cudi"
-            ],
-            "album": "Entergalactic",
-            "played_at": "28/11/2026 - 20:02:38"
-        },
-        {
-            "song_name": "BUNKER/PREROLL",
-            "artists": [
-                "mynameisntjmack",
-                "Tommy Richman"
-            ],
-            "album": "BUNKER/PREROLL",
-            "played_at": "28/11/2026 - 20:00:18"
         }
     ]
 }

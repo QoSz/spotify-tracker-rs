@@ -1,6 +1,40 @@
 {
-    "total_plays": 8176,
+    "total_plays": 8180,
     "tracks": [
+        {
+            "song_name": "It Ain't Me (with Selena Gomez)",
+            "artists": [
+                "Kygo",
+                "Selena Gomez"
+            ],
+            "album": "It Ain't Me (with Selena Gomez)",
+            "played_at": "11/12/2026 - 21:50:09"
+        },
+        {
+            "song_name": "Believer",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Evolve",
+            "played_at": "11/12/2026 - 21:46:35"
+        },
+        {
+            "song_name": "I Wanna Go",
+            "artists": [
+                "Britney Spears"
+            ],
+            "album": "Femme Fatale (Deluxe Version)",
+            "played_at": "11/12/2026 - 21:43:18"
+        },
+        {
+            "song_name": "Me, Myself & I",
+            "artists": [
+                "G-Eazy",
+                "Bebe Rexha"
+            ],
+            "album": "When It's Dark Out",
+            "played_at": "11/12/2026 - 21:39:55"
+        },
         {
             "song_name": "Law Of Attraction (feat. Snoh Aalegra)",
             "artists": [
@@ -1654,40 +1688,6 @@
             ],
             "album": "WOIIYOIE TAPES Vol.1",
             "played_at": "28/11/2026 - 20:16:16"
-        },
-        {
-            "song_name": "Skin Tight (feat. Steve Lacy)",
-            "artists": [
-                "Ravyn Lenae",
-                "Steve Lacy"
-            ],
-            "album": "HYPNOS",
-            "played_at": "28/11/2026 - 20:13:45"
-        },
-        {
-            "song_name": "Hotline",
-            "artists": [
-                "bLAck pARty"
-            ],
-            "album": "Hummingbird",
-            "played_at": "28/11/2026 - 20:10:05"
-        },
-        {
-            "song_name": "telly",
-            "artists": [
-                "Amindi"
-            ],
-            "album": "nice",
-            "played_at": "28/11/2026 - 20:07:44"
-        },
-        {
-            "song_name": "Mamacita",
-            "artists": [
-                "Smooky MarGielaa",
-                "A$AP Rocky"
-            ],
-            "album": "Mamacita",
-            "played_at": "28/11/2026 - 20:05:36"
         }
     ]
 }

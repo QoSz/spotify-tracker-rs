@@ -1,6 +1,101 @@
 {
-    "total_plays": 8157,
+    "total_plays": 8168,
     "tracks": [
+        {
+            "song_name": "on one tonight",
+            "artists": [
+                "Gunna"
+            ],
+            "album": "One of Wun",
+            "played_at": "11/12/2026 - 20:35:26"
+        },
+        {
+            "song_name": "shiloh type beat",
+            "artists": [
+                "Jessy Blakemore"
+            ],
+            "album": "burna",
+            "played_at": "11/12/2026 - 20:32:12"
+        },
+        {
+            "song_name": "C'EST RELOU (feat. Kidwild) - Remix UK",
+            "artists": [
+                "R2",
+                "Kidwild"
+            ],
+            "album": "C'EST RELOU (feat. Kidwild) [Remix UK]",
+            "played_at": "11/12/2026 - 20:30:04"
+        },
+        {
+            "song_name": "Monica Lewinsky [Feat. A Boogie Wit da Hoodie]",
+            "artists": [
+                "SAINt JHN",
+                "A Boogie Wit da Hoodie"
+            ],
+            "album": "Ghetto Lenny's Love Songs",
+            "played_at": "11/12/2026 - 20:28:29"
+        },
+        {
+            "song_name": "No Sleep",
+            "artists": [
+                "Tkandz",
+                "T'jugga",
+                "Shiloh Dynasty"
+            ],
+            "album": "No Sleep",
+            "played_at": "11/12/2026 - 20:23:27"
+        },
+        {
+            "song_name": "L's in Million",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "L's in Million",
+            "played_at": "11/12/2026 - 20:20:45"
+        },
+        {
+            "song_name": "NOW OR NEVER",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "PRODIGY",
+            "played_at": "11/12/2026 - 20:18:25"
+        },
+        {
+            "song_name": "Take Me Back",
+            "artists": [
+                "Tkandz",
+                "CORBAL",
+                "Shiloh Dynasty"
+            ],
+            "album": "Take Me Back",
+            "played_at": "11/12/2026 - 20:16:21"
+        },
+        {
+            "song_name": "NUMBER ONE",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "NUMBER ONE",
+            "played_at": "11/12/2026 - 20:13:43"
+        },
+        {
+            "song_name": "PRODIGY",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "11/12/2026 - 20:11:07"
+        },
+        {
+            "song_name": "DEJA VU",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "11/12/2026 - 20:08:47"
+        },
         {
             "song_name": "NOW OR NEVER II",
             "artists": [
@@ -1598,99 +1693,6 @@
             ],
             "album": "Baile & Vibes",
             "played_at": "28/11/2026 - 19:44:08"
-        },
-        {
-            "song_name": "Whoop Tang Flow",
-            "artists": [
-                "Theophilus London",
-                "Raekwon"
-            ],
-            "album": "Bebey",
-            "played_at": "28/11/2026 - 19:40:50"
-        },
-        {
-            "song_name": "Text Me (feat. Leven Kali)",
-            "artists": [
-                "Diggy",
-                "Leven Kali"
-            ],
-            "album": "Lighten Up",
-            "played_at": "28/11/2026 - 19:36:56"
-        },
-        {
-            "song_name": "Charmander",
-            "artists": [
-                "Aminé"
-            ],
-            "album": "TWOPOINTFIVE",
-            "played_at": "28/11/2026 - 19:33:20"
-        },
-        {
-            "song_name": "Dark Red",
-            "artists": [
-                "Steve Lacy"
-            ],
-            "album": "Dark Red",
-            "played_at": "28/11/2026 - 19:31:15"
-        },
-        {
-            "song_name": "Americano",
-            "artists": [
-                "¿Téo?"
-            ],
-            "album": "Sol",
-            "played_at": "28/11/2026 - 19:28:29"
-        },
-        {
-            "song_name": "Jump Up Quickly",
-            "artists": [
-                "Mungo's Hi Fi",
-                "Soom T"
-            ],
-            "album": "Listening Bug EP",
-            "played_at": "28/11/2026 - 19:25:31"
-        },
-        {
-            "song_name": "Jump Up Quickly",
-            "artists": [
-                "Mungo's Hi Fi",
-                "Soom T"
-            ],
-            "album": "Listening Bug EP",
-            "played_at": "28/11/2026 - 18:50:38"
-        },
-        {
-            "song_name": "Two Tens (feat. Anderson .Paak)",
-            "artists": [
-                "Cordae",
-                "Anderson .Paak"
-            ],
-            "album": "Two Tens (feat. Anderson .Paak)",
-            "played_at": "28/11/2026 - 18:39:45"
-        },
-        {
-            "song_name": "Lost Angeles",
-            "artists": [
-                "Skiifall"
-            ],
-            "album": "WOIIYOIE TAPES Vol.1",
-            "played_at": "28/11/2026 - 18:37:19"
-        },
-        {
-            "song_name": "Enjoy Your Life",
-            "artists": [
-                "Oby Onyioha"
-            ],
-            "album": "Doing It in Lagos: Boogie, Pop & Disco in 1980's Nigeria",
-            "played_at": "28/11/2026 - 18:34:19"
-        },
-        {
-            "song_name": "On My Mama",
-            "artists": [
-                "Victoria Monét"
-            ],
-            "album": "JAGUAR II",
-            "played_at": "28/11/2026 - 18:28:09"
         }
     ]
 }

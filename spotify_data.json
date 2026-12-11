@@ -1,6 +1,52 @@
 {
-    "total_plays": 8150,
+    "total_plays": 8155,
     "tracks": [
+        {
+            "song_name": "Black and Yellow",
+            "artists": [
+                "Wiz Khalifa"
+            ],
+            "album": "Rolling Papers",
+            "played_at": "11/12/2026 - 19:27:27"
+        },
+        {
+            "song_name": "This Is What You Came For",
+            "artists": [
+                "Calvin Harris",
+                "Rihanna"
+            ],
+            "album": "96 Months",
+            "played_at": "11/12/2026 - 19:23:56"
+        },
+        {
+            "song_name": "Cold Water (feat. Justin Bieber & MØ)",
+            "artists": [
+                "Major Lazer",
+                "Justin Bieber",
+                "MØ"
+            ],
+            "album": "Cold Water (feat. Justin Bieber & MØ)",
+            "played_at": "11/12/2026 - 19:20:21"
+        },
+        {
+            "song_name": "Don't Wake Me Up",
+            "artists": [
+                "Chris Brown"
+            ],
+            "album": "Fortune (Expanded Edition)",
+            "played_at": "11/12/2026 - 19:17:23"
+        },
+        {
+            "song_name": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
+            "artists": [
+                "Rudimental",
+                "Skepsis",
+                "Charlotte Plank",
+                "Riko Dan"
+            ],
+            "album": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
+            "played_at": "11/12/2026 - 19:13:48"
+        },
         {
             "song_name": "CLA",
             "artists": [
@@ -1642,48 +1688,6 @@
             ],
             "album": "Capri-Sun",
             "played_at": "28/11/2026 - 18:08:05"
-        },
-        {
-            "song_name": "Colors",
-            "artists": [
-                "Anaïs Cardot"
-            ],
-            "album": "Colors",
-            "played_at": "28/11/2026 - 18:05:41"
-        },
-        {
-            "song_name": "Black Betty",
-            "artists": [
-                "Ram Jam"
-            ],
-            "album": "70s 100 Hits",
-            "played_at": "28/11/2026 - 18:01:40"
-        },
-        {
-            "song_name": "Lapdance from Asia",
-            "artists": [
-                "Cosha",
-                "Shygirl"
-            ],
-            "album": "Mt. Pleasant",
-            "played_at": "28/11/2026 - 17:57:49"
-        },
-        {
-            "song_name": "Vibe (feat. Popcaan)",
-            "artists": [
-                "Skip Marley",
-                "Popcaan"
-            ],
-            "album": "Vibe",
-            "played_at": "28/11/2026 - 17:54:28"
-        },
-        {
-            "song_name": "Intense City",
-            "artists": [
-                "Skiifall"
-            ],
-            "album": "WOIIYOIE VOL. 2 - INTENSE CITY",
-            "played_at": "28/11/2026 - 17:51:19"
         }
     ]
 }

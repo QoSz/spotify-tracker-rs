@@ -1,6 +1,38 @@
 {
-    "total_plays": 8184,
+    "total_plays": 8188,
     "tracks": [
+        {
+            "song_name": "Stay",
+            "artists": [
+                "Tooslo"
+            ],
+            "album": "Stay",
+            "played_at": "12/12/2026 - 08:36:36"
+        },
+        {
+            "song_name": "tape memories",
+            "artists": [
+                "Lily of The Valley"
+            ],
+            "album": "tape memories",
+            "played_at": "12/12/2026 - 08:34:08"
+        },
+        {
+            "song_name": "Dreams",
+            "artists": [
+                "Joakim Karud"
+            ],
+            "album": "Dreams",
+            "played_at": "12/12/2026 - 08:30:20"
+        },
+        {
+            "song_name": "Lonely in London",
+            "artists": [
+                "Slumberville"
+            ],
+            "album": "Tranquility",
+            "played_at": "12/12/2026 - 08:27:09"
+        },
         {
             "song_name": "Loyal (feat. Lil Wayne & Tyga)",
             "artists": [
@@ -1658,38 +1690,6 @@
             ],
             "album": "coastlines",
             "played_at": "29/11/2026 - 13:28:05"
-        },
-        {
-            "song_name": "side by side",
-            "artists": [
-                "drill clinton"
-            ],
-            "album": "u get me.",
-            "played_at": "29/11/2026 - 13:26:40"
-        },
-        {
-            "song_name": "wildfire",
-            "artists": [
-                "origins"
-            ],
-            "album": "wildfire",
-            "played_at": "29/11/2026 - 13:23:01"
-        },
-        {
-            "song_name": "Lonely",
-            "artists": [
-                "George Truly"
-            ],
-            "album": "Lonely",
-            "played_at": "29/11/2026 - 13:19:47"
-        },
-        {
-            "song_name": "TELL 'EM YOU'RE MINE",
-            "artists": [
-                "alan vuong"
-            ],
-            "album": "HEAVEN SENT ME",
-            "played_at": "29/11/2026 - 13:17:07"
         }
     ]
 }

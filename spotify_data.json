@@ -1,6 +1,14 @@
 {
-    "total_plays": 8259,
+    "total_plays": 8260,
     "tracks": [
+        {
+            "song_name": "Let Her Go",
+            "artists": [
+                "Passenger"
+            ],
+            "album": "All the Little Lights (Deluxe Version)",
+            "played_at": "12/12/2026 - 17:42:19"
+        },
         {
             "song_name": "Radioactive",
             "artists": [
@@ -1664,14 +1672,6 @@
             ],
             "album": "East Coast",
             "played_at": "07/12/2026 - 08:38:56"
-        },
-        {
-            "song_name": "found u/me",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Blue Sky Mentality (Complete Edition)",
-            "played_at": "07/12/2026 - 08:35:01"
         }
     ]
 }

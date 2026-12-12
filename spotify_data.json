@@ -1,6 +1,46 @@
 {
-    "total_plays": 8215,
+    "total_plays": 8220,
     "tracks": [
+        {
+            "song_name": "Light Dust",
+            "artists": [
+                "Vague Memoir"
+            ],
+            "album": "Light Dust",
+            "played_at": "12/12/2026 - 09:56:28"
+        },
+        {
+            "song_name": "Paper Lantern Sky",
+            "artists": [
+                "Mist Ant"
+            ],
+            "album": "Paper Lantern Sky",
+            "played_at": "12/12/2026 - 09:45:40"
+        },
+        {
+            "song_name": "The Faraway Land",
+            "artists": [
+                "Violet Blue"
+            ],
+            "album": "The Faraway Land",
+            "played_at": "12/12/2026 - 09:43:23"
+        },
+        {
+            "song_name": "rooftop nap",
+            "artists": [
+                "Breezonic"
+            ],
+            "album": "rooftop nap",
+            "played_at": "12/12/2026 - 09:41:01"
+        },
+        {
+            "song_name": "gazing out",
+            "artists": [
+                "sweatsuit"
+            ],
+            "album": "gazing out",
+            "played_at": "12/12/2026 - 09:38:49"
+        },
         {
             "song_name": "then the moon",
             "artists": [
@@ -1638,48 +1678,6 @@
             ],
             "album": "Shut up My Moms Calling",
             "played_at": "02/12/2026 - 13:03:35"
-        },
-        {
-            "song_name": "I'm Good (Blue)",
-            "artists": [
-                "David Guetta",
-                "Bebe Rexha"
-            ],
-            "album": "I'm Good (Blue)",
-            "played_at": "02/12/2026 - 08:43:10"
-        },
-        {
-            "song_name": "Georgia On My Mind",
-            "artists": [
-                "Oscar Peterson Trio"
-            ],
-            "album": "Night Train (Expanded Edition)",
-            "played_at": "01/12/2026 - 22:30:37"
-        },
-        {
-            "song_name": "Goodbye Pork Pie Hat",
-            "artists": [
-                "Charles Mingus"
-            ],
-            "album": "Mingus Ah Um",
-            "played_at": "01/12/2026 - 21:06:24"
-        },
-        {
-            "song_name": "The Man I Love",
-            "artists": [
-                "Simon Schott"
-            ],
-            "album": "Bar Piano:Plays Your Favorite Evergreens, Vol.1",
-            "played_at": "01/12/2026 - 20:55:36"
-        },
-        {
-            "song_name": "It Never Entered My Mind",
-            "artists": [
-                "Gerard Kleijn",
-                "Guillermo Celano"
-            ],
-            "album": "It Never Entered My Mind",
-            "played_at": "01/12/2026 - 20:53:55"
         }
     ]
 }

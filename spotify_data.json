@@ -1,6 +1,23 @@
 {
-    "total_plays": 8257,
+    "total_plays": 8259,
     "tracks": [
+        {
+            "song_name": "Radioactive",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Night Visions",
+            "played_at": "12/12/2026 - 17:28:10"
+        },
+        {
+            "song_name": "Scream & Shout",
+            "artists": [
+                "will.i.am",
+                "Britney Spears"
+            ],
+            "album": "#willpower",
+            "played_at": "12/12/2026 - 17:25:10"
+        },
         {
             "song_name": "Havana (feat. Young Thug)",
             "artists": [
@@ -1655,22 +1672,6 @@
             ],
             "album": "Blue Sky Mentality (Complete Edition)",
             "played_at": "07/12/2026 - 08:35:01"
-        },
-        {
-            "song_name": "Breakin' up",
-            "artists": [
-                "The Palms"
-            ],
-            "album": "Sway",
-            "played_at": "07/12/2026 - 08:32:18"
-        },
-        {
-            "song_name": "So Cold",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "07/12/2026 - 08:30:08"
         }
     ]
 }

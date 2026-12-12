@@ -1,6 +1,40 @@
 {
-    "total_plays": 8253,
+    "total_plays": 8257,
     "tracks": [
+        {
+            "song_name": "Havana (feat. Young Thug)",
+            "artists": [
+                "Camila Cabello",
+                "Young Thug"
+            ],
+            "album": "Camila",
+            "played_at": "12/12/2026 - 16:19:54"
+        },
+        {
+            "song_name": "Issues",
+            "artists": [
+                "Julia Michaels"
+            ],
+            "album": "Nervous System",
+            "played_at": "12/12/2026 - 16:16:23"
+        },
+        {
+            "song_name": "Shake It Off",
+            "artists": [
+                "Taylor Swift"
+            ],
+            "album": "1989 (Deluxe)",
+            "played_at": "12/12/2026 - 16:13:34"
+        },
+        {
+            "song_name": "Meant to Be (feat. Florida Georgia Line)",
+            "artists": [
+                "Bebe Rexha",
+                "Florida Georgia Line"
+            ],
+            "album": "Expectations",
+            "played_at": "12/12/2026 - 16:10:02"
+        },
         {
             "song_name": "Meant to Be (feat. Florida Georgia Line)",
             "artists": [
@@ -1637,39 +1671,6 @@
             ],
             "album": "Portal",
             "played_at": "07/12/2026 - 08:30:08"
-        },
-        {
-            "song_name": "Shards",
-            "artists": [
-                "Small Town Kid"
-            ],
-            "album": "Your Eyes",
-            "played_at": "07/12/2026 - 08:21:56"
-        },
-        {
-            "song_name": "We Run",
-            "artists": [
-                "Small Town Kid"
-            ],
-            "album": "We Run",
-            "played_at": "07/12/2026 - 08:11:38"
-        },
-        {
-            "song_name": "What You Saying",
-            "artists": [
-                "Lil Uzi Vert"
-            ],
-            "album": "What You Saying",
-            "played_at": "07/12/2026 - 08:09:03"
-        },
-        {
-            "song_name": "Running",
-            "artists": [
-                "Calu",
-                "Asphodelle"
-            ],
-            "album": "Running",
-            "played_at": "07/12/2026 - 08:03:08"
         }
     ]
 }

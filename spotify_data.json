@@ -1,6 +1,22 @@
 {
-    "total_plays": 8277,
+    "total_plays": 8279,
     "tracks": [
+        {
+            "song_name": "Stolen Dance",
+            "artists": [
+                "Milky Chance"
+            ],
+            "album": "Sadnecessary",
+            "played_at": "13/12/2026 - 11:14:06"
+        },
+        {
+            "song_name": "Am I Wrong",
+            "artists": [
+                "Nico & Vinz"
+            ],
+            "album": "Black Star Elephant",
+            "played_at": "13/12/2026 - 11:08:59"
+        },
         {
             "song_name": "She's On My Mind - Guitar Acoustic",
             "artists": [
@@ -1665,23 +1681,6 @@
             ],
             "album": "Chinatowns Favorite",
             "played_at": "07/12/2026 - 13:22:05"
-        },
-        {
-            "song_name": "Word is Bond",
-            "artists": [
-                "Khantrast"
-            ],
-            "album": "Chinatowns Favorite",
-            "played_at": "07/12/2026 - 10:15:58"
-        },
-        {
-            "song_name": "Heart In Pieces",
-            "artists": [
-                "Future",
-                "Lil Uzi Vert"
-            ],
-            "album": "Pluto x Baby Pluto (Deluxe)",
-            "played_at": "07/12/2026 - 10:01:47"
         }
     ]
 }

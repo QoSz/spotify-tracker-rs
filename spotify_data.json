@@ -1,6 +1,22 @@
 {
-    "total_plays": 8283,
+    "total_plays": 8285,
     "tracks": [
+        {
+            "song_name": "She Don't Dance",
+            "artists": [
+                "Everyone You Know"
+            ],
+            "album": "She Don't Dance",
+            "played_at": "13/12/2026 - 13:16:20"
+        },
+        {
+            "song_name": "Erase",
+            "artists": [
+                "Cautious Clay"
+            ],
+            "album": "Erase",
+            "played_at": "13/12/2026 - 13:12:40"
+        },
         {
             "song_name": "Final Song",
             "artists": [
@@ -1665,24 +1681,6 @@
             ],
             "album": "LOCKED IN (EUROLUXE)",
             "played_at": "08/12/2026 - 12:42:02"
-        },
-        {
-            "song_name": "Spinnin (feat. Nemzzz) - Segway Remix",
-            "artists": [
-                "ONEFOUR",
-                "Nemzzz",
-                "Segway"
-            ],
-            "album": "Look At Me Now",
-            "played_at": "08/12/2026 - 12:39:50"
-        },
-        {
-            "song_name": "4AM",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "LOCKED IN",
-            "played_at": "08/12/2026 - 12:37:15"
         }
     ]
 }

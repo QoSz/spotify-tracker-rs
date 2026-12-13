@@ -1,6 +1,67 @@
 {
-    "total_plays": 8270,
+    "total_plays": 8277,
     "tracks": [
+        {
+            "song_name": "She's On My Mind - Guitar Acoustic",
+            "artists": [
+                "JP Cooper"
+            ],
+            "album": "She's On My Mind (Acoustics)",
+            "played_at": "13/12/2026 - 11:05:01"
+        },
+        {
+            "song_name": "Beautiful People (feat. Khalid)",
+            "artists": [
+                "Ed Sheeran",
+                "Khalid"
+            ],
+            "album": "No.6 Collaborations Project",
+            "played_at": "13/12/2026 - 11:02:21"
+        },
+        {
+            "song_name": "I Took A Pill In Ibiza - Seeb Remix",
+            "artists": [
+                "Mike Posner",
+                "Seeb"
+            ],
+            "album": "At Night, Alone.",
+            "played_at": "13/12/2026 - 10:59:10"
+        },
+        {
+            "song_name": "Some Nights",
+            "artists": [
+                "fun."
+            ],
+            "album": "Some Nights",
+            "played_at": "13/12/2026 - 10:55:59"
+        },
+        {
+            "song_name": "Take Care",
+            "artists": [
+                "Drake",
+                "Rihanna"
+            ],
+            "album": "Take Care (Deluxe)",
+            "played_at": "13/12/2026 - 10:51:29"
+        },
+        {
+            "song_name": "See You Again (feat. Charlie Puth)",
+            "artists": [
+                "Wiz Khalifa",
+                "Charlie Puth"
+            ],
+            "album": "See You Again (feat. Charlie Puth)",
+            "played_at": "13/12/2026 - 10:46:59"
+        },
+        {
+            "song_name": "See You Again (feat. Charlie Puth)",
+            "artists": [
+                "Wiz Khalifa",
+                "Charlie Puth"
+            ],
+            "album": "See You Again (feat. Charlie Puth)",
+            "played_at": "13/12/2026 - 00:04:18"
+        },
         {
             "song_name": "Live in the Moment",
             "artists": [
@@ -1621,63 +1682,6 @@
             ],
             "album": "Pluto x Baby Pluto (Deluxe)",
             "played_at": "07/12/2026 - 10:01:47"
-        },
-        {
-            "song_name": "dirt",
-            "artists": [
-                "Dominic Dailey",
-                "char!"
-            ],
-            "album": "dirt",
-            "played_at": "07/12/2026 - 09:47:38"
-        },
-        {
-            "song_name": "Daisy Chains",
-            "artists": [
-                "Sam Wray"
-            ],
-            "album": "Dutch Water",
-            "played_at": "07/12/2026 - 09:29:31"
-        },
-        {
-            "song_name": "girl next door",
-            "artists": [
-                "Solo Kei"
-            ],
-            "album": "girl next door",
-            "played_at": "07/12/2026 - 09:26:37"
-        },
-        {
-            "song_name": "Allison",
-            "artists": [
-                "Bennett Coast"
-            ],
-            "album": "Fashion For The Mourning",
-            "played_at": "07/12/2026 - 09:24:00"
-        },
-        {
-            "song_name": "I Don't Think You'd Understand",
-            "artists": [
-                "Rec Hall"
-            ],
-            "album": "You Know Where To Find Me",
-            "played_at": "07/12/2026 - 09:20:16"
-        },
-        {
-            "song_name": "Change Your Mind",
-            "artists": [
-                "SAINT KID"
-            ],
-            "album": "Love Letters",
-            "played_at": "07/12/2026 - 09:17:42"
-        },
-        {
-            "song_name": "Love Me Wrong",
-            "artists": [
-                "Pulyay"
-            ],
-            "album": "Love Me Wrong",
-            "played_at": "07/12/2026 - 09:06:32"
         }
     ]
 }

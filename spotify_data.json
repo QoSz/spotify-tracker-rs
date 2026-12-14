@@ -1,5 +1,5 @@
 {
-    "total_plays": 8335,
+    "total_plays": 8336,
     "tracks": [
         {
             "song_name": "Opals",
@@ -245,6 +245,14 @@
             ],
             "album": "NOT DONE YET",
             "played_at": "14/12/2026 - 10:54:09"
+        },
+        {
+            "song_name": "222",
+            "artists": [
+                "Dolphin Love"
+            ],
+            "album": "222",
+            "played_at": "14/12/2026 - 10:05:03"
         },
         {
             "song_name": "Green Porsche",
@@ -1657,14 +1665,6 @@
             ],
             "album": "Thinking Of Me (Scandalous)",
             "played_at": "10/12/2026 - 20:17:40"
-        },
-        {
-            "song_name": "90th Minute",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "90th Minute",
-            "played_at": "10/12/2026 - 20:14:04"
         }
     ]
 }

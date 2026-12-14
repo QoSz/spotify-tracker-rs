@@ -1,6 +1,30 @@
 {
-    "total_plays": 8337,
+    "total_plays": 8340,
     "tracks": [
+        {
+            "song_name": "Superstar",
+            "artists": [
+                "Good Neighbours"
+            ],
+            "album": "Superstar",
+            "played_at": "14/12/2026 - 18:49:18"
+        },
+        {
+            "song_name": "Kool Aid",
+            "artists": [
+                "Royel Otis"
+            ],
+            "album": "Sofa Kings",
+            "played_at": "14/12/2026 - 18:46:45"
+        },
+        {
+            "song_name": "222",
+            "artists": [
+                "Dolphin Love"
+            ],
+            "album": "222",
+            "played_at": "14/12/2026 - 18:43:15"
+        },
         {
             "song_name": "TRUST THE PROCESS",
             "artists": [
@@ -1637,32 +1661,6 @@
             ],
             "album": "Rainy Days",
             "played_at": "10/12/2026 - 20:28:15"
-        },
-        {
-            "song_name": "DON'T WAKE ME UP",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "10/12/2026 - 20:25:48"
-        },
-        {
-            "song_name": "Lifestyle Lately",
-            "artists": [
-                "Rkenzo",
-                "Tkandz"
-            ],
-            "album": "Lifestyle Lately",
-            "played_at": "10/12/2026 - 20:23:55"
-        },
-        {
-            "song_name": "NOW OR NEVER - Ultra Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "10/12/2026 - 20:21:09"
         }
     ]
 }

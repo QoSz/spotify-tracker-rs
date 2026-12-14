@@ -1,6 +1,30 @@
 {
-    "total_plays": 8287,
+    "total_plays": 8290,
     "tracks": [
+        {
+            "song_name": "Holiday Rd",
+            "artists": [
+                "In Color"
+            ],
+            "album": "Holiday Rd",
+            "played_at": "14/12/2026 - 08:51:50"
+        },
+        {
+            "song_name": "ME AGAIN!",
+            "artists": [
+                "Never Ending Fall"
+            ],
+            "album": "MOMENTUM!",
+            "played_at": "14/12/2026 - 08:48:10"
+        },
+        {
+            "song_name": "Fickle",
+            "artists": [
+                "Newport"
+            ],
+            "album": "Fickle",
+            "played_at": "14/12/2026 - 08:44:27"
+        },
         {
             "song_name": "CLA",
             "artists": [
@@ -1654,32 +1678,6 @@
             ],
             "album": "LOCKED IN",
             "played_at": "09/12/2026 - 09:42:17"
-        },
-        {
-            "song_name": "PTSD",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "DO NOT DISTURB (DELUXE)",
-            "played_at": "09/12/2026 - 09:20:09"
-        },
-        {
-            "song_name": "LAMINE YAMAL (feat. La Pantera)",
-            "artists": [
-                "Nemzzz",
-                "La Pantera"
-            ],
-            "album": "LOCKED IN (EUROLUXE)",
-            "played_at": "09/12/2026 - 09:15:31"
-        },
-        {
-            "song_name": "Redemption (feat. Nemzzz)",
-            "artists": [
-                "Kidwild",
-                "Nemzzz"
-            ],
-            "album": "Redemption (feat. Nemzzz)",
-            "played_at": "08/12/2026 - 12:54:22"
         }
     ]
 }

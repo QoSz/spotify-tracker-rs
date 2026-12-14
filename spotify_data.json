@@ -1,6 +1,95 @@
 {
-    "total_plays": 8320,
+    "total_plays": 8331,
     "tracks": [
+        {
+            "song_name": "16 Eden",
+            "artists": [
+                "Damzz"
+            ],
+            "album": "16 Eden",
+            "played_at": "14/12/2026 - 11:59:40"
+        },
+        {
+            "song_name": "New Era",
+            "artists": [
+                "Lavs psb"
+            ],
+            "album": "New Era",
+            "played_at": "14/12/2026 - 11:57:09"
+        },
+        {
+            "song_name": "Dortmund",
+            "artists": [
+                "JB Scofield"
+            ],
+            "album": "Dortmund",
+            "played_at": "14/12/2026 - 11:54:36"
+        },
+        {
+            "song_name": "Teich",
+            "artists": [
+                "Nick White FLS"
+            ],
+            "album": "Teich",
+            "played_at": "14/12/2026 - 11:52:38"
+        },
+        {
+            "song_name": "2am",
+            "artists": [
+                "JS"
+            ],
+            "album": "2am",
+            "played_at": "14/12/2026 - 11:50:27"
+        },
+        {
+            "song_name": "Protagonist",
+            "artists": [
+                "Blanco"
+            ],
+            "album": "Let Me Go/Protagonist",
+            "played_at": "14/12/2026 - 11:47:32"
+        },
+        {
+            "song_name": "BLOCKED",
+            "artists": [
+                "Lobé",
+                "Sleazy F Baby"
+            ],
+            "album": "BLOCKED",
+            "played_at": "14/12/2026 - 11:44:33"
+        },
+        {
+            "song_name": "Dulux Trade",
+            "artists": [
+                "Pozer"
+            ],
+            "album": "Dulux Trade",
+            "played_at": "14/12/2026 - 11:38:44"
+        },
+        {
+            "song_name": "MISTAKES",
+            "artists": [
+                "MONEYFACE"
+            ],
+            "album": "MISTAKES",
+            "played_at": "14/12/2026 - 11:35:59"
+        },
+        {
+            "song_name": "Tangled",
+            "artists": [
+                "R96"
+            ],
+            "album": "Retribution",
+            "played_at": "14/12/2026 - 11:34:08"
+        },
+        {
+            "song_name": "32 Degrees (Me vs Me)",
+            "artists": [
+                "Noaah"
+            ],
+            "album": "32 Degrees (Me vs Me)",
+            "played_at": "14/12/2026 - 11:32:00"
+        },
         {
             "song_name": "Way 2 Many",
             "artists": [
@@ -1577,101 +1666,6 @@
             ],
             "album": "PRODIGY",
             "played_at": "10/12/2026 - 20:05:53"
-        },
-        {
-            "song_name": "CA$H",
-            "artists": [
-                "Josi",
-                "Tkandz"
-            ],
-            "album": "CA$H",
-            "played_at": "10/12/2026 - 19:44:07"
-        },
-        {
-            "song_name": "PHOTOGENIC",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "PHOTOGENIC",
-            "played_at": "10/12/2026 - 19:42:22"
-        },
-        {
-            "song_name": "No Sleep, Pt. 2",
-            "artists": [
-                "Tkandz",
-                "Azu"
-            ],
-            "album": "No Sleep, Pt. 2",
-            "played_at": "10/12/2026 - 19:39:50"
-        },
-        {
-            "song_name": "NOW OR NEVER - Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "10/12/2026 - 19:36:33"
-        },
-        {
-            "song_name": "LETTER TO MYSELF",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "10/12/2026 - 19:34:20"
-        },
-        {
-            "song_name": "London2Paris",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "London2Paris",
-            "played_at": "10/12/2026 - 19:30:53"
-        },
-        {
-            "song_name": "NOW OR NEVER",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "PRODIGY",
-            "played_at": "10/12/2026 - 19:28:00"
-        },
-        {
-            "song_name": "Streets A Lie",
-            "artists": [
-                "Tion Wayne"
-            ],
-            "album": "Streets A Lie",
-            "played_at": "10/12/2026 - 19:25:52"
-        },
-        {
-            "song_name": "what is life without you",
-            "artists": [
-                "Daniel Javan",
-                "ARCHIVED"
-            ],
-            "album": "what is life without you",
-            "played_at": "10/12/2026 - 19:23:01"
-        },
-        {
-            "song_name": "B's On The Table (feat. 21 Savage)",
-            "artists": [
-                "Drake",
-                "21 Savage"
-            ],
-            "album": "ICEMAN",
-            "played_at": "10/12/2026 - 19:20:49"
-        },
-        {
-            "song_name": "BITING BULLETS",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "BITING BULLETS",
-            "played_at": "10/12/2026 - 19:18:36"
         }
     ]
 }

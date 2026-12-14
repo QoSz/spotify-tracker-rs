@@ -1,6 +1,14 @@
 {
-    "total_plays": 8336,
+    "total_plays": 8337,
     "tracks": [
+        {
+            "song_name": "TRUST THE PROCESS",
+            "artists": [
+                "MGEE"
+            ],
+            "album": "TRUST THE PROCESS",
+            "played_at": "14/12/2026 - 18:41:52"
+        },
         {
             "song_name": "Opals",
             "artists": [
@@ -1655,16 +1663,6 @@
             ],
             "album": "NOW OR NEVER",
             "played_at": "10/12/2026 - 20:21:09"
-        },
-        {
-            "song_name": "Thinking Of Me (Scandalous)",
-            "artists": [
-                "Tkandz",
-                "CORBAL",
-                "Shiloh Dynasty"
-            ],
-            "album": "Thinking Of Me (Scandalous)",
-            "played_at": "10/12/2026 - 20:17:40"
         }
     ]
 }

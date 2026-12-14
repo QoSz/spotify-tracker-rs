@@ -1,6 +1,105 @@
 {
-    "total_plays": 8308,
+    "total_plays": 8320,
     "tracks": [
+        {
+            "song_name": "Way 2 Many",
+            "artists": [
+                "Lanzo",
+                "DJ LEX V"
+            ],
+            "album": "Way 2 Many",
+            "played_at": "14/12/2026 - 11:28:32"
+        },
+        {
+            "song_name": "Kiss & Tell",
+            "artists": [
+                "Lavs psb"
+            ],
+            "album": "Kiss & Tell",
+            "played_at": "14/12/2026 - 11:26:26"
+        },
+        {
+            "song_name": "Wesh",
+            "artists": [
+                "Young N.K",
+                "T3llz"
+            ],
+            "album": "Wesh",
+            "played_at": "14/12/2026 - 11:24:15"
+        },
+        {
+            "song_name": "Change One Thing",
+            "artists": [
+                "163Margs"
+            ],
+            "album": "Change One Thing",
+            "played_at": "14/12/2026 - 11:22:00"
+        },
+        {
+            "song_name": "PROGRESSION",
+            "artists": [
+                "JS"
+            ],
+            "album": "PROGRESSION",
+            "played_at": "14/12/2026 - 11:19:37"
+        },
+        {
+            "song_name": "Streets A Lie",
+            "artists": [
+                "Tion Wayne"
+            ],
+            "album": "Streets A Lie",
+            "played_at": "14/12/2026 - 11:17:03"
+        },
+        {
+            "song_name": "Put It On God",
+            "artists": [
+                "Lobé"
+            ],
+            "album": "Put It On God",
+            "played_at": "14/12/2026 - 11:14:13"
+        },
+        {
+            "song_name": "Jersey King",
+            "artists": [
+                "Pozer"
+            ],
+            "album": "Crossroads",
+            "played_at": "14/12/2026 - 11:11:10"
+        },
+        {
+            "song_name": "9mm Calibre",
+            "artists": [
+                "Damzz"
+            ],
+            "album": "Talk Over Food",
+            "played_at": "14/12/2026 - 11:08:50"
+        },
+        {
+            "song_name": "Stuck In The Mud",
+            "artists": [
+                "MONEYFACE"
+            ],
+            "album": "Stuck In The Mud",
+            "played_at": "14/12/2026 - 11:06:35"
+        },
+        {
+            "song_name": "Coming For The Game",
+            "artists": [
+                "Noaah"
+            ],
+            "album": "Coming For The Game",
+            "played_at": "14/12/2026 - 11:04:23"
+        },
+        {
+            "song_name": "1AM",
+            "artists": [
+                "Thiago Sub",
+                "JBEE"
+            ],
+            "album": "1AM",
+            "played_at": "14/12/2026 - 11:01:33"
+        },
         {
             "song_name": "NOT DONE YET",
             "artists": [
@@ -1573,110 +1672,6 @@
             ],
             "album": "BITING BULLETS",
             "played_at": "10/12/2026 - 19:18:36"
-        },
-        {
-            "song_name": "Scrape It Off (feat. Lil Uzi Vert & Don Toliver)",
-            "artists": [
-                "Pusha T",
-                "Lil Uzi Vert",
-                "Don Toliver"
-            ],
-            "album": "It's Almost Dry",
-            "played_at": "10/12/2026 - 18:52:58"
-        },
-        {
-            "song_name": "Rich And Blind",
-            "artists": [
-                "Juice WRLD"
-            ],
-            "album": "Rich And Blind",
-            "played_at": "10/12/2026 - 18:41:59"
-        },
-        {
-            "song_name": "Lake Missoula",
-            "artists": [
-                "Richy Mitch & The Coal Miners"
-            ],
-            "album": "RMCM",
-            "played_at": "10/12/2026 - 18:38:17"
-        },
-        {
-            "song_name": "Get It Together",
-            "artists": [
-                "Drake",
-                "Black Coffee",
-                "Jorja Smith"
-            ],
-            "album": "More Life",
-            "played_at": "10/12/2026 - 18:36:38"
-        },
-        {
-            "song_name": "Riptide",
-            "artists": [
-                "TWOPILOTS"
-            ],
-            "album": "Riptide",
-            "played_at": "10/12/2026 - 18:32:35"
-        },
-        {
-            "song_name": "Man of the Year",
-            "artists": [
-                "Khantrast"
-            ],
-            "album": "Man of the Year",
-            "played_at": "10/12/2026 - 18:30:07"
-        },
-        {
-            "song_name": "SideLine Watching (Hold Up)",
-            "artists": [
-                "Lil Uzi Vert"
-            ],
-            "album": "The Perfect LUV Tape",
-            "played_at": "10/12/2026 - 18:26:48"
-        },
-        {
-            "song_name": "Lake Missoula",
-            "artists": [
-                "Richy Mitch & The Coal Miners"
-            ],
-            "album": "RMCM",
-            "played_at": "10/12/2026 - 10:28:13"
-        },
-        {
-            "song_name": "Get It Together",
-            "artists": [
-                "Drake",
-                "Black Coffee",
-                "Jorja Smith"
-            ],
-            "album": "More Life",
-            "played_at": "10/12/2026 - 10:26:34"
-        },
-        {
-            "song_name": "Get It Together",
-            "artists": [
-                "Drake",
-                "Black Coffee",
-                "Jorja Smith"
-            ],
-            "album": "More Life",
-            "played_at": "10/12/2026 - 08:50:02"
-        },
-        {
-            "song_name": "back to friends",
-            "artists": [
-                "sombr"
-            ],
-            "album": "I Barely Know Her",
-            "played_at": "09/12/2026 - 22:31:31"
-        },
-        {
-            "song_name": "I Guess It’s Fuck Me",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Her Loss",
-            "played_at": "09/12/2026 - 21:56:17"
         }
     ]
 }

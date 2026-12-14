@@ -1,6 +1,39 @@
 {
-    "total_plays": 8331,
+    "total_plays": 8335,
     "tracks": [
+        {
+            "song_name": "Opals",
+            "artists": [
+                "Pozer"
+            ],
+            "album": "Crossroads",
+            "played_at": "14/12/2026 - 12:09:52"
+        },
+        {
+            "song_name": "Henny 4 Free",
+            "artists": [
+                "MONEYFACE",
+                "Tylerhumble"
+            ],
+            "album": "Stuck In The Mud",
+            "played_at": "14/12/2026 - 12:07:27"
+        },
+        {
+            "song_name": "ICY",
+            "artists": [
+                "Teek4y"
+            ],
+            "album": "PRETTY AND PAID",
+            "played_at": "14/12/2026 - 12:04:53"
+        },
+        {
+            "song_name": "DND",
+            "artists": [
+                "Noaah"
+            ],
+            "album": "DND",
+            "played_at": "14/12/2026 - 12:02:15"
+        },
         {
             "song_name": "16 Eden",
             "artists": [
@@ -1632,40 +1665,6 @@
             ],
             "album": "90th Minute",
             "played_at": "10/12/2026 - 20:14:04"
-        },
-        {
-            "song_name": "ONE HIT WONDER",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "ONE HIT WONDER",
-            "played_at": "10/12/2026 - 20:12:10"
-        },
-        {
-            "song_name": "Take Me Back",
-            "artists": [
-                "Tkandz",
-                "CORBAL",
-                "Shiloh Dynasty"
-            ],
-            "album": "Take Me Back",
-            "played_at": "10/12/2026 - 20:10:27"
-        },
-        {
-            "song_name": "BITING BULLETS",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "BITING BULLETS",
-            "played_at": "10/12/2026 - 20:07:49"
-        },
-        {
-            "song_name": "HAD A DREAM",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "10/12/2026 - 20:05:53"
         }
     ]
 }

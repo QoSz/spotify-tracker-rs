@@ -1,6 +1,24 @@
 {
-    "total_plays": 8342,
+    "total_plays": 8344,
     "tracks": [
+        {
+            "song_name": "Party Rock Anthem",
+            "artists": [
+                "LMFAO",
+                "Lauren Bennett",
+                "GoonRock"
+            ],
+            "album": "Sorry For Party Rocking",
+            "played_at": "15/12/2026 - 18:27:37"
+        },
+        {
+            "song_name": "Radioactive",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Night Visions",
+            "played_at": "15/12/2026 - 18:23:22"
+        },
         {
             "song_name": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
             "artists": [
@@ -1641,24 +1659,6 @@
             ],
             "album": "No Sleep",
             "played_at": "10/12/2026 - 20:38:28"
-        },
-        {
-            "song_name": "Birkin Bag",
-            "artists": [
-                "Tkandz",
-                "Azu"
-            ],
-            "album": "Birkin Bag",
-            "played_at": "10/12/2026 - 20:35:46"
-        },
-        {
-            "song_name": "Blood, Sweat & Tears",
-            "artists": [
-                "Tkandz",
-                "PROD YSHI"
-            ],
-            "album": "Blood, Sweat & Tears",
-            "played_at": "10/12/2026 - 20:34:04"
         }
     ]
 }

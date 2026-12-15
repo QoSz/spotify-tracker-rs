@@ -1,6 +1,38 @@
 {
-    "total_plays": 8344,
+    "total_plays": 8348,
     "tracks": [
+        {
+            "song_name": "Shape of You",
+            "artists": [
+                "Ed Sheeran"
+            ],
+            "album": "÷ (Deluxe)",
+            "played_at": "15/12/2026 - 19:35:13"
+        },
+        {
+            "song_name": "Counting Stars",
+            "artists": [
+                "OneRepublic"
+            ],
+            "album": "Native",
+            "played_at": "15/12/2026 - 19:31:26"
+        },
+        {
+            "song_name": "Rolling in the Deep",
+            "artists": [
+                "Adele"
+            ],
+            "album": "21",
+            "played_at": "15/12/2026 - 19:27:15"
+        },
+        {
+            "song_name": "Rolling in the Deep",
+            "artists": [
+                "Adele"
+            ],
+            "album": "21",
+            "played_at": "15/12/2026 - 18:47:21"
+        },
         {
             "song_name": "Party Rock Anthem",
             "artists": [
@@ -1625,40 +1657,6 @@
             ],
             "album": "PRODIGY",
             "played_at": "10/12/2026 - 20:47:36"
-        },
-        {
-            "song_name": "PRODIGY",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "10/12/2026 - 20:45:14"
-        },
-        {
-            "song_name": "NUMBER ONE",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "NUMBER ONE",
-            "played_at": "10/12/2026 - 20:42:54"
-        },
-        {
-            "song_name": "Doubling That",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "Doubling That",
-            "played_at": "10/12/2026 - 20:40:18"
-        },
-        {
-            "song_name": "No Sleep",
-            "artists": [
-                "Tkandz",
-                "T'jugga",
-                "Shiloh Dynasty"
-            ],
-            "album": "No Sleep",
-            "played_at": "10/12/2026 - 20:38:28"
         }
     ]
 }

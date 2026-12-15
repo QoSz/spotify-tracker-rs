@@ -1,6 +1,17 @@
 {
-    "total_plays": 8341,
+    "total_plays": 8342,
     "tracks": [
+        {
+            "song_name": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
+            "artists": [
+                "Rudimental",
+                "Skepsis",
+                "Charlotte Plank",
+                "Riko Dan"
+            ],
+            "album": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
+            "played_at": "15/12/2026 - 18:20:22"
+        },
         {
             "song_name": "The Less I Know The Better",
             "artists": [
@@ -1648,17 +1659,6 @@
             ],
             "album": "Blood, Sweat & Tears",
             "played_at": "10/12/2026 - 20:34:04"
-        },
-        {
-            "song_name": "Y U SWITCHED UP?",
-            "artists": [
-                "WhoJiggi",
-                "Tkandz",
-                "Sheff G",
-                "Chow Lee"
-            ],
-            "album": "YEAR OF THE ?",
-            "played_at": "10/12/2026 - 20:31:38"
         }
     ]
 }

@@ -1,6 +1,14 @@
 {
-    "total_plays": 8340,
+    "total_plays": 8341,
     "tracks": [
+        {
+            "song_name": "The Less I Know The Better",
+            "artists": [
+                "Tame Impala"
+            ],
+            "album": "Currents",
+            "played_at": "14/12/2026 - 19:01:25"
+        },
         {
             "song_name": "Superstar",
             "artists": [
@@ -1651,16 +1659,6 @@
             ],
             "album": "YEAR OF THE ?",
             "played_at": "10/12/2026 - 20:31:38"
-        },
-        {
-            "song_name": "Rainy Days",
-            "artists": [
-                "Kes",
-                "Tkandz",
-                "T'jugga"
-            ],
-            "album": "Rainy Days",
-            "played_at": "10/12/2026 - 20:28:15"
         }
     ]
 }

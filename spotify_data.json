@@ -1,6 +1,57 @@
 {
-    "total_plays": 8371,
+    "total_plays": 8377,
     "tracks": [
+        {
+            "song_name": "Dynamite",
+            "artists": [
+                "Taio Cruz"
+            ],
+            "album": "Rokstarr (Special Edition)",
+            "played_at": "16/12/2026 - 20:31:24"
+        },
+        {
+            "song_name": "Moves Like Jagger - Studio Recording From \"The Voice\" Performance",
+            "artists": [
+                "Maroon 5",
+                "Christina Aguilera"
+            ],
+            "album": "Hands All Over (Revised International Standard version)",
+            "played_at": "16/12/2026 - 20:26:08"
+        },
+        {
+            "song_name": "Sunflower - Spider-Man: Into the Spider-Verse",
+            "artists": [
+                "Post Malone",
+                "Swae Lee"
+            ],
+            "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
+            "played_at": "16/12/2026 - 20:22:46"
+        },
+        {
+            "song_name": "Ho Hey",
+            "artists": [
+                "The Lumineers"
+            ],
+            "album": "The Lumineers",
+            "played_at": "16/12/2026 - 20:20:08"
+        },
+        {
+            "song_name": "Top",
+            "artists": [
+                "Lil Uzi Vert"
+            ],
+            "album": "Luv Is Rage",
+            "played_at": "16/12/2026 - 20:17:18"
+        },
+        {
+            "song_name": "Dark Horse",
+            "artists": [
+                "Katy Perry",
+                "Juicy J"
+            ],
+            "album": "PRISM (Deluxe)",
+            "played_at": "16/12/2026 - 17:47:42"
+        },
         {
             "song_name": "Dark Horse",
             "artists": [
@@ -1608,58 +1659,6 @@
             ],
             "album": "Femme Fatale (Deluxe Version)",
             "played_at": "11/12/2026 - 21:43:18"
-        },
-        {
-            "song_name": "Me, Myself & I",
-            "artists": [
-                "G-Eazy",
-                "Bebe Rexha"
-            ],
-            "album": "When It's Dark Out",
-            "played_at": "11/12/2026 - 21:39:55"
-        },
-        {
-            "song_name": "Law Of Attraction (feat. Snoh Aalegra)",
-            "artists": [
-                "Dave",
-                "Snoh Aalegra"
-            ],
-            "album": "We're All Alone In This Together",
-            "played_at": "11/12/2026 - 21:35:49"
-        },
-        {
-            "song_name": "Fountains (with Tems)",
-            "artists": [
-                "Drake",
-                "Tems"
-            ],
-            "album": "Certified Lover Boy",
-            "played_at": "11/12/2026 - 20:55:48"
-        },
-        {
-            "song_name": "In Fact (feat. Gabzy)",
-            "artists": [
-                "melvitto",
-                "Gabzy"
-            ],
-            "album": "THENIGHTISYOUNG.",
-            "played_at": "11/12/2026 - 20:52:36"
-        },
-        {
-            "song_name": "Grey",
-            "artists": [
-                "Yung Filly"
-            ],
-            "album": "Grey",
-            "played_at": "11/12/2026 - 20:46:42"
-        },
-        {
-            "song_name": "2MS",
-            "artists": [
-                "Nemzzz"
-            ],
-            "album": "2MS",
-            "played_at": "11/12/2026 - 20:43:45"
         }
     ]
 }

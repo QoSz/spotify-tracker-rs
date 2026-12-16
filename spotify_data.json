@@ -1,6 +1,14 @@
 {
-    "total_plays": 8368,
+    "total_plays": 8369,
     "tracks": [
+        {
+            "song_name": "Perfect",
+            "artists": [
+                "Ed Sheeran"
+            ],
+            "album": "÷ (Deluxe)",
+            "played_at": "15/12/2026 - 19:49:08"
+        },
         {
             "song_name": "Shape of You",
             "artists": [
@@ -1651,14 +1659,6 @@
             ],
             "album": "Bando",
             "played_at": "11/12/2026 - 20:37:44"
-        },
-        {
-            "song_name": "on one tonight",
-            "artists": [
-                "Gunna"
-            ],
-            "album": "One of Wun",
-            "played_at": "11/12/2026 - 20:35:26"
         }
     ]
 }

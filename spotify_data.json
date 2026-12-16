@@ -1,6 +1,40 @@
 {
-    "total_plays": 8377,
+    "total_plays": 8381,
     "tracks": [
+        {
+            "song_name": "INFERNO",
+            "artists": [
+                "Peruzzi",
+                "Zlatan",
+                "Shoday"
+            ],
+            "album": "INFERNO",
+            "played_at": "16/12/2026 - 20:47:53"
+        },
+        {
+            "song_name": "Oh No",
+            "artists": [
+                "Rema"
+            ],
+            "album": "Oh No",
+            "played_at": "16/12/2026 - 20:46:10"
+        },
+        {
+            "song_name": "Rush",
+            "artists": [
+                "Ayra Starr"
+            ],
+            "album": "Rush",
+            "played_at": "16/12/2026 - 20:41:16"
+        },
+        {
+            "song_name": "WHINE SLOW",
+            "artists": [
+                "Mckay"
+            ],
+            "album": "WHINE SLOW",
+            "played_at": "16/12/2026 - 20:38:08"
+        },
         {
             "song_name": "Dynamite",
             "artists": [
@@ -1626,39 +1660,6 @@
             ],
             "album": "Bright Lights (Lights Re-pack / Bonus Version)",
             "played_at": "11/12/2026 - 23:04:32"
-        },
-        {
-            "song_name": "Lights - Single Version",
-            "artists": [
-                "Ellie Goulding"
-            ],
-            "album": "Bright Lights (Lights Re-pack / Bonus Version)",
-            "played_at": "11/12/2026 - 23:02:32"
-        },
-        {
-            "song_name": "It Ain't Me (with Selena Gomez)",
-            "artists": [
-                "Kygo",
-                "Selena Gomez"
-            ],
-            "album": "It Ain't Me (with Selena Gomez)",
-            "played_at": "11/12/2026 - 21:50:09"
-        },
-        {
-            "song_name": "Believer",
-            "artists": [
-                "Imagine Dragons"
-            ],
-            "album": "Evolve",
-            "played_at": "11/12/2026 - 21:46:35"
-        },
-        {
-            "song_name": "I Wanna Go",
-            "artists": [
-                "Britney Spears"
-            ],
-            "album": "Femme Fatale (Deluxe Version)",
-            "played_at": "11/12/2026 - 21:43:18"
         }
     ]
 }

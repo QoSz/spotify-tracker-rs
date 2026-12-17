@@ -1,6 +1,55 @@
 {
-    "total_plays": 8397,
+    "total_plays": 8403,
     "tracks": [
+        {
+            "song_name": "Set You Free",
+            "artists": [
+                "Jack Harlow"
+            ],
+            "album": "Set You Free",
+            "played_at": "17/12/2026 - 08:50:16"
+        },
+        {
+            "song_name": "Sing Like Madonna",
+            "artists": [
+                "Sebastian Schub"
+            ],
+            "album": "Sing Like Madonna",
+            "played_at": "17/12/2026 - 08:48:09"
+        },
+        {
+            "song_name": "lovegoneby",
+            "artists": [
+                "Jonah Zed"
+            ],
+            "album": "LOVEGONEBY",
+            "played_at": "17/12/2026 - 08:44:43"
+        },
+        {
+            "song_name": "Central Park",
+            "artists": [
+                "Vwillz",
+                "mike."
+            ],
+            "album": "York",
+            "played_at": "17/12/2026 - 08:41:52"
+        },
+        {
+            "song_name": "But I Do",
+            "artists": [
+                "Balu Brigada"
+            ],
+            "album": "Portal (The Otherside)",
+            "played_at": "17/12/2026 - 08:39:10"
+        },
+        {
+            "song_name": "falling into place",
+            "artists": [
+                "velvyt"
+            ],
+            "album": "falling into place",
+            "played_at": "17/12/2026 - 08:37:09"
+        },
         {
             "song_name": "Free - 10 Year Anniversary",
             "artists": [
@@ -1614,54 +1663,6 @@
             ],
             "album": "Kindy",
             "played_at": "12/12/2026 - 09:13:53"
-        },
-        {
-            "song_name": "fold paper cranes",
-            "artists": [
-                "filmy"
-            ],
-            "album": "fold paper cranes",
-            "played_at": "12/12/2026 - 09:11:17"
-        },
-        {
-            "song_name": "Idris",
-            "artists": [
-                "Oscar Lauran"
-            ],
-            "album": "Idris",
-            "played_at": "12/12/2026 - 09:08:49"
-        },
-        {
-            "song_name": "will rogers",
-            "artists": [
-                "Collinsworthy"
-            ],
-            "album": "will rogers",
-            "played_at": "12/12/2026 - 09:06:44"
-        },
-        {
-            "song_name": "Light Dust",
-            "artists": [
-                "Vague Memoir"
-            ],
-            "album": "Light Dust",
-            "played_at": "12/12/2026 - 09:04:19"
-        },
-        {
-            "song_name": "Paper Lantern Sky",
-            "artists": [
-                "Mist Ant"
-            ],
-            "album": "Paper Lantern Sky",
-            "played_at": "12/12/2026 - 09:02:05"
-        },
-        {
-            "song_name": "The Faraway Land",
-            "artists": [
-                "Violet Blue"
-            ],
-            "album": "The Faraway Land",
-            "played_at": "12/12/2026 - 08:59:48"
         }
     ]
 }

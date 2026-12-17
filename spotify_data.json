@@ -1,6 +1,46 @@
 {
-    "total_plays": 8382,
+    "total_plays": 8387,
     "tracks": [
+        {
+            "song_name": "DAYLIGHT DOOM",
+            "artists": [
+                "MOTO BANDIT"
+            ],
+            "album": "DAYLIGHT DOOM",
+            "played_at": "17/12/2026 - 08:01:39"
+        },
+        {
+            "song_name": "Woods",
+            "artists": [
+                "Mac Miller"
+            ],
+            "album": "Circles",
+            "played_at": "17/12/2026 - 07:58:51"
+        },
+        {
+            "song_name": "Survivor’s Remorse",
+            "artists": [
+                "Roddy Ricch"
+            ],
+            "album": "Survivor’s Remorse",
+            "played_at": "17/12/2026 - 07:54:12"
+        },
+        {
+            "song_name": "IDEA 4",
+            "artists": [
+                "H.LLS"
+            ],
+            "album": "IDEA 4",
+            "played_at": "17/12/2026 - 07:51:43"
+        },
+        {
+            "song_name": "untitled",
+            "artists": [
+                "Blaxian"
+            ],
+            "album": "untitled",
+            "played_at": "17/12/2026 - 07:49:31"
+        },
         {
             "song_name": "INFERNO",
             "artists": [
@@ -1619,48 +1659,6 @@
             ],
             "album": "Stay",
             "played_at": "12/12/2026 - 08:36:36"
-        },
-        {
-            "song_name": "tape memories",
-            "artists": [
-                "Lily of The Valley"
-            ],
-            "album": "tape memories",
-            "played_at": "12/12/2026 - 08:34:08"
-        },
-        {
-            "song_name": "Dreams",
-            "artists": [
-                "Joakim Karud"
-            ],
-            "album": "Dreams",
-            "played_at": "12/12/2026 - 08:30:20"
-        },
-        {
-            "song_name": "Lonely in London",
-            "artists": [
-                "Slumberville"
-            ],
-            "album": "Tranquility",
-            "played_at": "12/12/2026 - 08:27:09"
-        },
-        {
-            "song_name": "Loyal (feat. Lil Wayne & Tyga)",
-            "artists": [
-                "Chris Brown",
-                "Lil Wayne",
-                "Tyga"
-            ],
-            "album": "X (Expanded Edition)",
-            "played_at": "11/12/2026 - 23:12:46"
-        },
-        {
-            "song_name": "Set Fire to the Rain",
-            "artists": [
-                "Adele"
-            ],
-            "album": "21",
-            "played_at": "11/12/2026 - 23:08:28"
         }
     ]
 }

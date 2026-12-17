@@ -1,6 +1,38 @@
 {
-    "total_plays": 8418,
+    "total_plays": 8422,
     "tracks": [
+        {
+            "song_name": "Ripple",
+            "artists": [
+                "Good Neighbours"
+            ],
+            "album": "Blue Sky Mentality (Complete Edition)",
+            "played_at": "17/12/2026 - 19:03:29"
+        },
+        {
+            "song_name": "ONLY U",
+            "artists": [
+                "Newport"
+            ],
+            "album": "ONLY U",
+            "played_at": "17/12/2026 - 19:00:55"
+        },
+        {
+            "song_name": "Move on",
+            "artists": [
+                "Finn Askew"
+            ],
+            "album": "Move on",
+            "played_at": "17/12/2026 - 18:57:20"
+        },
+        {
+            "song_name": "Sex & Drugs",
+            "artists": [
+                "Temper City"
+            ],
+            "album": "Sex & Drugs",
+            "played_at": "17/12/2026 - 18:54:57"
+        },
         {
             "song_name": "Sex & Drugs",
             "artists": [
@@ -1633,38 +1665,6 @@
             ],
             "album": "Idris",
             "played_at": "12/12/2026 - 10:49:17"
-        },
-        {
-            "song_name": "will rogers",
-            "artists": [
-                "Collinsworthy"
-            ],
-            "album": "will rogers",
-            "played_at": "12/12/2026 - 10:47:13"
-        },
-        {
-            "song_name": "Light Dust",
-            "artists": [
-                "Vague Memoir"
-            ],
-            "album": "Light Dust",
-            "played_at": "12/12/2026 - 10:44:48"
-        },
-        {
-            "song_name": "Light Dust",
-            "artists": [
-                "Vague Memoir"
-            ],
-            "album": "Light Dust",
-            "played_at": "12/12/2026 - 09:56:28"
-        },
-        {
-            "song_name": "Paper Lantern Sky",
-            "artists": [
-                "Mist Ant"
-            ],
-            "album": "Paper Lantern Sky",
-            "played_at": "12/12/2026 - 09:45:40"
         }
     ]
 }

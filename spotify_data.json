@@ -1,6 +1,38 @@
 {
-    "total_plays": 8403,
+    "total_plays": 8407,
     "tracks": [
+        {
+            "song_name": "skipping seasons",
+            "artists": [
+                "Arden Jones"
+            ],
+            "album": "skipping seasons",
+            "played_at": "17/12/2026 - 09:33:07"
+        },
+        {
+            "song_name": "So Cold",
+            "artists": [
+                "Balu Brigada"
+            ],
+            "album": "Portal",
+            "played_at": "17/12/2026 - 09:30:11"
+        },
+        {
+            "song_name": "I Don't Think You'd Understand",
+            "artists": [
+                "Rec Hall"
+            ],
+            "album": "You Know Where To Find Me",
+            "played_at": "17/12/2026 - 09:26:57"
+        },
+        {
+            "song_name": "PAY AS YOU GO",
+            "artists": [
+                "Ruby Waters"
+            ],
+            "album": "PAY AS YOU GO",
+            "played_at": "17/12/2026 - 09:24:23"
+        },
         {
             "song_name": "Set You Free",
             "artists": [
@@ -1631,38 +1663,6 @@
             ],
             "album": "crescent",
             "played_at": "12/12/2026 - 09:22:54"
-        },
-        {
-            "song_name": "deauville",
-            "artists": [
-                "polydor.encore"
-            ],
-            "album": "deauville",
-            "played_at": "12/12/2026 - 09:20:51"
-        },
-        {
-            "song_name": "Auburn",
-            "artists": [
-                "Juliàn"
-            ],
-            "album": "Auburn",
-            "played_at": "12/12/2026 - 09:18:33"
-        },
-        {
-            "song_name": "wornout",
-            "artists": [
-                "Mellow Moose"
-            ],
-            "album": "wornout",
-            "played_at": "12/12/2026 - 09:16:11"
-        },
-        {
-            "song_name": "Kindy",
-            "artists": [
-                "Rainbows & Clouds"
-            ],
-            "album": "Kindy",
-            "played_at": "12/12/2026 - 09:13:53"
         }
     ]
 }

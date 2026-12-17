@@ -1,6 +1,22 @@
 {
-    "total_plays": 8422,
+    "total_plays": 8424,
     "tracks": [
+        {
+            "song_name": "We Are Never Ever Getting Back Together",
+            "artists": [
+                "Taylor Swift"
+            ],
+            "album": "Red",
+            "played_at": "17/12/2026 - 19:24:44"
+        },
+        {
+            "song_name": "I Fall Apart",
+            "artists": [
+                "Post Malone"
+            ],
+            "album": "Stoney (Deluxe)",
+            "played_at": "17/12/2026 - 19:21:39"
+        },
         {
             "song_name": "Ripple",
             "artists": [
@@ -1649,22 +1665,6 @@
             ],
             "album": "Kindy",
             "played_at": "12/12/2026 - 10:54:21"
-        },
-        {
-            "song_name": "fold paper cranes",
-            "artists": [
-                "filmy"
-            ],
-            "album": "fold paper cranes",
-            "played_at": "12/12/2026 - 10:51:46"
-        },
-        {
-            "song_name": "Idris",
-            "artists": [
-                "Oscar Lauran"
-            ],
-            "album": "Idris",
-            "played_at": "12/12/2026 - 10:49:17"
         }
     ]
 }

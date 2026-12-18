@@ -1,6 +1,24 @@
 {
-    "total_plays": 8432,
+    "total_plays": 8434,
     "tracks": [
+        {
+            "song_name": "Rain Dance",
+            "artists": [
+                "Bugus",
+                "Russ"
+            ],
+            "album": "The Proof",
+            "played_at": "18/12/2026 - 19:29:57"
+        },
+        {
+            "song_name": "Rain Dance",
+            "artists": [
+                "Bugus",
+                "Russ"
+            ],
+            "album": "The Proof",
+            "played_at": "18/12/2026 - 12:27:21"
+        },
         {
             "song_name": "come on home",
             "artists": [
@@ -1649,22 +1667,6 @@
             ],
             "album": "nothing asked",
             "played_at": "12/12/2026 - 11:16:32"
-        },
-        {
-            "song_name": "Apricot Hill",
-            "artists": [
-                "EmptyAtomic"
-            ],
-            "album": "Apricot Hill",
-            "played_at": "12/12/2026 - 11:13:49"
-        },
-        {
-            "song_name": "Satellites",
-            "artists": [
-                "Billy Scarwet"
-            ],
-            "album": "Satellites",
-            "played_at": "12/12/2026 - 11:11:26"
         }
     ]
 }

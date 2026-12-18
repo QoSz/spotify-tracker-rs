@@ -1,6 +1,94 @@
 {
-    "total_plays": 8449,
+    "total_plays": 8460,
     "tracks": [
+        {
+            "song_name": "Dive In",
+            "artists": [
+                "Finn Askew"
+            ],
+            "album": "Dive In",
+            "played_at": "18/12/2026 - 21:02:53"
+        },
+        {
+            "song_name": "who’s your boyfriend",
+            "artists": [
+                "Royel Otis"
+            ],
+            "album": "hickey",
+            "played_at": "18/12/2026 - 21:00:40"
+        },
+        {
+            "song_name": "Pool Water Confessions",
+            "artists": [
+                "SUM SUN"
+            ],
+            "album": "Rendezvous",
+            "played_at": "18/12/2026 - 20:57:54"
+        },
+        {
+            "song_name": "Streetlights",
+            "artists": [
+                "49th & Main"
+            ],
+            "album": "Streetlights",
+            "played_at": "18/12/2026 - 20:54:35"
+        },
+        {
+            "song_name": "Rouge",
+            "artists": [
+                "Bennett Coast"
+            ],
+            "album": "Where Are You Going?",
+            "played_at": "18/12/2026 - 20:51:23"
+        },
+        {
+            "song_name": "frozen light",
+            "artists": [
+                "Dontcry"
+            ],
+            "album": "frozen light",
+            "played_at": "18/12/2026 - 20:48:39"
+        },
+        {
+            "song_name": "TOO LATE FOR YOU",
+            "artists": [
+                "alan vuong"
+            ],
+            "album": "HEAVEN SENT ME",
+            "played_at": "18/12/2026 - 20:44:56"
+        },
+        {
+            "song_name": "Higher",
+            "artists": [
+                "Croixx"
+            ],
+            "album": "Higher",
+            "played_at": "18/12/2026 - 20:41:41"
+        },
+        {
+            "song_name": "i don't wanna party",
+            "artists": [
+                "mike."
+            ],
+            "album": "i don't wanna party",
+            "played_at": "18/12/2026 - 20:39:44"
+        },
+        {
+            "song_name": "WHAT I DO",
+            "artists": [
+                "F3miii"
+            ],
+            "album": "WHAT I DO",
+            "played_at": "18/12/2026 - 20:36:52"
+        },
+        {
+            "song_name": "Lace",
+            "artists": [
+                "RIZ LA VIE"
+            ],
+            "album": "Lace",
+            "played_at": "18/12/2026 - 20:34:19"
+        },
         {
             "song_name": "Fickle",
             "artists": [
@@ -1574,99 +1662,6 @@
             ],
             "album": "I Am Not A Human Being",
             "played_at": "12/12/2026 - 17:57:32"
-        },
-        {
-            "song_name": "Let Her Go",
-            "artists": [
-                "Passenger"
-            ],
-            "album": "All the Little Lights (Deluxe Version)",
-            "played_at": "12/12/2026 - 17:42:19"
-        },
-        {
-            "song_name": "Radioactive",
-            "artists": [
-                "Imagine Dragons"
-            ],
-            "album": "Night Visions",
-            "played_at": "12/12/2026 - 17:28:10"
-        },
-        {
-            "song_name": "Scream & Shout",
-            "artists": [
-                "will.i.am",
-                "Britney Spears"
-            ],
-            "album": "#willpower",
-            "played_at": "12/12/2026 - 17:25:10"
-        },
-        {
-            "song_name": "Havana (feat. Young Thug)",
-            "artists": [
-                "Camila Cabello",
-                "Young Thug"
-            ],
-            "album": "Camila",
-            "played_at": "12/12/2026 - 16:19:54"
-        },
-        {
-            "song_name": "Issues",
-            "artists": [
-                "Julia Michaels"
-            ],
-            "album": "Nervous System",
-            "played_at": "12/12/2026 - 16:16:23"
-        },
-        {
-            "song_name": "Shake It Off",
-            "artists": [
-                "Taylor Swift"
-            ],
-            "album": "1989 (Deluxe)",
-            "played_at": "12/12/2026 - 16:13:34"
-        },
-        {
-            "song_name": "Meant to Be (feat. Florida Georgia Line)",
-            "artists": [
-                "Bebe Rexha",
-                "Florida Georgia Line"
-            ],
-            "album": "Expectations",
-            "played_at": "12/12/2026 - 16:10:02"
-        },
-        {
-            "song_name": "Meant to Be (feat. Florida Georgia Line)",
-            "artists": [
-                "Bebe Rexha",
-                "Florida Georgia Line"
-            ],
-            "album": "Expectations",
-            "played_at": "12/12/2026 - 15:35:17"
-        },
-        {
-            "song_name": "Just Give Me a Reason (feat. Nate Ruess)",
-            "artists": [
-                "P!nk",
-                "Nate Ruess"
-            ],
-            "album": "The Truth About Love",
-            "played_at": "12/12/2026 - 15:01:41"
-        },
-        {
-            "song_name": "God's Plan",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Scorpion",
-            "played_at": "12/12/2026 - 14:57:45"
-        },
-        {
-            "song_name": "Summer",
-            "artists": [
-                "Calvin Harris"
-            ],
-            "album": "Motion",
-            "played_at": "12/12/2026 - 14:54:33"
         }
     ]
 }

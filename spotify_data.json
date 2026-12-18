@@ -1,6 +1,47 @@
 {
-    "total_plays": 8434,
+    "total_plays": 8439,
     "tracks": [
+        {
+            "song_name": "Backseat",
+            "artists": [
+                "Balu Brigada"
+            ],
+            "album": "Portal",
+            "played_at": "18/12/2026 - 20:01:07"
+        },
+        {
+            "song_name": "Hours In Silence",
+            "artists": [
+                "Drake",
+                "21 Savage"
+            ],
+            "album": "Her Loss",
+            "played_at": "18/12/2026 - 19:49:45"
+        },
+        {
+            "song_name": "Tinted",
+            "artists": [
+                "N.D.A.Y.I."
+            ],
+            "album": "Tinted",
+            "played_at": "18/12/2026 - 19:43:13"
+        },
+        {
+            "song_name": "Back To You",
+            "artists": [
+                "h41dn"
+            ],
+            "album": "Back To You",
+            "played_at": "18/12/2026 - 19:36:11"
+        },
+        {
+            "song_name": "Cry If I Want",
+            "artists": [
+                "Lexx Nova"
+            ],
+            "album": "Cry If I Want",
+            "played_at": "18/12/2026 - 19:32:52"
+        },
         {
             "song_name": "Rain Dance",
             "artists": [
@@ -1626,47 +1667,6 @@
             ],
             "album": "sweet dreams",
             "played_at": "12/12/2026 - 11:30:58"
-        },
-        {
-            "song_name": "soft voices",
-            "artists": [
-                "sweatsuit"
-            ],
-            "album": "soft voices",
-            "played_at": "12/12/2026 - 11:28:36"
-        },
-        {
-            "song_name": "Marigold",
-            "artists": [
-                "CradleBloom"
-            ],
-            "album": "Marigold",
-            "played_at": "12/12/2026 - 11:26:11"
-        },
-        {
-            "song_name": "passing hours",
-            "artists": [
-                "Gabb.",
-                "Maple Sleep"
-            ],
-            "album": "passing hours",
-            "played_at": "12/12/2026 - 11:21:08"
-        },
-        {
-            "song_name": "apple blossom",
-            "artists": [
-                "Soft Illy"
-            ],
-            "album": "apple blossom",
-            "played_at": "12/12/2026 - 11:19:10"
-        },
-        {
-            "song_name": "nothing asked",
-            "artists": [
-                "fourth cloud"
-            ],
-            "album": "nothing asked",
-            "played_at": "12/12/2026 - 11:16:32"
         }
     ]
 }

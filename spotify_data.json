@@ -1,6 +1,86 @@
 {
-    "total_plays": 8439,
+    "total_plays": 8449,
     "tracks": [
+        {
+            "song_name": "Fickle",
+            "artists": [
+                "Newport"
+            ],
+            "album": "Fickle",
+            "played_at": "18/12/2026 - 20:31:09"
+        },
+        {
+            "song_name": "Reverse Psychology",
+            "artists": [
+                "Temper City"
+            ],
+            "album": "Reverse Psychology",
+            "played_at": "18/12/2026 - 20:28:00"
+        },
+        {
+            "song_name": "Music All Over Her Body",
+            "artists": [
+                "Finn Askew"
+            ],
+            "album": "Music All Over Her Body",
+            "played_at": "18/12/2026 - 20:25:08"
+        },
+        {
+            "song_name": "Whisper My Name",
+            "artists": [
+                "Drake"
+            ],
+            "album": "ICEMAN",
+            "played_at": "18/12/2026 - 20:22:42"
+        },
+        {
+            "song_name": "Sideways",
+            "artists": [
+                "Balu Brigada"
+            ],
+            "album": "Portal",
+            "played_at": "18/12/2026 - 20:19:07"
+        },
+        {
+            "song_name": "April 7",
+            "artists": [
+                "Russ"
+            ],
+            "album": "W!LD",
+            "played_at": "18/12/2026 - 20:16:06"
+        },
+        {
+            "song_name": "lost in you",
+            "artists": [
+                "Phil Odd"
+            ],
+            "album": "lost in you",
+            "played_at": "18/12/2026 - 20:13:13"
+        },
+        {
+            "song_name": "One Sided",
+            "artists": [
+                "Myles Lloyd"
+            ],
+            "album": "One Sided",
+            "played_at": "18/12/2026 - 20:10:25"
+        },
+        {
+            "song_name": "Call",
+            "artists": [
+                "Moon Soul"
+            ],
+            "album": "Call",
+            "played_at": "18/12/2026 - 20:07:29"
+        },
+        {
+            "song_name": "Seeds",
+            "artists": [
+                "Bennett Coast"
+            ],
+            "album": "Seeds",
+            "played_at": "18/12/2026 - 20:04:40"
+        },
         {
             "song_name": "Backseat",
             "artists": [
@@ -1587,86 +1667,6 @@
             ],
             "album": "Motion",
             "played_at": "12/12/2026 - 14:54:33"
-        },
-        {
-            "song_name": "Story of My Life",
-            "artists": [
-                "One Direction"
-            ],
-            "album": "Midnight Memories (Deluxe)",
-            "played_at": "12/12/2026 - 14:50:58"
-        },
-        {
-            "song_name": "More Context",
-            "artists": [
-                "2:17am"
-            ],
-            "album": "More Context",
-            "played_at": "12/12/2026 - 12:01:43"
-        },
-        {
-            "song_name": "awake to see the city sleep",
-            "artists": [
-                "Hevi"
-            ],
-            "album": "awake to see the city sleep",
-            "played_at": "12/12/2026 - 11:50:22"
-        },
-        {
-            "song_name": "no wonder",
-            "artists": [
-                "Löw"
-            ],
-            "album": "no wonder",
-            "played_at": "12/12/2026 - 11:48:15"
-        },
-        {
-            "song_name": "still frames",
-            "artists": [
-                "Lenny Loops"
-            ],
-            "album": "still frames",
-            "played_at": "12/12/2026 - 11:46:10"
-        },
-        {
-            "song_name": "Tender Tuesday",
-            "artists": [
-                "Vanta Vio"
-            ],
-            "album": "Tender Tuesday",
-            "played_at": "12/12/2026 - 11:44:06"
-        },
-        {
-            "song_name": "Eclipse",
-            "artists": [
-                "Hoogway"
-            ],
-            "album": "Eclipse",
-            "played_at": "12/12/2026 - 11:37:47"
-        },
-        {
-            "song_name": "Long Flights",
-            "artists": [
-                "so.tired"
-            ],
-            "album": "Long Flights",
-            "played_at": "12/12/2026 - 11:35:43"
-        },
-        {
-            "song_name": "Small Planets",
-            "artists": [
-                "Mujo"
-            ],
-            "album": "Small Planets",
-            "played_at": "12/12/2026 - 11:33:02"
-        },
-        {
-            "song_name": "sweet dreams",
-            "artists": [
-                "Kichiro"
-            ],
-            "album": "sweet dreams",
-            "played_at": "12/12/2026 - 11:30:58"
         }
     ]
 }

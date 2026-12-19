@@ -1,6 +1,24 @@
 {
-    "total_plays": 8496,
+    "total_plays": 8498,
     "tracks": [
+        {
+            "song_name": "Happier",
+            "artists": [
+                "Marshmello",
+                "Bastille"
+            ],
+            "album": "Happier ((Slowed + Reverb))",
+            "played_at": "19/12/2026 - 11:03:33"
+        },
+        {
+            "song_name": "Cruise - Remix",
+            "artists": [
+                "Florida Georgia Line",
+                "Nelly"
+            ],
+            "album": "Here's To The Good Times...This Is How We Roll",
+            "played_at": "19/12/2026 - 07:37:19"
+        },
         {
             "song_name": "Sail",
             "artists": [
@@ -1646,22 +1664,6 @@
             ],
             "album": "Big Sun",
             "played_at": "14/12/2026 - 09:30:07"
-        },
-        {
-            "song_name": "french kids",
-            "artists": [
-                "almost monday"
-            ],
-            "album": "THANK GOD IT'S ALMOST MONDAY",
-            "played_at": "14/12/2026 - 09:27:15"
-        },
-        {
-            "song_name": "If I Ever Talk To God",
-            "artists": [
-                "Landon Barker"
-            ],
-            "album": "If I Ever Talk To God",
-            "played_at": "14/12/2026 - 09:23:48"
         }
     ]
 }

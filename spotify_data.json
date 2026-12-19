@@ -1,5 +1,5 @@
 {
-    "total_plays": 8495,
+    "total_plays": 8496,
     "tracks": [
         {
             "song_name": "Sail",
@@ -91,6 +91,16 @@
             ],
             "album": "PRODIGY",
             "played_at": "19/12/2026 - 05:41:22"
+        },
+        {
+            "song_name": "GDFR (feat. Sage the Gemini & Lookas)",
+            "artists": [
+                "Flo Rida",
+                "Sage The Gemini",
+                "Lookas"
+            ],
+            "album": "My House",
+            "played_at": "19/12/2026 - 02:53:02"
         },
         {
             "song_name": "You Make Me Feel... (feat. Sabi)",
@@ -1652,14 +1662,6 @@
             ],
             "album": "If I Ever Talk To God",
             "played_at": "14/12/2026 - 09:23:48"
-        },
-        {
-            "song_name": "Meteor",
-            "artists": [
-                "MORE&MORE"
-            ],
-            "album": "Meteor",
-            "played_at": "14/12/2026 - 09:21:15"
         }
     ]
 }

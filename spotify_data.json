@@ -1,6 +1,44 @@
 {
-    "total_plays": 8503,
+    "total_plays": 8507,
     "tracks": [
+        {
+            "song_name": "That's What I Like",
+            "artists": [
+                "Bruno Mars"
+            ],
+            "album": "24K Magic",
+            "played_at": "19/12/2026 - 12:34:12"
+        },
+        {
+            "song_name": "Lucid Dreams",
+            "artists": [
+                "Juice WRLD"
+            ],
+            "album": "Goodbye & Good Riddance",
+            "played_at": "19/12/2026 - 12:29:14"
+        },
+        {
+            "song_name": "Thrift Shop (feat. Wanz)",
+            "artists": [
+                "Macklemore & Ryan Lewis",
+                "Macklemore",
+                "Ryan Lewis",
+                "Wanz"
+            ],
+            "album": "The Heist",
+            "played_at": "19/12/2026 - 12:25:21"
+        },
+        {
+            "song_name": "Thrift Shop (feat. Wanz)",
+            "artists": [
+                "Macklemore & Ryan Lewis",
+                "Macklemore",
+                "Ryan Lewis",
+                "Wanz"
+            ],
+            "album": "The Heist",
+            "played_at": "19/12/2026 - 12:18:23"
+        },
         {
             "song_name": "Blurred Lines",
             "artists": [
@@ -1633,38 +1671,6 @@
             ],
             "album": "NOT DONE YET",
             "played_at": "14/12/2026 - 10:56:35"
-        },
-        {
-            "song_name": "NOT DONE YET",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "NOT DONE YET",
-            "played_at": "14/12/2026 - 10:54:09"
-        },
-        {
-            "song_name": "222",
-            "artists": [
-                "Dolphin Love"
-            ],
-            "album": "222",
-            "played_at": "14/12/2026 - 10:05:03"
-        },
-        {
-            "song_name": "Green Porsche",
-            "artists": [
-                "MORE&MORE"
-            ],
-            "album": "Green Porsche",
-            "played_at": "14/12/2026 - 09:46:55"
-        },
-        {
-            "song_name": "Find A Way",
-            "artists": [
-                "Will Swinton"
-            ],
-            "album": "Find A Way",
-            "played_at": "14/12/2026 - 09:44:21"
         }
     ]
 }

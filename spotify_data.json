@@ -1,6 +1,48 @@
 {
-    "total_plays": 8498,
+    "total_plays": 8503,
     "tracks": [
+        {
+            "song_name": "Blurred Lines",
+            "artists": [
+                "Robin Thicke",
+                "T.I.",
+                "Pharrell Williams"
+            ],
+            "album": "Blurred Lines (Deluxe)",
+            "played_at": "19/12/2026 - 12:05:56"
+        },
+        {
+            "song_name": "Hey, Soul Sister",
+            "artists": [
+                "Train"
+            ],
+            "album": "Save Me, San Francisco (Golden Gate Edition)",
+            "played_at": "19/12/2026 - 12:01:18"
+        },
+        {
+            "song_name": "SICKO MODE",
+            "artists": [
+                "Travis Scott"
+            ],
+            "album": "ASTROWORLD",
+            "played_at": "19/12/2026 - 11:57:49"
+        },
+        {
+            "song_name": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")",
+            "artists": [
+                "Justin Timberlake"
+            ],
+            "album": "TROLLS (Original Motion Picture Soundtrack)",
+            "played_at": "19/12/2026 - 11:48:10"
+        },
+        {
+            "song_name": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")",
+            "artists": [
+                "Justin Timberlake"
+            ],
+            "album": "TROLLS (Original Motion Picture Soundtrack)",
+            "played_at": "19/12/2026 - 11:15:53"
+        },
         {
             "song_name": "Happier",
             "artists": [
@@ -1623,47 +1665,6 @@
             ],
             "album": "Find A Way",
             "played_at": "14/12/2026 - 09:44:21"
-        },
-        {
-            "song_name": "TOO LATE FOR YOU",
-            "artists": [
-                "alan vuong"
-            ],
-            "album": "HEAVEN SENT ME",
-            "played_at": "14/12/2026 - 09:41:29"
-        },
-        {
-            "song_name": "everything was fickle (feat. Arden Jones)",
-            "artists": [
-                "Newport",
-                "Arden Jones"
-            ],
-            "album": "everything was fickle (feat. Arden Jones)",
-            "played_at": "14/12/2026 - 09:38:14"
-        },
-        {
-            "song_name": "But I Do",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal (The Otherside)",
-            "played_at": "14/12/2026 - 09:35:05"
-        },
-        {
-            "song_name": "TBD",
-            "artists": [
-                "Brent de la Cruz"
-            ],
-            "album": "RENDEZVOUS, 1998.",
-            "played_at": "14/12/2026 - 09:33:04"
-        },
-        {
-            "song_name": "Radiate",
-            "artists": [
-                "HAPPY LANDING"
-            ],
-            "album": "Big Sun",
-            "played_at": "14/12/2026 - 09:30:07"
         }
     ]
 }

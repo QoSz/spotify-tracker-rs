@@ -1,6 +1,300 @@
 {
-    "total_plays": 8460,
+    "total_plays": 8495,
     "tracks": [
+        {
+            "song_name": "Sail",
+            "artists": [
+                "AWOLNATION"
+            ],
+            "album": "Megalithic Symphony",
+            "played_at": "19/12/2026 - 07:21:04"
+        },
+        {
+            "song_name": "Forget You",
+            "artists": [
+                "CeeLo Green"
+            ],
+            "album": "The Lady Killer",
+            "played_at": "19/12/2026 - 07:14:54"
+        },
+        {
+            "song_name": "Closer",
+            "artists": [
+                "The Chainsmokers",
+                "Halsey"
+            ],
+            "album": "Closer",
+            "played_at": "19/12/2026 - 07:11:18"
+        },
+        {
+            "song_name": "Without Me",
+            "artists": [
+                "Halsey"
+            ],
+            "album": "Manic",
+            "played_at": "19/12/2026 - 07:06:30"
+        },
+        {
+            "song_name": "Wake Me Up",
+            "artists": [
+                "Avicii"
+            ],
+            "album": "True",
+            "played_at": "19/12/2026 - 06:21:38"
+        },
+        {
+            "song_name": "Dynamite",
+            "artists": [
+                "Taio Cruz"
+            ],
+            "album": "Rokstarr (Special Edition)",
+            "played_at": "19/12/2026 - 06:05:33"
+        },
+        {
+            "song_name": "Just the Way You Are",
+            "artists": [
+                "Bruno Mars"
+            ],
+            "album": "Doo-Wops & Hooligans (Deluxe)",
+            "played_at": "19/12/2026 - 05:56:33"
+        },
+        {
+            "song_name": "Sunflower - Spider-Man: Into the Spider-Verse",
+            "artists": [
+                "Post Malone",
+                "Swae Lee"
+            ],
+            "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)",
+            "played_at": "19/12/2026 - 05:50:17"
+        },
+        {
+            "song_name": "Ho Hey",
+            "artists": [
+                "The Lumineers"
+            ],
+            "album": "The Lumineers",
+            "played_at": "19/12/2026 - 05:47:46"
+        },
+        {
+            "song_name": "Girls Like You (feat. Cardi B) - Cardi B Version",
+            "artists": [
+                "Maroon 5",
+                "Cardi B"
+            ],
+            "album": "Red Pill Blues (Deluxe)",
+            "played_at": "19/12/2026 - 05:45:10"
+        },
+        {
+            "song_name": "CLA",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "19/12/2026 - 05:41:22"
+        },
+        {
+            "song_name": "You Make Me Feel... (feat. Sabi)",
+            "artists": [
+                "Cobra Starship",
+                "Sabi"
+            ],
+            "album": "Night Shades",
+            "played_at": "19/12/2026 - 02:41:20"
+        },
+        {
+            "song_name": "God is a woman",
+            "artists": [
+                "Ariana Grande"
+            ],
+            "album": "Sweetener",
+            "played_at": "19/12/2026 - 02:37:51"
+        },
+        {
+            "song_name": "Attention",
+            "artists": [
+                "Charlie Puth"
+            ],
+            "album": "Voicenotes",
+            "played_at": "19/12/2026 - 02:34:41"
+        },
+        {
+            "song_name": "Don't Tell 'Em",
+            "artists": [
+                "Jeremih",
+                "YG"
+            ],
+            "album": "Late Nights: The Album",
+            "played_at": "19/12/2026 - 02:31:19"
+        },
+        {
+            "song_name": "Pumped Up Kicks",
+            "artists": [
+                "Foster The People"
+            ],
+            "album": "Torches",
+            "played_at": "19/12/2026 - 02:26:59"
+        },
+        {
+            "song_name": "All The Right Moves - 2026 Remastered",
+            "artists": [
+                "OneRepublic"
+            ],
+            "album": "Waking Up (2026 Remastered)",
+            "played_at": "19/12/2026 - 02:23:07"
+        },
+        {
+            "song_name": "Safe and Sound",
+            "artists": [
+                "Capital Cities"
+            ],
+            "album": "In A Tidal Wave of Mystery",
+            "played_at": "19/12/2026 - 02:19:16"
+        },
+        {
+            "song_name": "Love Me",
+            "artists": [
+                "Lil Wayne",
+                "Drake",
+                "Future"
+            ],
+            "album": "I Am Not A Human Being II (Deluxe)",
+            "played_at": "19/12/2026 - 02:15:08"
+        },
+        {
+            "song_name": "Exchange",
+            "artists": [
+                "Bryson Tiller"
+            ],
+            "album": "T R A P S O U L",
+            "played_at": "19/12/2026 - 02:11:00"
+        },
+        {
+            "song_name": "Good For You",
+            "artists": [
+                "Selena Gomez",
+                "A$AP Rocky"
+            ],
+            "album": "Revival (Deluxe)",
+            "played_at": "19/12/2026 - 02:07:52"
+        },
+        {
+            "song_name": "Wanted",
+            "artists": [
+                "Hunter Hayes"
+            ],
+            "album": "Hunter Hayes (Encore)",
+            "played_at": "19/12/2026 - 02:04:18"
+        },
+        {
+            "song_name": "Don't Let Me Down",
+            "artists": [
+                "The Chainsmokers",
+                "Daya"
+            ],
+            "album": "Don't Let Me Down",
+            "played_at": "19/12/2026 - 02:00:36"
+        },
+        {
+            "song_name": "One Dance",
+            "artists": [
+                "Drake",
+                "Wizkid",
+                "Kyla"
+            ],
+            "album": "Views",
+            "played_at": "19/12/2026 - 01:57:15"
+        },
+        {
+            "song_name": "I Gotta Feeling",
+            "artists": [
+                "Black Eyed Peas"
+            ],
+            "album": "THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version]",
+            "played_at": "19/12/2026 - 01:53:50"
+        },
+        {
+            "song_name": "SICKO MODE",
+            "artists": [
+                "Travis Scott"
+            ],
+            "album": "ASTROWORLD",
+            "played_at": "19/12/2026 - 01:49:08"
+        },
+        {
+            "song_name": "rodman",
+            "artists": [
+                "mike."
+            ],
+            "album": "the highs.",
+            "played_at": "19/12/2026 - 01:43:04"
+        },
+        {
+            "song_name": "rodman",
+            "artists": [
+                "mike."
+            ],
+            "album": "the highs.",
+            "played_at": "18/12/2026 - 23:39:25"
+        },
+        {
+            "song_name": "better me",
+            "artists": [
+                "Chesle",
+                "Zac Greer"
+            ],
+            "album": "better me",
+            "played_at": "18/12/2026 - 22:51:14"
+        },
+        {
+            "song_name": "When Will I See You Again (Amtrac Remix)",
+            "artists": [
+                "Def Manic",
+                "Shakka"
+            ],
+            "album": "Many Places",
+            "played_at": "18/12/2026 - 22:45:15"
+        },
+        {
+            "song_name": "Cause of You",
+            "artists": [
+                "Oliver Malcolm"
+            ],
+            "album": "When Lightning Strikes, Wear It",
+            "played_at": "18/12/2026 - 22:39:55"
+        },
+        {
+            "song_name": "coastline",
+            "artists": [
+                "Jonah Zed"
+            ],
+            "album": "coastline",
+            "played_at": "18/12/2026 - 22:35:20"
+        },
+        {
+            "song_name": "coastline",
+            "artists": [
+                "Jonah Zed"
+            ],
+            "album": "coastline",
+            "played_at": "18/12/2026 - 21:36:09"
+        },
+        {
+            "song_name": "Back 2 Me",
+            "artists": [
+                "Jack Pavlina"
+            ],
+            "album": "ANXTY",
+            "played_at": "18/12/2026 - 21:09:20"
+        },
+        {
+            "song_name": "everything was fickle (feat. Arden Jones)",
+            "artists": [
+                "Newport",
+                "Arden Jones"
+            ],
+            "album": "everything was fickle (feat. Arden Jones)",
+            "played_at": "18/12/2026 - 21:06:02"
+        },
         {
             "song_name": "Dive In",
             "artists": [
@@ -1366,302 +1660,6 @@
             ],
             "album": "Meteor",
             "played_at": "14/12/2026 - 09:21:15"
-        },
-        {
-            "song_name": "the garden",
-            "artists": [
-                "Clubhouse"
-            ],
-            "album": "what a view!",
-            "played_at": "14/12/2026 - 09:17:53"
-        },
-        {
-            "song_name": "2013",
-            "artists": [
-                "Billy Sharp"
-            ],
-            "album": "Rose Tint",
-            "played_at": "14/12/2026 - 09:14:57"
-        },
-        {
-            "song_name": "empty seats",
-            "artists": [
-                "Solo Kei"
-            ],
-            "album": "Wake Up Freezing",
-            "played_at": "14/12/2026 - 09:10:50"
-        },
-        {
-            "song_name": "OK City Sun",
-            "artists": [
-                "Walking On Rivers"
-            ],
-            "album": "Bright Screen, Red Eyes, Science Fiction",
-            "played_at": "14/12/2026 - 09:07:08"
-        },
-        {
-            "song_name": "OK City Sun",
-            "artists": [
-                "Walking On Rivers"
-            ],
-            "album": "Bright Screen, Red Eyes, Science Fiction",
-            "played_at": "14/12/2026 - 09:06:32"
-        },
-        {
-            "song_name": "Holiday Rd",
-            "artists": [
-                "In Color"
-            ],
-            "album": "Holiday Rd",
-            "played_at": "14/12/2026 - 08:51:50"
-        },
-        {
-            "song_name": "ME AGAIN!",
-            "artists": [
-                "Never Ending Fall"
-            ],
-            "album": "MOMENTUM!",
-            "played_at": "14/12/2026 - 08:48:10"
-        },
-        {
-            "song_name": "Fickle",
-            "artists": [
-                "Newport"
-            ],
-            "album": "Fickle",
-            "played_at": "14/12/2026 - 08:44:27"
-        },
-        {
-            "song_name": "CLA",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "14/12/2026 - 07:38:12"
-        },
-        {
-            "song_name": "Little Moment",
-            "artists": [
-                "Omar LinX"
-            ],
-            "album": "City Of Ommz",
-            "played_at": "13/12/2026 - 13:44:18"
-        },
-        {
-            "song_name": "She Don't Dance",
-            "artists": [
-                "Everyone You Know"
-            ],
-            "album": "She Don't Dance",
-            "played_at": "13/12/2026 - 13:16:20"
-        },
-        {
-            "song_name": "Erase",
-            "artists": [
-                "Cautious Clay"
-            ],
-            "album": "Erase",
-            "played_at": "13/12/2026 - 13:12:40"
-        },
-        {
-            "song_name": "Final Song",
-            "artists": [
-                "MØ"
-            ],
-            "album": "Final Song",
-            "played_at": "13/12/2026 - 13:06:48"
-        },
-        {
-            "song_name": "Mind Your Manners (feat. Icona Pop)",
-            "artists": [
-                "Chiddy Bang",
-                "Icona Pop"
-            ],
-            "album": "Breakfast",
-            "played_at": "13/12/2026 - 13:02:59"
-        },
-        {
-            "song_name": "Suit & Tie (feat. JAY-Z)",
-            "artists": [
-                "Justin Timberlake",
-                "JAŸ-Z"
-            ],
-            "album": "The 20/20 Experience (Deluxe Version)",
-            "played_at": "13/12/2026 - 12:59:50"
-        },
-        {
-            "song_name": "Suit & Tie (feat. JAY-Z)",
-            "artists": [
-                "Justin Timberlake",
-                "JAŸ-Z"
-            ],
-            "album": "The 20/20 Experience (Deluxe Version)",
-            "played_at": "13/12/2026 - 12:56:37"
-        },
-        {
-            "song_name": "Stolen Dance",
-            "artists": [
-                "Milky Chance"
-            ],
-            "album": "Sadnecessary",
-            "played_at": "13/12/2026 - 11:14:06"
-        },
-        {
-            "song_name": "Am I Wrong",
-            "artists": [
-                "Nico & Vinz"
-            ],
-            "album": "Black Star Elephant",
-            "played_at": "13/12/2026 - 11:08:59"
-        },
-        {
-            "song_name": "She's On My Mind - Guitar Acoustic",
-            "artists": [
-                "JP Cooper"
-            ],
-            "album": "She's On My Mind (Acoustics)",
-            "played_at": "13/12/2026 - 11:05:01"
-        },
-        {
-            "song_name": "Beautiful People (feat. Khalid)",
-            "artists": [
-                "Ed Sheeran",
-                "Khalid"
-            ],
-            "album": "No.6 Collaborations Project",
-            "played_at": "13/12/2026 - 11:02:21"
-        },
-        {
-            "song_name": "I Took A Pill In Ibiza - Seeb Remix",
-            "artists": [
-                "Mike Posner",
-                "Seeb"
-            ],
-            "album": "At Night, Alone.",
-            "played_at": "13/12/2026 - 10:59:10"
-        },
-        {
-            "song_name": "Some Nights",
-            "artists": [
-                "fun."
-            ],
-            "album": "Some Nights",
-            "played_at": "13/12/2026 - 10:55:59"
-        },
-        {
-            "song_name": "Take Care",
-            "artists": [
-                "Drake",
-                "Rihanna"
-            ],
-            "album": "Take Care (Deluxe)",
-            "played_at": "13/12/2026 - 10:51:29"
-        },
-        {
-            "song_name": "See You Again (feat. Charlie Puth)",
-            "artists": [
-                "Wiz Khalifa",
-                "Charlie Puth"
-            ],
-            "album": "See You Again (feat. Charlie Puth)",
-            "played_at": "13/12/2026 - 10:46:59"
-        },
-        {
-            "song_name": "See You Again (feat. Charlie Puth)",
-            "artists": [
-                "Wiz Khalifa",
-                "Charlie Puth"
-            ],
-            "album": "See You Again (feat. Charlie Puth)",
-            "played_at": "13/12/2026 - 00:04:18"
-        },
-        {
-            "song_name": "Live in the Moment",
-            "artists": [
-                "Portugal. The Man"
-            ],
-            "album": "Woodstock",
-            "played_at": "12/12/2026 - 23:48:15"
-        },
-        {
-            "song_name": "Drown",
-            "artists": [
-                "Kovic"
-            ],
-            "album": "Running Underwater",
-            "played_at": "12/12/2026 - 23:44:15"
-        },
-        {
-            "song_name": "Clique",
-            "artists": [
-                "Kanye West",
-                "JAŸ-Z",
-                "Big Sean"
-            ],
-            "album": "Kanye West Presents Good Music Cruel Summer",
-            "played_at": "12/12/2026 - 23:41:14"
-        },
-        {
-            "song_name": "Raging (feat. Kodaline)",
-            "artists": [
-                "Kygo",
-                "Kodaline"
-            ],
-            "album": "Cloud Nine",
-            "played_at": "12/12/2026 - 23:36:28"
-        },
-        {
-            "song_name": "Raging (feat. Kodaline)",
-            "artists": [
-                "Kygo",
-                "Kodaline"
-            ],
-            "album": "Cloud Nine",
-            "played_at": "12/12/2026 - 22:08:16"
-        },
-        {
-            "song_name": "Congratulations",
-            "artists": [
-                "Post Malone",
-                "Quavo"
-            ],
-            "album": "Stoney (Deluxe)",
-            "played_at": "12/12/2026 - 20:33:29"
-        },
-        {
-            "song_name": "SOS (feat. Aloe Blacc)",
-            "artists": [
-                "Avicii",
-                "Aloe Blacc"
-            ],
-            "album": "TIM",
-            "played_at": "12/12/2026 - 20:29:56"
-        },
-        {
-            "song_name": "no tears left to cry",
-            "artists": [
-                "Ariana Grande"
-            ],
-            "album": "Sweetener",
-            "played_at": "12/12/2026 - 20:27:25"
-        },
-        {
-            "song_name": "Right Above It",
-            "artists": [
-                "Lil Wayne",
-                "Drake"
-            ],
-            "album": "I Am Not A Human Being",
-            "played_at": "12/12/2026 - 20:22:53"
-        },
-        {
-            "song_name": "Right Above It",
-            "artists": [
-                "Lil Wayne",
-                "Drake"
-            ],
-            "album": "I Am Not A Human Being",
-            "played_at": "12/12/2026 - 17:57:32"
         }
     ]
 }

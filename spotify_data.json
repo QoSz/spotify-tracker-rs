@@ -1,6 +1,14 @@
 {
-    "total_plays": 8514,
+    "total_plays": 8515,
     "tracks": [
+        {
+            "song_name": "Wish I Never Met You - Prison Tapes",
+            "artists": [
+                "Tory Lanez"
+            ],
+            "album": "Wish I Never Met You (Prison Tapes)",
+            "played_at": "19/12/2026 - 13:39:54"
+        },
         {
             "song_name": "FROM YOUR EYES",
             "artists": [
@@ -1663,14 +1671,6 @@
             ],
             "album": "Streets A Lie",
             "played_at": "14/12/2026 - 11:17:03"
-        },
-        {
-            "song_name": "Put It On God",
-            "artists": [
-                "Lobé"
-            ],
-            "album": "Put It On God",
-            "played_at": "14/12/2026 - 11:14:13"
         }
     ]
 }

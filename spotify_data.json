@@ -1,6 +1,30 @@
 {
-    "total_plays": 8544,
+    "total_plays": 8547,
     "tracks": [
+        {
+            "song_name": "High Hopes",
+            "artists": [
+                "Panic! At The Disco"
+            ],
+            "album": "Pray for the Wicked",
+            "played_at": "21/12/2026 - 18:32:20"
+        },
+        {
+            "song_name": "Watch Me (Whip / Nae Nae)",
+            "artists": [
+                "Silentó"
+            ],
+            "album": "Watch Me (Whip / Nae Nae)",
+            "played_at": "21/12/2026 - 18:14:41"
+        },
+        {
+            "song_name": "Stitches",
+            "artists": [
+                "Shawn Mendes"
+            ],
+            "album": "Handwritten",
+            "played_at": "21/12/2026 - 18:11:42"
+        },
         {
             "song_name": "Cheap Thrills (feat. Sean Paul)",
             "artists": [
@@ -1650,30 +1674,6 @@
             ],
             "album": "Superstar",
             "played_at": "14/12/2026 - 18:49:18"
-        },
-        {
-            "song_name": "Kool Aid",
-            "artists": [
-                "Royel Otis"
-            ],
-            "album": "Sofa Kings",
-            "played_at": "14/12/2026 - 18:46:45"
-        },
-        {
-            "song_name": "222",
-            "artists": [
-                "Dolphin Love"
-            ],
-            "album": "222",
-            "played_at": "14/12/2026 - 18:43:15"
-        },
-        {
-            "song_name": "TRUST THE PROCESS",
-            "artists": [
-                "MGEE"
-            ],
-            "album": "TRUST THE PROCESS",
-            "played_at": "14/12/2026 - 18:41:52"
         }
     ]
 }

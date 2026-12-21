@@ -1,6 +1,33 @@
 {
-    "total_plays": 8541,
+    "total_plays": 8544,
     "tracks": [
+        {
+            "song_name": "Cheap Thrills (feat. Sean Paul)",
+            "artists": [
+                "Sia",
+                "Sean Paul"
+            ],
+            "album": "Cheap Thrills (feat. Sean Paul)",
+            "played_at": "21/12/2026 - 13:09:49"
+        },
+        {
+            "song_name": "rockstar (feat. 21 Savage)",
+            "artists": [
+                "Post Malone",
+                "21 Savage"
+            ],
+            "album": "beerbongs & bentleys",
+            "played_at": "21/12/2026 - 13:06:11"
+        },
+        {
+            "song_name": "rockstar (feat. 21 Savage)",
+            "artists": [
+                "Post Malone",
+                "21 Savage"
+            ],
+            "album": "beerbongs & bentleys",
+            "played_at": "21/12/2026 - 07:34:29"
+        },
         {
             "song_name": "Believer",
             "artists": [
@@ -1647,33 +1674,6 @@
             ],
             "album": "TRUST THE PROCESS",
             "played_at": "14/12/2026 - 18:41:52"
-        },
-        {
-            "song_name": "I Guess It’s Fuck Me",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Her Loss",
-            "played_at": "14/12/2026 - 13:27:46"
-        },
-        {
-            "song_name": "Thinking Of Me (Scandalous)",
-            "artists": [
-                "Tkandz",
-                "CORBAL",
-                "Shiloh Dynasty"
-            ],
-            "album": "Thinking Of Me (Scandalous)",
-            "played_at": "14/12/2026 - 13:15:01"
-        },
-        {
-            "song_name": "NOW OR NEVER - Ultra Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "14/12/2026 - 13:11:38"
         }
     ]
 }

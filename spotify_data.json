@@ -1,6 +1,22 @@
 {
-    "total_plays": 8539,
+    "total_plays": 8541,
     "tracks": [
+        {
+            "song_name": "Believer",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Evolve",
+            "played_at": "21/12/2026 - 07:28:26"
+        },
+        {
+            "song_name": "Demons",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Night Visions",
+            "played_at": "20/12/2026 - 17:15:17"
+        },
         {
             "song_name": "Eastside (with Halsey & Khalid)",
             "artists": [
@@ -1658,23 +1674,6 @@
             ],
             "album": "NOW OR NEVER",
             "played_at": "14/12/2026 - 13:11:38"
-        },
-        {
-            "song_name": "CLA",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "14/12/2026 - 13:03:19"
-        },
-        {
-            "song_name": "Clash (feat. Stormzy)",
-            "artists": [
-                "Dave",
-                "Stormzy"
-            ],
-            "album": "We're All Alone In This Together",
-            "played_at": "14/12/2026 - 12:37:28"
         }
     ]
 }

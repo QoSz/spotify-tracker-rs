@@ -1,6 +1,14 @@
 {
-    "total_plays": 8547,
+    "total_plays": 8548,
     "tracks": [
+        {
+            "song_name": "Pompeii",
+            "artists": [
+                "Bastille"
+            ],
+            "album": "Bad Blood",
+            "played_at": "21/12/2026 - 18:49:40"
+        },
         {
             "song_name": "High Hopes",
             "artists": [
@@ -1666,14 +1674,6 @@
             ],
             "album": "Currents",
             "played_at": "14/12/2026 - 19:01:25"
-        },
-        {
-            "song_name": "Superstar",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Superstar",
-            "played_at": "14/12/2026 - 18:49:18"
         }
     ]
 }

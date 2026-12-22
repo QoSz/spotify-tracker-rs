@@ -1,6 +1,88 @@
 {
-    "total_plays": 8548,
+    "total_plays": 8559,
     "tracks": [
+        {
+            "song_name": "Love Yourself",
+            "artists": [
+                "Justin Bieber"
+            ],
+            "album": "Purpose (Deluxe)",
+            "played_at": "22/12/2026 - 11:54:51"
+        },
+        {
+            "song_name": "Chandelier",
+            "artists": [
+                "Sia"
+            ],
+            "album": "1000 Forms Of Fear (Deluxe Version)",
+            "played_at": "22/12/2026 - 11:51:04"
+        },
+        {
+            "song_name": "Chandelier",
+            "artists": [
+                "Sia"
+            ],
+            "album": "1000 Forms Of Fear (Deluxe Version)",
+            "played_at": "22/12/2026 - 10:51:12"
+        },
+        {
+            "song_name": "Sexy And I Know It",
+            "artists": [
+                "LMFAO"
+            ],
+            "album": "Sorry For Party Rocking",
+            "played_at": "22/12/2026 - 10:33:56"
+        },
+        {
+            "song_name": "Wow.",
+            "artists": [
+                "Post Malone"
+            ],
+            "album": "Hollywood's Bleeding",
+            "played_at": "22/12/2026 - 10:27:48"
+        },
+        {
+            "song_name": "Love Lies",
+            "artists": [
+                "Khalid",
+                "Normani"
+            ],
+            "album": "Love Lies",
+            "played_at": "22/12/2026 - 09:43:42"
+        },
+        {
+            "song_name": "Havana (feat. Young Thug)",
+            "artists": [
+                "Camila Cabello",
+                "Young Thug"
+            ],
+            "album": "Camila",
+            "played_at": "22/12/2026 - 09:27:37"
+        },
+        {
+            "song_name": "CLA",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "22/12/2026 - 09:24:07"
+        },
+        {
+            "song_name": "Lights - Single Version",
+            "artists": [
+                "Ellie Goulding"
+            ],
+            "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+            "played_at": "22/12/2026 - 07:50:42"
+        },
+        {
+            "song_name": "Solo",
+            "artists": [
+                "Future"
+            ],
+            "album": "HNDRXX",
+            "played_at": "22/12/2026 - 07:30:23"
+        },
         {
             "song_name": "Pompeii",
             "artists": [
@@ -32,6 +114,14 @@
             ],
             "album": "Handwritten",
             "played_at": "21/12/2026 - 18:11:42"
+        },
+        {
+            "song_name": "Stitches",
+            "artists": [
+                "Shawn Mendes"
+            ],
+            "album": "Handwritten",
+            "played_at": "21/12/2026 - 13:33:55"
         },
         {
             "song_name": "Cheap Thrills (feat. Sean Paul)",
@@ -1577,103 +1667,6 @@
             ],
             "album": "ICEMAN",
             "played_at": "15/12/2026 - 12:38:02"
-        },
-        {
-            "song_name": "B's On The Table (feat. 21 Savage)",
-            "artists": [
-                "Drake",
-                "21 Savage"
-            ],
-            "album": "ICEMAN",
-            "played_at": "15/12/2026 - 10:16:23"
-        },
-        {
-            "song_name": "NOW OR NEVER",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "PRODIGY",
-            "played_at": "15/12/2026 - 10:01:14"
-        },
-        {
-            "song_name": "I Guess It’s Fuck Me",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Her Loss",
-            "played_at": "15/12/2026 - 09:52:04"
-        },
-        {
-            "song_name": "Thinking Of Me (Scandalous)",
-            "artists": [
-                "Tkandz",
-                "CORBAL",
-                "Shiloh Dynasty"
-            ],
-            "album": "Thinking Of Me (Scandalous)",
-            "played_at": "15/12/2026 - 09:39:59"
-        },
-        {
-            "song_name": "NOW OR NEVER - Ultra Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "15/12/2026 - 09:37:49"
-        },
-        {
-            "song_name": "NOW OR NEVER - Ultra Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "15/12/2026 - 09:32:57"
-        },
-        {
-            "song_name": "I Guess It’s Fuck Me",
-            "artists": [
-                "Drake"
-            ],
-            "album": "Her Loss",
-            "played_at": "15/12/2026 - 07:38:58"
-        },
-        {
-            "song_name": "Thinking Of Me (Scandalous)",
-            "artists": [
-                "Tkandz",
-                "CORBAL",
-                "Shiloh Dynasty"
-            ],
-            "album": "Thinking Of Me (Scandalous)",
-            "played_at": "15/12/2026 - 07:28:16"
-        },
-        {
-            "song_name": "NOW OR NEVER - Ultra Slowed",
-            "artists": [
-                "Tkandz",
-                "CXSPER"
-            ],
-            "album": "NOW OR NEVER",
-            "played_at": "15/12/2026 - 07:26:05"
-        },
-        {
-            "song_name": "CLA",
-            "artists": [
-                "Tkandz"
-            ],
-            "album": "PRODIGY",
-            "played_at": "15/12/2026 - 07:23:52"
-        },
-        {
-            "song_name": "The Less I Know The Better",
-            "artists": [
-                "Tame Impala"
-            ],
-            "album": "Currents",
-            "played_at": "14/12/2026 - 19:01:25"
         }
     ]
 }

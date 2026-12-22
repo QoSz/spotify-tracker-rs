@@ -41,7 +41,7 @@ journalctl --user -u spotify-tracker -f
 <!-- STATS:START -->
 ## Lifetime Stats
 
-**8,559** songs listened to
+**8,560** songs listened to
 
 - **1980** unique artists
 - **2245** unique albums
@@ -67,7 +67,7 @@ journalctl --user -u spotify-tracker -f
 
 ## Listening Time
 
-- **95.1** hours listened (1,858 plays with known duration)
+- **95.1** hours listened (1,859 plays with known duration)
 - 6,701 older plays (imported from the legacy tracker) have no duration and are excluded
 
 ## This Year by Month
@@ -83,7 +83,7 @@ journalctl --user -u spotify-tracker -f
 | July | 508 | 0.0 |
 | October | 530 | 26.1 |
 | November | 776 | 40.9 |
-| December | 552 | 28.1 |
+| December | 553 | 28.1 |
 
 ---
 *Automatically updated by spotify-tracker (Rust)*

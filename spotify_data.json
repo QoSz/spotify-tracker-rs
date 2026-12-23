@@ -1,6 +1,33 @@
 {
-    "total_plays": 8568,
+    "total_plays": 8572,
     "tracks": [
+        {
+            "song_name": "Thinking Of Me (Scandalous)",
+            "artists": [
+                "Tkandz",
+                "CORBAL",
+                "Shiloh Dynasty"
+            ],
+            "album": "Thinking Of Me (Scandalous)",
+            "played_at": "23/12/2026 - 09:47:56"
+        },
+        {
+            "song_name": "NOW OR NEVER - Ultra Slowed",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "NOW OR NEVER",
+            "played_at": "23/12/2026 - 09:45:46"
+        },
+        {
+            "song_name": "SideLine Watching (Hold Up)",
+            "artists": [
+                "Lil Uzi Vert"
+            ],
+            "album": "The Perfect LUV Tape",
+            "played_at": "23/12/2026 - 09:40:24"
+        },
         {
             "song_name": "De Ja With A View",
             "artists": [
@@ -53,6 +80,15 @@
             ],
             "album": "NOW OR NEVER",
             "played_at": "23/12/2026 - 09:22:31"
+        },
+        {
+            "song_name": "NOW OR NEVER - Ultra Slowed",
+            "artists": [
+                "Tkandz",
+                "CXSPER"
+            ],
+            "album": "NOW OR NEVER",
+            "played_at": "23/12/2026 - 08:00:04"
         },
         {
             "song_name": "CLA",
@@ -1633,40 +1669,6 @@
             ],
             "album": "PRISM (Deluxe)",
             "played_at": "16/12/2026 - 17:47:42"
-        },
-        {
-            "song_name": "Uptown Funk (feat. Bruno Mars)",
-            "artists": [
-                "Mark Ronson",
-                "Bruno Mars"
-            ],
-            "album": "Uptown Special",
-            "played_at": "16/12/2026 - 14:16:35"
-        },
-        {
-            "song_name": "Dark Horse",
-            "artists": [
-                "Katy Perry",
-                "Juicy J"
-            ],
-            "album": "PRISM (Deluxe)",
-            "played_at": "16/12/2026 - 13:57:46"
-        },
-        {
-            "song_name": "Hear Me Calling",
-            "artists": [
-                "Juice WRLD"
-            ],
-            "album": "Death Race For Love (Bonus Track Version)",
-            "played_at": "16/12/2026 - 13:44:39"
-        },
-        {
-            "song_name": "Perfect",
-            "artists": [
-                "Ed Sheeran"
-            ],
-            "album": "÷ (Deluxe)",
-            "played_at": "15/12/2026 - 19:49:08"
         }
     ]
 }

@@ -1,6 +1,22 @@
 {
-    "total_plays": 8560,
+    "total_plays": 8562,
     "tracks": [
+        {
+            "song_name": "CLA",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "23/12/2026 - 07:41:38"
+        },
+        {
+            "song_name": "Sorry",
+            "artists": [
+                "Justin Bieber"
+            ],
+            "album": "Purpose (Deluxe)",
+            "played_at": "22/12/2026 - 14:12:35"
+        },
         {
             "song_name": "Old Town Road (feat. Billy Ray Cyrus) - Remix",
             "artists": [
@@ -1648,26 +1664,6 @@
             ],
             "album": "Night Visions",
             "played_at": "15/12/2026 - 18:23:22"
-        },
-        {
-            "song_name": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
-            "artists": [
-                "Rudimental",
-                "Skepsis",
-                "Charlotte Plank",
-                "Riko Dan"
-            ],
-            "album": "Green & Gold (feat. Charlotte Plank & Riko Dan)",
-            "played_at": "15/12/2026 - 18:20:22"
-        },
-        {
-            "song_name": "STAY HERE 4 LIFE (feat. Brent Faiyaz)",
-            "artists": [
-                "A$AP Rocky",
-                "Brent Faiyaz"
-            ],
-            "album": "Don't Be Dumb",
-            "played_at": "15/12/2026 - 12:51:07"
         }
     ]
 }

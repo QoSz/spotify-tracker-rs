@@ -1,6 +1,15 @@
 {
-    "total_plays": 8577,
+    "total_plays": 8578,
     "tracks": [
+        {
+            "song_name": "DJ Got Us Fallin' In Love (feat. Pitbull)",
+            "artists": [
+                "USHER",
+                "Pitbull"
+            ],
+            "album": "Raymond v Raymond (Expanded Edition)",
+            "played_at": "23/12/2026 - 17:58:05"
+        },
         {
             "song_name": "Snow on The Bluff",
             "artists": [
@@ -1658,14 +1667,6 @@
             ],
             "album": "WHINE SLOW",
             "played_at": "16/12/2026 - 20:38:08"
-        },
-        {
-            "song_name": "Dynamite",
-            "artists": [
-                "Taio Cruz"
-            ],
-            "album": "Rokstarr (Special Edition)",
-            "played_at": "16/12/2026 - 20:31:24"
         }
     ]
 }

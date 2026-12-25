@@ -1,6 +1,57 @@
 {
-    "total_plays": 8578,
+    "total_plays": 8584,
     "tracks": [
+        {
+            "song_name": "needs",
+            "artists": [
+                "Kublaii"
+            ],
+            "album": "needs",
+            "played_at": "25/12/2026 - 15:58:47"
+        },
+        {
+            "song_name": "Dancing With A Stranger (with Normani)",
+            "artists": [
+                "Sam Smith",
+                "Normani"
+            ],
+            "album": "Dancing With A Stranger (with Normani)",
+            "played_at": "25/12/2026 - 15:56:32"
+        },
+        {
+            "song_name": "Congratulations",
+            "artists": [
+                "Post Malone",
+                "Quavo"
+            ],
+            "album": "Stoney (Deluxe)",
+            "played_at": "25/12/2026 - 15:53:48"
+        },
+        {
+            "song_name": "Congratulations",
+            "artists": [
+                "Post Malone",
+                "Quavo"
+            ],
+            "album": "Stoney (Deluxe)",
+            "played_at": "25/12/2026 - 10:03:48"
+        },
+        {
+            "song_name": "Rude",
+            "artists": [
+                "MAGIC!"
+            ],
+            "album": "Don't Kill the Magic",
+            "played_at": "25/12/2026 - 09:48:43"
+        },
+        {
+            "song_name": "Up at Night",
+            "artists": [
+                "Montazona"
+            ],
+            "album": "Butterfly",
+            "played_at": "25/12/2026 - 09:45:05"
+        },
         {
             "song_name": "DJ Got Us Fallin' In Love (feat. Pitbull)",
             "artists": [
@@ -1617,56 +1668,6 @@
             ],
             "album": "Survivor’s Remorse",
             "played_at": "17/12/2026 - 07:54:12"
-        },
-        {
-            "song_name": "IDEA 4",
-            "artists": [
-                "H.LLS"
-            ],
-            "album": "IDEA 4",
-            "played_at": "17/12/2026 - 07:51:43"
-        },
-        {
-            "song_name": "untitled",
-            "artists": [
-                "Blaxian"
-            ],
-            "album": "untitled",
-            "played_at": "17/12/2026 - 07:49:31"
-        },
-        {
-            "song_name": "INFERNO",
-            "artists": [
-                "Peruzzi",
-                "Zlatan",
-                "Shoday"
-            ],
-            "album": "INFERNO",
-            "played_at": "16/12/2026 - 20:47:53"
-        },
-        {
-            "song_name": "Oh No",
-            "artists": [
-                "Rema"
-            ],
-            "album": "Oh No",
-            "played_at": "16/12/2026 - 20:46:10"
-        },
-        {
-            "song_name": "Rush",
-            "artists": [
-                "Ayra Starr"
-            ],
-            "album": "Rush",
-            "played_at": "16/12/2026 - 20:41:16"
-        },
-        {
-            "song_name": "WHINE SLOW",
-            "artists": [
-                "Mckay"
-            ],
-            "album": "WHINE SLOW",
-            "played_at": "16/12/2026 - 20:38:08"
         }
     ]
 }

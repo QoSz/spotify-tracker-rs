@@ -1,6 +1,14 @@
 {
-    "total_plays": 8596,
+    "total_plays": 8597,
     "tracks": [
+        {
+            "song_name": "Hold Me",
+            "artists": [
+                "Lavern"
+            ],
+            "album": "Hold Me",
+            "played_at": "26/12/2026 - 18:51:49"
+        },
         {
             "song_name": "Teenage Fever",
             "artists": [
@@ -1664,15 +1672,6 @@
             ],
             "album": "falling into place",
             "played_at": "17/12/2026 - 08:37:09"
-        },
-        {
-            "song_name": "Free - 10 Year Anniversary",
-            "artists": [
-                "Post Malone",
-                "Leon Thomas"
-            ],
-            "album": "Stoney (10 Year Anniversary)",
-            "played_at": "17/12/2026 - 08:34:50"
         }
     ]
 }

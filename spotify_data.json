@@ -1,6 +1,22 @@
 {
-    "total_plays": 8591,
+    "total_plays": 8593,
     "tracks": [
+        {
+            "song_name": "CLA",
+            "artists": [
+                "Tkandz"
+            ],
+            "album": "PRODIGY",
+            "played_at": "26/12/2026 - 18:29:20"
+        },
+        {
+            "song_name": "Maybe",
+            "artists": [
+                "The Palms"
+            ],
+            "album": "Maybe",
+            "played_at": "26/12/2026 - 13:53:41"
+        },
         {
             "song_name": "Psycho",
             "artists": [
@@ -1658,22 +1674,6 @@
             ],
             "album": "Too Right",
             "played_at": "17/12/2026 - 08:25:20"
-        },
-        {
-            "song_name": "sunlight",
-            "artists": [
-                "Kublaii"
-            ],
-            "album": "sunlight",
-            "played_at": "17/12/2026 - 08:22:26"
-        },
-        {
-            "song_name": "Dance It Out",
-            "artists": [
-                "Zimmer90"
-            ],
-            "album": "Endless Summer",
-            "played_at": "17/12/2026 - 08:19:33"
         }
     ]
 }

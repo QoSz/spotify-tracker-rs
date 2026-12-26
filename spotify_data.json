@@ -1,6 +1,30 @@
 {
-    "total_plays": 8593,
+    "total_plays": 8596,
     "tracks": [
+        {
+            "song_name": "Teenage Fever",
+            "artists": [
+                "Drake"
+            ],
+            "album": "More Life",
+            "played_at": "26/12/2026 - 18:40:05"
+        },
+        {
+            "song_name": "Help Me Lose My Mind",
+            "artists": [
+                "Gravagerz"
+            ],
+            "album": "Help Me Lose My Mind",
+            "played_at": "26/12/2026 - 18:36:32"
+        },
+        {
+            "song_name": "The Prayer",
+            "artists": [
+                "Kid Cudi"
+            ],
+            "album": "A Kid Named Cudi",
+            "played_at": "26/12/2026 - 18:32:53"
+        },
         {
             "song_name": "CLA",
             "artists": [
@@ -1649,31 +1673,6 @@
             ],
             "album": "Stoney (10 Year Anniversary)",
             "played_at": "17/12/2026 - 08:34:50"
-        },
-        {
-            "song_name": "Recognize",
-            "artists": [
-                "Russ",
-                "Jessy Blakemore"
-            ],
-            "album": "Recognize",
-            "played_at": "17/12/2026 - 08:31:52"
-        },
-        {
-            "song_name": "Remedy",
-            "artists": [
-                "Marfa"
-            ],
-            "album": "Remedy",
-            "played_at": "17/12/2026 - 08:28:53"
-        },
-        {
-            "song_name": "Too Right",
-            "artists": [
-                "tomy wyne"
-            ],
-            "album": "Too Right",
-            "played_at": "17/12/2026 - 08:25:20"
         }
     ]
 }

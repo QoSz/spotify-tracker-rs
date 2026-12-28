@@ -1,6 +1,15 @@
 {
-    "total_plays": 8639,
+    "total_plays": 8640,
     "tracks": [
+        {
+            "song_name": "Somebody That I Used To Know",
+            "artists": [
+                "Gotye",
+                "Kimbra"
+            ],
+            "album": "Making Mirrors",
+            "played_at": "28/12/2026 - 14:10:11"
+        },
         {
             "song_name": "Perfect",
             "artists": [
@@ -1664,14 +1673,6 @@
             ],
             "album": "Call",
             "played_at": "18/12/2026 - 20:07:29"
-        },
-        {
-            "song_name": "Seeds",
-            "artists": [
-                "Bennett Coast"
-            ],
-            "album": "Seeds",
-            "played_at": "18/12/2026 - 20:04:40"
         }
     ]
 }

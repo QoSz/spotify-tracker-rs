@@ -1,6 +1,32 @@
 {
-    "total_plays": 8633,
+    "total_plays": 8636,
     "tracks": [
+        {
+            "song_name": "Counting Stars",
+            "artists": [
+                "OneRepublic"
+            ],
+            "album": "Native",
+            "played_at": "28/12/2026 - 11:58:34"
+        },
+        {
+            "song_name": "Rolling in the Deep",
+            "artists": [
+                "Adele"
+            ],
+            "album": "21",
+            "played_at": "28/12/2026 - 11:54:23"
+        },
+        {
+            "song_name": "Party Rock Anthem",
+            "artists": [
+                "LMFAO",
+                "Lauren Bennett",
+                "GoonRock"
+            ],
+            "album": "Sorry For Party Rocking",
+            "played_at": "28/12/2026 - 11:50:42"
+        },
         {
             "song_name": "Radioactive",
             "artists": [
@@ -1647,31 +1673,6 @@
             ],
             "album": "Tinted",
             "played_at": "18/12/2026 - 19:43:13"
-        },
-        {
-            "song_name": "Back To You",
-            "artists": [
-                "h41dn"
-            ],
-            "album": "Back To You",
-            "played_at": "18/12/2026 - 19:36:11"
-        },
-        {
-            "song_name": "Cry If I Want",
-            "artists": [
-                "Lexx Nova"
-            ],
-            "album": "Cry If I Want",
-            "played_at": "18/12/2026 - 19:32:52"
-        },
-        {
-            "song_name": "Rain Dance",
-            "artists": [
-                "Bugus",
-                "Russ"
-            ],
-            "album": "The Proof",
-            "played_at": "18/12/2026 - 19:29:57"
         }
     ]
 }

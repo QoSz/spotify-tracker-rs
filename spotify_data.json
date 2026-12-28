@@ -1,6 +1,30 @@
 {
-    "total_plays": 8636,
+    "total_plays": 8639,
     "tracks": [
+        {
+            "song_name": "Perfect",
+            "artists": [
+                "Ed Sheeran"
+            ],
+            "album": "÷ (Deluxe)",
+            "played_at": "28/12/2026 - 13:40:39"
+        },
+        {
+            "song_name": "Shape of You",
+            "artists": [
+                "Ed Sheeran"
+            ],
+            "album": "÷ (Deluxe)",
+            "played_at": "28/12/2026 - 13:36:15"
+        },
+        {
+            "song_name": "Shape of You",
+            "artists": [
+                "Ed Sheeran"
+            ],
+            "album": "÷ (Deluxe)",
+            "played_at": "28/12/2026 - 12:18:45"
+        },
         {
             "song_name": "Counting Stars",
             "artists": [
@@ -1648,31 +1672,6 @@
             ],
             "album": "Seeds",
             "played_at": "18/12/2026 - 20:04:40"
-        },
-        {
-            "song_name": "Backseat",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "18/12/2026 - 20:01:07"
-        },
-        {
-            "song_name": "Hours In Silence",
-            "artists": [
-                "Drake",
-                "21 Savage"
-            ],
-            "album": "Her Loss",
-            "played_at": "18/12/2026 - 19:49:45"
-        },
-        {
-            "song_name": "Tinted",
-            "artists": [
-                "N.D.A.Y.I."
-            ],
-            "album": "Tinted",
-            "played_at": "18/12/2026 - 19:43:13"
         }
     ]
 }

@@ -1,6 +1,22 @@
 {
-    "total_plays": 8627,
+    "total_plays": 8629,
     "tracks": [
+        {
+            "song_name": "I Wonder",
+            "artists": [
+                "Kanye West"
+            ],
+            "album": "Graduation",
+            "played_at": "28/12/2026 - 11:16:35"
+        },
+        {
+            "song_name": "Relieved",
+            "artists": [
+                "Taylor Dawson"
+            ],
+            "album": "Relieved",
+            "played_at": "28/12/2026 - 08:36:53"
+        },
         {
             "song_name": "Monumental",
             "artists": [
@@ -1654,23 +1670,6 @@
             ],
             "album": "WHERE DO YOU WANNA GO?",
             "played_at": "18/12/2026 - 12:08:54"
-        },
-        {
-            "song_name": "GUERILLAZ",
-            "artists": [
-                "H.LLS",
-                "Lucy Park"
-            ],
-            "album": "GUERILLAZ",
-            "played_at": "18/12/2026 - 12:05:10"
-        },
-        {
-            "song_name": "BASTIAN",
-            "artists": [
-                "boyWithAHeart"
-            ],
-            "album": "BASTIAN",
-            "played_at": "18/12/2026 - 12:02:58"
         }
     ]
 }

@@ -1,6 +1,41 @@
 {
-    "total_plays": 8629,
+    "total_plays": 8633,
     "tracks": [
+        {
+            "song_name": "Radioactive",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Night Visions",
+            "played_at": "28/12/2026 - 11:46:27"
+        },
+        {
+            "song_name": "The Thrill",
+            "artists": [
+                "Wiz Khalifa",
+                "Empire Of The Sun"
+            ],
+            "album": "The Thrill",
+            "played_at": "28/12/2026 - 11:27:46"
+        },
+        {
+            "song_name": "Thrusting (feat. Swae Lee & Future)",
+            "artists": [
+                "Internet Money",
+                "Swae Lee",
+                "Future"
+            ],
+            "album": "B4 The Storm (Expanded Edition)",
+            "played_at": "28/12/2026 - 11:23:59"
+        },
+        {
+            "song_name": "Already Dead",
+            "artists": [
+                "Juice WRLD"
+            ],
+            "album": "Fighting Demons (Deluxe)",
+            "played_at": "28/12/2026 - 11:20:23"
+        },
         {
             "song_name": "I Wonder",
             "artists": [
@@ -1637,39 +1672,6 @@
             ],
             "album": "The Proof",
             "played_at": "18/12/2026 - 19:29:57"
-        },
-        {
-            "song_name": "Rain Dance",
-            "artists": [
-                "Bugus",
-                "Russ"
-            ],
-            "album": "The Proof",
-            "played_at": "18/12/2026 - 12:27:21"
-        },
-        {
-            "song_name": "come on home",
-            "artists": [
-                "Royel Otis"
-            ],
-            "album": "hickey",
-            "played_at": "18/12/2026 - 12:14:14"
-        },
-        {
-            "song_name": "talk of the town",
-            "artists": [
-                "Jonah Zed"
-            ],
-            "album": "LOVEGONEBY",
-            "played_at": "18/12/2026 - 12:11:25"
-        },
-        {
-            "song_name": "catacombs",
-            "artists": [
-                "nothhingspecial"
-            ],
-            "album": "WHERE DO YOU WANNA GO?",
-            "played_at": "18/12/2026 - 12:08:54"
         }
     ]
 }

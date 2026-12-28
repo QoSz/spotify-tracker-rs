@@ -1,6 +1,166 @@
 {
-    "total_plays": 8607,
+    "total_plays": 8627,
     "tracks": [
+        {
+            "song_name": "Monumental",
+            "artists": [
+                "Meta Theta"
+            ],
+            "album": "Monumental",
+            "played_at": "28/12/2026 - 08:18:57"
+        },
+        {
+            "song_name": "Northbound",
+            "artists": [
+                "Broadleaf Radio"
+            ],
+            "album": "Northbound",
+            "played_at": "28/12/2026 - 08:16:31"
+        },
+        {
+            "song_name": "Lunelle",
+            "artists": [
+                "Indigo Rae"
+            ],
+            "album": "Lunelle",
+            "played_at": "28/12/2026 - 08:13:55"
+        },
+        {
+            "song_name": "Beneath the Amber Sky",
+            "artists": [
+                "Kai Monroe"
+            ],
+            "album": "Beneath the Amber Sky",
+            "played_at": "28/12/2026 - 08:11:01"
+        },
+        {
+            "song_name": "Outlands",
+            "artists": [
+                "Lalago"
+            ],
+            "album": "Outlands",
+            "played_at": "28/12/2026 - 08:09:03"
+        },
+        {
+            "song_name": "By the day",
+            "artists": [
+                "Atlas"
+            ],
+            "album": "By the day",
+            "played_at": "28/12/2026 - 08:06:50"
+        },
+        {
+            "song_name": "In Position",
+            "artists": [
+                "Fabin"
+            ],
+            "album": "In Position",
+            "played_at": "28/12/2026 - 08:04:15"
+        },
+        {
+            "song_name": "Magnitude",
+            "artists": [
+                "Karim Diaz"
+            ],
+            "album": "Magnitude",
+            "played_at": "28/12/2026 - 08:01:17"
+        },
+        {
+            "song_name": "Emberlight",
+            "artists": [
+                "Zephyrical"
+            ],
+            "album": "Emberlight",
+            "played_at": "28/12/2026 - 07:59:00"
+        },
+        {
+            "song_name": "Statera",
+            "artists": [
+                "Nubilum Vespera"
+            ],
+            "album": "Statera",
+            "played_at": "28/12/2026 - 07:56:49"
+        },
+        {
+            "song_name": "Aether Lens",
+            "artists": [
+                "Sakura Dreams"
+            ],
+            "album": "Aether Lens",
+            "played_at": "28/12/2026 - 07:54:40"
+        },
+        {
+            "song_name": "Late Shadows",
+            "artists": [
+                "August Cole"
+            ],
+            "album": "Late Shadows",
+            "played_at": "28/12/2026 - 07:51:56"
+        },
+        {
+            "song_name": "Hollow Dreams",
+            "artists": [
+                "Silvender"
+            ],
+            "album": "Hollow Dreams",
+            "played_at": "28/12/2026 - 07:49:24"
+        },
+        {
+            "song_name": "Similitudo",
+            "artists": [
+                "Opheralis"
+            ],
+            "album": "Similitudo",
+            "played_at": "28/12/2026 - 07:47:27"
+        },
+        {
+            "song_name": "In the Light of the First Full Moon",
+            "artists": [
+                "Kai Stellar"
+            ],
+            "album": "In the Light of the First Full Moon",
+            "played_at": "28/12/2026 - 07:44:54"
+        },
+        {
+            "song_name": "Into Patterns",
+            "artists": [
+                "Stellian"
+            ],
+            "album": "Into Patterns",
+            "played_at": "28/12/2026 - 07:42:22"
+        },
+        {
+            "song_name": "Supernal",
+            "artists": [
+                "La Kalon"
+            ],
+            "album": "Supernal",
+            "played_at": "28/12/2026 - 07:39:54"
+        },
+        {
+            "song_name": "Evangelic",
+            "artists": [
+                "Solitudes"
+            ],
+            "album": "Evangelic",
+            "played_at": "28/12/2026 - 07:37:28"
+        },
+        {
+            "song_name": "Nebulessa",
+            "artists": [
+                "Sheila's Disciples"
+            ],
+            "album": "Nebulessa",
+            "played_at": "28/12/2026 - 07:35:07"
+        },
+        {
+            "song_name": "Astral Breaths",
+            "artists": [
+                "Ylliria"
+            ],
+            "album": "Astral Breaths",
+            "played_at": "28/12/2026 - 07:32:42"
+        },
         {
             "song_name": "Oneiros",
             "artists": [
@@ -1511,168 +1671,6 @@
             ],
             "album": "BASTIAN",
             "played_at": "18/12/2026 - 12:02:58"
-        },
-        {
-            "song_name": "Tangerine",
-            "artists": [
-                "Kublaii"
-            ],
-            "album": "Tangerine",
-            "played_at": "18/12/2026 - 12:00:24"
-        },
-        {
-            "song_name": "TREEHOUSE",
-            "artists": [
-                "tomy wyne"
-            ],
-            "album": "TREEHOUSE",
-            "played_at": "18/12/2026 - 11:57:42"
-        },
-        {
-            "song_name": "Shut Up and Dance",
-            "artists": [
-                "WALK THE MOON"
-            ],
-            "album": "TALKING IS HARD (Expanded Edition)",
-            "played_at": "17/12/2026 - 19:41:00"
-        },
-        {
-            "song_name": "We Are Never Ever Getting Back Together",
-            "artists": [
-                "Taylor Swift"
-            ],
-            "album": "Red",
-            "played_at": "17/12/2026 - 19:24:44"
-        },
-        {
-            "song_name": "I Fall Apart",
-            "artists": [
-                "Post Malone"
-            ],
-            "album": "Stoney (Deluxe)",
-            "played_at": "17/12/2026 - 19:21:39"
-        },
-        {
-            "song_name": "Ripple",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Blue Sky Mentality (Complete Edition)",
-            "played_at": "17/12/2026 - 19:03:29"
-        },
-        {
-            "song_name": "ONLY U",
-            "artists": [
-                "Newport"
-            ],
-            "album": "ONLY U",
-            "played_at": "17/12/2026 - 19:00:55"
-        },
-        {
-            "song_name": "Move on",
-            "artists": [
-                "Finn Askew"
-            ],
-            "album": "Move on",
-            "played_at": "17/12/2026 - 18:57:20"
-        },
-        {
-            "song_name": "Sex & Drugs",
-            "artists": [
-                "Temper City"
-            ],
-            "album": "Sex & Drugs",
-            "played_at": "17/12/2026 - 18:54:57"
-        },
-        {
-            "song_name": "Sex & Drugs",
-            "artists": [
-                "Temper City"
-            ],
-            "album": "Sex & Drugs",
-            "played_at": "17/12/2026 - 11:45:34"
-        },
-        {
-            "song_name": "Cold Shoulder (feat. Don Toliver & Yebba)",
-            "artists": [
-                "Drake",
-                "Don Toliver",
-                "Yebba"
-            ],
-            "album": "HABIBTI (FOMO)",
-            "played_at": "17/12/2026 - 10:56:14"
-        },
-        {
-            "song_name": "horror story",
-            "artists": [
-                "Arden Jones"
-            ],
-            "album": "age tape 0",
-            "played_at": "17/12/2026 - 10:52:26"
-        },
-        {
-            "song_name": "car",
-            "artists": [
-                "Royel Otis"
-            ],
-            "album": "hickey",
-            "played_at": "17/12/2026 - 10:50:29"
-        },
-        {
-            "song_name": "16always",
-            "artists": [
-                "Jonah Zed"
-            ],
-            "album": "LOVEWONTWAIT",
-            "played_at": "17/12/2026 - 10:47:19"
-        },
-        {
-            "song_name": "will rogers",
-            "artists": [
-                "Collinsworthy"
-            ],
-            "album": "will rogers",
-            "played_at": "17/12/2026 - 10:44:32"
-        },
-        {
-            "song_name": "95",
-            "artists": [
-                "HUX"
-            ],
-            "album": "95",
-            "played_at": "17/12/2026 - 10:42:14"
-        },
-        {
-            "song_name": "95",
-            "artists": [
-                "HUX"
-            ],
-            "album": "95",
-            "played_at": "17/12/2026 - 10:25:36"
-        },
-        {
-            "song_name": "Starry Eyed",
-            "artists": [
-                "Good Neighbours"
-            ],
-            "album": "Blue Sky Mentality (Complete Edition)",
-            "played_at": "17/12/2026 - 09:43:49"
-        },
-        {
-            "song_name": "Your Number",
-            "artists": [
-                "thebandfriday"
-            ],
-            "album": "Take Flight",
-            "played_at": "17/12/2026 - 09:41:39"
-        },
-        {
-            "song_name": "Best Life",
-            "artists": [
-                "Offica"
-            ],
-            "album": "Best Life",
-            "played_at": "17/12/2026 - 09:36:19"
         }
     ]
 }

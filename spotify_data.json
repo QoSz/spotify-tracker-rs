@@ -1,6 +1,15 @@
 {
-    "total_plays": 8640,
+    "total_plays": 8641,
     "tracks": [
+        {
+            "song_name": "Uptown Funk (feat. Bruno Mars)",
+            "artists": [
+                "Mark Ronson",
+                "Bruno Mars"
+            ],
+            "album": "Uptown Special",
+            "played_at": "28/12/2026 - 15:38:06"
+        },
         {
             "song_name": "Somebody That I Used To Know",
             "artists": [
@@ -1665,14 +1674,6 @@
             ],
             "album": "One Sided",
             "played_at": "18/12/2026 - 20:10:25"
-        },
-        {
-            "song_name": "Call",
-            "artists": [
-                "Moon Soul"
-            ],
-            "album": "Call",
-            "played_at": "18/12/2026 - 20:07:29"
         }
     ]
 }

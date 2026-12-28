@@ -1,6 +1,88 @@
 {
-    "total_plays": 8597,
+    "total_plays": 8607,
     "tracks": [
+        {
+            "song_name": "Oneiros",
+            "artists": [
+                "Nebula Somni"
+            ],
+            "album": "Oneiros",
+            "played_at": "28/12/2026 - 07:30:06"
+        },
+        {
+            "song_name": "Moment",
+            "artists": [
+                "Obdormiam"
+            ],
+            "album": "Moment",
+            "played_at": "28/12/2026 - 07:27:56"
+        },
+        {
+            "song_name": "Silver Winds",
+            "artists": [
+                "Silvender"
+            ],
+            "album": "Silver Winds",
+            "played_at": "28/12/2026 - 07:25:30"
+        },
+        {
+            "song_name": "Ritual",
+            "artists": [
+                "Institute of Noise"
+            ],
+            "album": "Ritual",
+            "played_at": "28/12/2026 - 07:23:13"
+        },
+        {
+            "song_name": "ball w/o you",
+            "artists": [
+                "21 Savage"
+            ],
+            "album": "i am > i was",
+            "played_at": "26/12/2026 - 23:29:07"
+        },
+        {
+            "song_name": "Fall Back (feat. Lil Tjay)",
+            "artists": [
+                "Lithe",
+                "Lil Tjay"
+            ],
+            "album": "Fall Back (feat. Lil Tjay)",
+            "played_at": "26/12/2026 - 23:16:23"
+        },
+        {
+            "song_name": "Hold Me",
+            "artists": [
+                "Lavern"
+            ],
+            "album": "Hold Me",
+            "played_at": "26/12/2026 - 23:13:50"
+        },
+        {
+            "song_name": "ball w/o you",
+            "artists": [
+                "21 Savage"
+            ],
+            "album": "i am > i was",
+            "played_at": "26/12/2026 - 20:53:35"
+        },
+        {
+            "song_name": "Fall Back (feat. Lil Tjay)",
+            "artists": [
+                "Lithe",
+                "Lil Tjay"
+            ],
+            "album": "Fall Back (feat. Lil Tjay)",
+            "played_at": "26/12/2026 - 20:40:37"
+        },
+        {
+            "song_name": "Hold Me",
+            "artists": [
+                "Lavern"
+            ],
+            "album": "Hold Me",
+            "played_at": "26/12/2026 - 20:38:04"
+        },
         {
             "song_name": "Hold Me",
             "artists": [
@@ -1591,87 +1673,6 @@
             ],
             "album": "Best Life",
             "played_at": "17/12/2026 - 09:36:19"
-        },
-        {
-            "song_name": "skipping seasons",
-            "artists": [
-                "Arden Jones"
-            ],
-            "album": "skipping seasons",
-            "played_at": "17/12/2026 - 09:33:07"
-        },
-        {
-            "song_name": "So Cold",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "17/12/2026 - 09:30:11"
-        },
-        {
-            "song_name": "I Don't Think You'd Understand",
-            "artists": [
-                "Rec Hall"
-            ],
-            "album": "You Know Where To Find Me",
-            "played_at": "17/12/2026 - 09:26:57"
-        },
-        {
-            "song_name": "PAY AS YOU GO",
-            "artists": [
-                "Ruby Waters"
-            ],
-            "album": "PAY AS YOU GO",
-            "played_at": "17/12/2026 - 09:24:23"
-        },
-        {
-            "song_name": "Set You Free",
-            "artists": [
-                "Jack Harlow"
-            ],
-            "album": "Set You Free",
-            "played_at": "17/12/2026 - 08:50:16"
-        },
-        {
-            "song_name": "Sing Like Madonna",
-            "artists": [
-                "Sebastian Schub"
-            ],
-            "album": "Sing Like Madonna",
-            "played_at": "17/12/2026 - 08:48:09"
-        },
-        {
-            "song_name": "lovegoneby",
-            "artists": [
-                "Jonah Zed"
-            ],
-            "album": "LOVEGONEBY",
-            "played_at": "17/12/2026 - 08:44:43"
-        },
-        {
-            "song_name": "Central Park",
-            "artists": [
-                "Vwillz",
-                "mike."
-            ],
-            "album": "York",
-            "played_at": "17/12/2026 - 08:41:52"
-        },
-        {
-            "song_name": "But I Do",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal (The Otherside)",
-            "played_at": "17/12/2026 - 08:39:10"
-        },
-        {
-            "song_name": "falling into place",
-            "artists": [
-                "velvyt"
-            ],
-            "album": "falling into place",
-            "played_at": "17/12/2026 - 08:37:09"
         }
     ]
 }

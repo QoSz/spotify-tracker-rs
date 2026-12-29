@@ -1,6 +1,14 @@
 {
-    "total_plays": 8642,
+    "total_plays": 8643,
     "tracks": [
+        {
+            "song_name": "Radioactive",
+            "artists": [
+                "Imagine Dragons"
+            ],
+            "album": "Night Visions",
+            "played_at": "29/12/2026 - 08:11:58"
+        },
         {
             "song_name": "Girls Like You (feat. Cardi B) - Cardi B Version",
             "artists": [
@@ -1667,14 +1675,6 @@
             ],
             "album": "W!LD",
             "played_at": "18/12/2026 - 20:16:06"
-        },
-        {
-            "song_name": "lost in you",
-            "artists": [
-                "Phil Odd"
-            ],
-            "album": "lost in you",
-            "played_at": "18/12/2026 - 20:13:13"
         }
     ]
 }

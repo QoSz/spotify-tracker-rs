@@ -1,6 +1,15 @@
 {
-    "total_plays": 8641,
+    "total_plays": 8642,
     "tracks": [
+        {
+            "song_name": "Girls Like You (feat. Cardi B) - Cardi B Version",
+            "artists": [
+                "Maroon 5",
+                "Cardi B"
+            ],
+            "album": "Red Pill Blues (Deluxe)",
+            "played_at": "28/12/2026 - 15:49:24"
+        },
         {
             "song_name": "Uptown Funk (feat. Bruno Mars)",
             "artists": [
@@ -1666,14 +1675,6 @@
             ],
             "album": "lost in you",
             "played_at": "18/12/2026 - 20:13:13"
-        },
-        {
-            "song_name": "One Sided",
-            "artists": [
-                "Myles Lloyd"
-            ],
-            "album": "One Sided",
-            "played_at": "18/12/2026 - 20:10:25"
         }
     ]
 }

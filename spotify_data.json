@@ -1,6 +1,14 @@
 {
-    "total_plays": 8643,
+    "total_plays": 8644,
     "tracks": [
+        {
+            "song_name": "Rolling in the Deep",
+            "artists": [
+                "Adele"
+            ],
+            "album": "21",
+            "played_at": "29/12/2026 - 08:26:14"
+        },
         {
             "song_name": "Radioactive",
             "artists": [
@@ -1667,14 +1675,6 @@
             ],
             "album": "Portal",
             "played_at": "18/12/2026 - 20:19:07"
-        },
-        {
-            "song_name": "April 7",
-            "artists": [
-                "Russ"
-            ],
-            "album": "W!LD",
-            "played_at": "18/12/2026 - 20:16:06"
         }
     ]
 }

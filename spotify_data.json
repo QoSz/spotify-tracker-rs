@@ -1,6 +1,155 @@
 {
-    "total_plays": 8652,
+    "total_plays": 8669,
     "tracks": [
+        {
+            "song_name": "90mph",
+            "artists": [
+                "JBEE",
+                "Sillage"
+            ],
+            "album": "90mph",
+            "played_at": "30/12/2026 - 15:17:31"
+        },
+        {
+            "song_name": "Wolves (feat. Post Malone)",
+            "artists": [
+                "Big Sean",
+                "Post Malone"
+            ],
+            "album": "Detroit 2",
+            "played_at": "30/12/2026 - 15:06:13"
+        },
+        {
+            "song_name": "Solo",
+            "artists": [
+                "Myles Smith"
+            ],
+            "album": "Solo",
+            "played_at": "30/12/2026 - 15:03:00"
+        },
+        {
+            "song_name": "Avian",
+            "artists": [
+                "Mac Miller"
+            ],
+            "album": "Watching Movies with the Sound Off",
+            "played_at": "30/12/2026 - 14:59:47"
+        },
+        {
+            "song_name": "His & Hers (feat. Don Toliver & Lil Uzi Vert)",
+            "artists": [
+                "Internet Money",
+                "Gunna",
+                "Don Toliver",
+                "Lil Uzi Vert"
+            ],
+            "album": "His & Hers (feat. Don Toliver & Lil Uzi Vert)",
+            "played_at": "30/12/2026 - 14:56:37"
+        },
+        {
+            "song_name": "His & Hers (feat. Don Toliver & Lil Uzi Vert)",
+            "artists": [
+                "Internet Money",
+                "Gunna",
+                "Don Toliver",
+                "Lil Uzi Vert"
+            ],
+            "album": "His & Hers (feat. Don Toliver & Lil Uzi Vert)",
+            "played_at": "30/12/2026 - 13:08:52"
+        },
+        {
+            "song_name": "3:15 (Breathe)",
+            "artists": [
+                "Russ"
+            ],
+            "album": "3:15 (Breathe)",
+            "played_at": "30/12/2026 - 12:48:36"
+        },
+        {
+            "song_name": "5% TINT",
+            "artists": [
+                "Travis Scott"
+            ],
+            "album": "ASTROWORLD",
+            "played_at": "30/12/2026 - 12:45:39"
+        },
+        {
+            "song_name": "Already Best Friends (feat. Chris Brown)",
+            "artists": [
+                "Jack Harlow",
+                "Chris Brown"
+            ],
+            "album": "Thats What They All Say",
+            "played_at": "30/12/2026 - 12:42:30"
+        },
+        {
+            "song_name": "Already Best Friends (feat. Chris Brown)",
+            "artists": [
+                "Jack Harlow",
+                "Chris Brown"
+            ],
+            "album": "Thats What They All Say",
+            "played_at": "30/12/2026 - 10:15:10"
+        },
+        {
+            "song_name": "You Are the Right One",
+            "artists": [
+                "Sports"
+            ],
+            "album": "Naked All the Time",
+            "played_at": "30/12/2026 - 10:01:07"
+        },
+        {
+            "song_name": "IMY2 (with Kid Cudi)",
+            "artists": [
+                "Drake",
+                "Kid Cudi"
+            ],
+            "album": "Certified Lover Boy",
+            "played_at": "30/12/2026 - 09:58:21"
+        },
+        {
+            "song_name": "Hell N Back",
+            "artists": [
+                "Bakar"
+            ],
+            "album": "Hell N Back (Sped Up)",
+            "played_at": "30/12/2026 - 09:54:16"
+        },
+        {
+            "song_name": "Feelings Mutual",
+            "artists": [
+                "Lil Uzi Vert"
+            ],
+            "album": "Luv Is Rage 2 (Deluxe)",
+            "played_at": "30/12/2026 - 09:50:38"
+        },
+        {
+            "song_name": "Graduation (with Juice WRLD)",
+            "artists": [
+                "benny blanco",
+                "Juice WRLD"
+            ],
+            "album": "Graduation (with Juice WRLD)",
+            "played_at": "30/12/2026 - 09:46:40"
+        },
+        {
+            "song_name": "Just the Way You Are",
+            "artists": [
+                "Bruno Mars"
+            ],
+            "album": "Doo-Wops & Hooligans (Deluxe)",
+            "played_at": "30/12/2026 - 09:45:25"
+        },
+        {
+            "song_name": "Moves Like Jagger - Studio Recording From \"The Voice\" Performance",
+            "artists": [
+                "Maroon 5",
+                "Christina Aguilera"
+            ],
+            "album": "Hands All Over (Revised International Standard version)",
+            "played_at": "29/12/2026 - 15:18:08"
+        },
         {
             "song_name": "Ho Hey",
             "artists": [
@@ -1541,145 +1690,6 @@
             ],
             "album": "ASTROWORLD",
             "played_at": "19/12/2026 - 01:49:08"
-        },
-        {
-            "song_name": "rodman",
-            "artists": [
-                "mike."
-            ],
-            "album": "the highs.",
-            "played_at": "19/12/2026 - 01:43:04"
-        },
-        {
-            "song_name": "rodman",
-            "artists": [
-                "mike."
-            ],
-            "album": "the highs.",
-            "played_at": "18/12/2026 - 23:39:25"
-        },
-        {
-            "song_name": "better me",
-            "artists": [
-                "Chesle",
-                "Zac Greer"
-            ],
-            "album": "better me",
-            "played_at": "18/12/2026 - 22:51:14"
-        },
-        {
-            "song_name": "When Will I See You Again (Amtrac Remix)",
-            "artists": [
-                "Def Manic",
-                "Shakka"
-            ],
-            "album": "Many Places",
-            "played_at": "18/12/2026 - 22:45:15"
-        },
-        {
-            "song_name": "Cause of You",
-            "artists": [
-                "Oliver Malcolm"
-            ],
-            "album": "When Lightning Strikes, Wear It",
-            "played_at": "18/12/2026 - 22:39:55"
-        },
-        {
-            "song_name": "coastline",
-            "artists": [
-                "Jonah Zed"
-            ],
-            "album": "coastline",
-            "played_at": "18/12/2026 - 22:35:20"
-        },
-        {
-            "song_name": "coastline",
-            "artists": [
-                "Jonah Zed"
-            ],
-            "album": "coastline",
-            "played_at": "18/12/2026 - 21:36:09"
-        },
-        {
-            "song_name": "Back 2 Me",
-            "artists": [
-                "Jack Pavlina"
-            ],
-            "album": "ANXTY",
-            "played_at": "18/12/2026 - 21:09:20"
-        },
-        {
-            "song_name": "everything was fickle (feat. Arden Jones)",
-            "artists": [
-                "Newport",
-                "Arden Jones"
-            ],
-            "album": "everything was fickle (feat. Arden Jones)",
-            "played_at": "18/12/2026 - 21:06:02"
-        },
-        {
-            "song_name": "Dive In",
-            "artists": [
-                "Finn Askew"
-            ],
-            "album": "Dive In",
-            "played_at": "18/12/2026 - 21:02:53"
-        },
-        {
-            "song_name": "who’s your boyfriend",
-            "artists": [
-                "Royel Otis"
-            ],
-            "album": "hickey",
-            "played_at": "18/12/2026 - 21:00:40"
-        },
-        {
-            "song_name": "Pool Water Confessions",
-            "artists": [
-                "SUM SUN"
-            ],
-            "album": "Rendezvous",
-            "played_at": "18/12/2026 - 20:57:54"
-        },
-        {
-            "song_name": "Streetlights",
-            "artists": [
-                "49th & Main"
-            ],
-            "album": "Streetlights",
-            "played_at": "18/12/2026 - 20:54:35"
-        },
-        {
-            "song_name": "Rouge",
-            "artists": [
-                "Bennett Coast"
-            ],
-            "album": "Where Are You Going?",
-            "played_at": "18/12/2026 - 20:51:23"
-        },
-        {
-            "song_name": "frozen light",
-            "artists": [
-                "Dontcry"
-            ],
-            "album": "frozen light",
-            "played_at": "18/12/2026 - 20:48:39"
-        },
-        {
-            "song_name": "TOO LATE FOR YOU",
-            "artists": [
-                "alan vuong"
-            ],
-            "album": "HEAVEN SENT ME",
-            "played_at": "18/12/2026 - 20:44:56"
-        },
-        {
-            "song_name": "Higher",
-            "artists": [
-                "Croixx"
-            ],
-            "album": "Higher",
-            "played_at": "18/12/2026 - 20:41:41"
         }
     ]
 }

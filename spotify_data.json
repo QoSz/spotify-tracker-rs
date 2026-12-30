@@ -1,6 +1,75 @@
 {
-    "total_plays": 8644,
+    "total_plays": 8652,
     "tracks": [
+        {
+            "song_name": "Ho Hey",
+            "artists": [
+                "The Lumineers"
+            ],
+            "album": "The Lumineers",
+            "played_at": "29/12/2026 - 15:04:31"
+        },
+        {
+            "song_name": "Girls Like You (feat. Cardi B) - Cardi B Version",
+            "artists": [
+                "Maroon 5",
+                "Cardi B"
+            ],
+            "album": "Red Pill Blues (Deluxe)",
+            "played_at": "29/12/2026 - 14:55:30"
+        },
+        {
+            "song_name": "Uptown Funk (feat. Bruno Mars)",
+            "artists": [
+                "Mark Ronson",
+                "Bruno Mars"
+            ],
+            "album": "Uptown Special",
+            "played_at": "29/12/2026 - 14:48:26"
+        },
+        {
+            "song_name": "Dark Horse",
+            "artists": [
+                "Katy Perry",
+                "Juicy J"
+            ],
+            "album": "PRISM (Deluxe)",
+            "played_at": "29/12/2026 - 14:44:04"
+        },
+        {
+            "song_name": "Dark Horse",
+            "artists": [
+                "Katy Perry",
+                "Juicy J"
+            ],
+            "album": "PRISM (Deluxe)",
+            "played_at": "29/12/2026 - 13:49:35"
+        },
+        {
+            "song_name": "Somebody That I Used To Know",
+            "artists": [
+                "Gotye",
+                "Kimbra"
+            ],
+            "album": "Making Mirrors",
+            "played_at": "29/12/2026 - 13:38:52"
+        },
+        {
+            "song_name": "Counting Stars",
+            "artists": [
+                "OneRepublic"
+            ],
+            "album": "Native",
+            "played_at": "29/12/2026 - 13:32:04"
+        },
+        {
+            "song_name": "Counting Stars",
+            "artists": [
+                "OneRepublic"
+            ],
+            "album": "Native",
+            "played_at": "29/12/2026 - 09:32:40"
+        },
         {
             "song_name": "Rolling in the Deep",
             "artists": [
@@ -1611,70 +1680,6 @@
             ],
             "album": "Higher",
             "played_at": "18/12/2026 - 20:41:41"
-        },
-        {
-            "song_name": "i don't wanna party",
-            "artists": [
-                "mike."
-            ],
-            "album": "i don't wanna party",
-            "played_at": "18/12/2026 - 20:39:44"
-        },
-        {
-            "song_name": "WHAT I DO",
-            "artists": [
-                "F3miii"
-            ],
-            "album": "WHAT I DO",
-            "played_at": "18/12/2026 - 20:36:52"
-        },
-        {
-            "song_name": "Lace",
-            "artists": [
-                "RIZ LA VIE"
-            ],
-            "album": "Lace",
-            "played_at": "18/12/2026 - 20:34:19"
-        },
-        {
-            "song_name": "Fickle",
-            "artists": [
-                "Newport"
-            ],
-            "album": "Fickle",
-            "played_at": "18/12/2026 - 20:31:09"
-        },
-        {
-            "song_name": "Reverse Psychology",
-            "artists": [
-                "Temper City"
-            ],
-            "album": "Reverse Psychology",
-            "played_at": "18/12/2026 - 20:28:00"
-        },
-        {
-            "song_name": "Music All Over Her Body",
-            "artists": [
-                "Finn Askew"
-            ],
-            "album": "Music All Over Her Body",
-            "played_at": "18/12/2026 - 20:25:08"
-        },
-        {
-            "song_name": "Whisper My Name",
-            "artists": [
-                "Drake"
-            ],
-            "album": "ICEMAN",
-            "played_at": "18/12/2026 - 20:22:42"
-        },
-        {
-            "song_name": "Sideways",
-            "artists": [
-                "Balu Brigada"
-            ],
-            "album": "Portal",
-            "played_at": "18/12/2026 - 20:19:07"
         }
     ]
 }

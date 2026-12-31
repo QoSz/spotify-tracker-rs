@@ -1,6 +1,46 @@
 {
-    "total_plays": 8669,
+    "total_plays": 8674,
     "tracks": [
+        {
+            "song_name": "Backseat",
+            "artists": [
+                "thebandfriday"
+            ],
+            "album": "Take Flight",
+            "played_at": "31/12/2026 - 07:52:43"
+        },
+        {
+            "song_name": "Home",
+            "artists": [
+                "Good Neighbours"
+            ],
+            "album": "Blue Sky Mentality (Complete Edition)",
+            "played_at": "31/12/2026 - 07:49:36"
+        },
+        {
+            "song_name": "Now I Know You",
+            "artists": [
+                "Bennett Coast"
+            ],
+            "album": "Where Are You Going?",
+            "played_at": "31/12/2026 - 07:47:05"
+        },
+        {
+            "song_name": "Fickle",
+            "artists": [
+                "Newport"
+            ],
+            "album": "Fickle",
+            "played_at": "31/12/2026 - 07:43:39"
+        },
+        {
+            "song_name": "Lake Missoula",
+            "artists": [
+                "Richy Mitch & The Coal Miners"
+            ],
+            "album": "RMCM",
+            "played_at": "31/12/2026 - 07:40:05"
+        },
         {
             "song_name": "90mph",
             "artists": [
@@ -1647,49 +1687,6 @@
             ],
             "album": "Revival (Deluxe)",
             "played_at": "19/12/2026 - 02:07:52"
-        },
-        {
-            "song_name": "Wanted",
-            "artists": [
-                "Hunter Hayes"
-            ],
-            "album": "Hunter Hayes (Encore)",
-            "played_at": "19/12/2026 - 02:04:18"
-        },
-        {
-            "song_name": "Don't Let Me Down",
-            "artists": [
-                "The Chainsmokers",
-                "Daya"
-            ],
-            "album": "Don't Let Me Down",
-            "played_at": "19/12/2026 - 02:00:36"
-        },
-        {
-            "song_name": "One Dance",
-            "artists": [
-                "Drake",
-                "Wizkid",
-                "Kyla"
-            ],
-            "album": "Views",
-            "played_at": "19/12/2026 - 01:57:15"
-        },
-        {
-            "song_name": "I Gotta Feeling",
-            "artists": [
-                "Black Eyed Peas"
-            ],
-            "album": "THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version]",
-            "played_at": "19/12/2026 - 01:53:50"
-        },
-        {
-            "song_name": "SICKO MODE",
-            "artists": [
-                "Travis Scott"
-            ],
-            "album": "ASTROWORLD",
-            "played_at": "19/12/2026 - 01:49:08"
         }
     ]
 }

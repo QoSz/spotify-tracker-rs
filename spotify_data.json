@@ -1,6 +1,55 @@
 {
-    "total_plays": 8674,
+    "total_plays": 8680,
     "tracks": [
+        {
+            "song_name": "Ghost",
+            "artists": [
+                "Easy Giant"
+            ],
+            "album": "Ghost",
+            "played_at": "31/12/2026 - 09:38:27"
+        },
+        {
+            "song_name": "Learn To Let You Go",
+            "artists": [
+                "Zimmer90",
+                "Balu Brigada"
+            ],
+            "album": "Interior",
+            "played_at": "31/12/2026 - 09:32:46"
+        },
+        {
+            "song_name": "Sex & Drugs",
+            "artists": [
+                "Temper City"
+            ],
+            "album": "Sex & Drugs",
+            "played_at": "31/12/2026 - 09:29:42"
+        },
+        {
+            "song_name": "If I Ever Talk To God",
+            "artists": [
+                "Landon Barker"
+            ],
+            "album": "If I Ever Talk To God",
+            "played_at": "31/12/2026 - 09:26:34"
+        },
+        {
+            "song_name": "cowboy killers",
+            "artists": [
+                "Solo Kei"
+            ],
+            "album": "Wake Up Freezing",
+            "played_at": "31/12/2026 - 09:24:00"
+        },
+        {
+            "song_name": "cowboy killers",
+            "artists": [
+                "Solo Kei"
+            ],
+            "album": "Wake Up Freezing",
+            "played_at": "31/12/2026 - 08:13:05"
+        },
         {
             "song_name": "Backseat",
             "artists": [
@@ -1636,57 +1685,6 @@
             ],
             "album": "Late Nights: The Album",
             "played_at": "19/12/2026 - 02:31:19"
-        },
-        {
-            "song_name": "Pumped Up Kicks",
-            "artists": [
-                "Foster The People"
-            ],
-            "album": "Torches",
-            "played_at": "19/12/2026 - 02:26:59"
-        },
-        {
-            "song_name": "All The Right Moves - 2026 Remastered",
-            "artists": [
-                "OneRepublic"
-            ],
-            "album": "Waking Up (2026 Remastered)",
-            "played_at": "19/12/2026 - 02:23:07"
-        },
-        {
-            "song_name": "Safe and Sound",
-            "artists": [
-                "Capital Cities"
-            ],
-            "album": "In A Tidal Wave of Mystery",
-            "played_at": "19/12/2026 - 02:19:16"
-        },
-        {
-            "song_name": "Love Me",
-            "artists": [
-                "Lil Wayne",
-                "Drake",
-                "Future"
-            ],
-            "album": "I Am Not A Human Being II (Deluxe)",
-            "played_at": "19/12/2026 - 02:15:08"
-        },
-        {
-            "song_name": "Exchange",
-            "artists": [
-                "Bryson Tiller"
-            ],
-            "album": "T R A P S O U L",
-            "played_at": "19/12/2026 - 02:11:00"
-        },
-        {
-            "song_name": "Good For You",
-            "artists": [
-                "Selena Gomez",
-                "A$AP Rocky"
-            ],
-            "album": "Revival (Deluxe)",
-            "played_at": "19/12/2026 - 02:07:52"
         }
     ]
 }
